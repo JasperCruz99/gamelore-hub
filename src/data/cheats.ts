@@ -2276,4 +2276,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "dead-cells",
     note: "No official cheat codes or built-in console. Assist Mode and Custom Mode are supported ways to adjust difficulty and rules. Debug tools require mods and are outside this hub's scope.",
   },
+  {
+    gameSlug: "cuphead",
+    note: "No official cheat codes or built-in console. Simple Mode, local co-op, and practice are the supported ways to adjust the experience. External trainers and save editors are outside this hub's scope.",
+  },
 ];

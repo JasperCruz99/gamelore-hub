@@ -3921,4 +3921,74 @@ export const guides: Guide[] = [
     tags: ["beginner", "builds", "scrolls", "routes", "boss cells", "roguelike"],
     featured: true,
   },
+  {
+    slug: "cuphead-first-bosses",
+    title: "Cuphead: Learning the First Bosses Without Rage-Quitting",
+    gameSlug: "cuphead",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Read telegraphs, use the right shot, and treat each phase as a separate problem.",
+    intro:
+      "Cuphead is difficult, but it is rarely unfair. The bosses are built from readable patterns, and most deaths come from trying to deal damage before you understand the phase. This guide covers the habits that make the early fights manageable.",
+    updatedAt: "2026-11-30",
+    author: EDITOR,
+    sections: [
+      {
+        id: "pick-the-right-shot",
+        heading: "Pick the right shot for the phase",
+        paragraphs: [
+          "The Peashooter is reliable, the Spread is powerful at close range, the Chaser trades damage for ease of use, and the Lobber rewards positioning. Different phases favor different weapons, so switch when the fight asks for it instead of forcing one gun through everything.",
+          "Parry pink objects whenever you can. Parries build your super meter and often open a safer path through a pattern. If a pink object is in the way, treat it as a resource rather than an obstacle.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Damage is not the first goal",
+          body: "Spend the first attempts learning where the safe spots are. Once you can survive a phase, the damage window becomes obvious.",
+        },
+      },
+      {
+        id: "learn-one-phase",
+        heading: "Learn one phase at a time",
+        paragraphs: [
+          "Bosses usually change patterns partway through. Do not try to learn the whole fight at once. Focus on surviving the current phase, note the cue that ends it, and treat the next phase as a new problem.",
+          "If you keep dying at the same moment, stop attacking and watch. The tell is usually there: a wind-up, a sound, a change in the background. Cuphead rewards attention more than raw reaction speed.",
+        ],
+        bullets: [
+          "Watch the boss, not just your character.",
+          "Learn the transition cue before trying to skip it.",
+          "Use the retry button instead of restarting the whole run.",
+          "Take a break when attempts start blurring together.",
+        ],
+      },
+      {
+        id: "use-parry-and-super",
+        heading: "Use the parry and super meter",
+        paragraphs: [
+          "The super meter fills as you deal damage and parry pink objects. Do not hoard it for a perfect moment; a well-timed super can delete a dangerous phase or give you the breathing room to finish a fight.",
+          "Parrying is also a movement tool. It can carry you over hazards, reset your jump, and create space. Practice it on early enemies until the timing feels natural.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not panic-fire",
+          body: "Holding the shoot button is fine, but spraying while dodging can pull you into a hitbox. Aim with intent, especially in the tighter phases.",
+        },
+      },
+      {
+        id: "simple-mode-and-coop",
+        heading: "Simple Mode and co-op are tools",
+        paragraphs: [
+          "Simple Mode changes boss patterns and difficulty, and it is a legitimate way to learn a fight. Some progress and rewards require Regular difficulty, so use Simple Mode as practice rather than as a permanent shortcut.",
+          "Local co-op adds a second player and a revive mechanic, but it also adds chaos. If you are learning a boss, solo attempts may be clearer. If you are playing for fun, co-op is one of the best ways to experience the game.",
+        ],
+        callout: {
+          type: "note",
+          title: "No cheat codes required",
+          body: "Cuphead has no official cheat console. Practice, weapon switching, and Simple Mode are the supported ways to make the game easier.",
+        },
+      },
+    ],
+    tags: ["beginner", "bosses", "parry", "weapons", "simple mode", "co-op"],
+    featured: true,
+  },
 ];

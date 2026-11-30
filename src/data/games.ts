@@ -3232,4 +3232,67 @@ export const games: Game[] = [
     popularity: 90,
     relatedGames: ["hades", "hollow-knight", "celeste"],
   },
+  {
+    slug: "cuphead",
+    title: "Cuphead",
+    tagline:
+      "A hand-drawn boss rush where the cartoon is the threat and the debt is the plot.",
+    genres: ["Run-and-gun", "Boss rush", "Hand-drawn"],
+    developer: "Studio MDHR Entertainment Inc.",
+    publisher: "Studio MDHR Entertainment Inc.",
+    releaseDate: "2017-09-29",
+    releaseYear: 2017,
+    platforms: ["PC", "macOS", "PS4", "Xbox One", "Nintendo Switch"],
+    modes: ["Single-player", "Local co-op"],
+    coverImage: "/images/games/cuphead/cover.jpg",
+    coverAlt: "Official cover art for Cuphead",
+    heroImage: "/images/games/cuphead/hero.jpg",
+    heroAlt:
+      "Cuphead, Mugman, and the Devil pose on a yellow stage in Cuphead",
+    screenshots: [
+      {
+        src: "/images/games/cuphead/screenshot-01.jpg",
+        alt: "Cuphead and Mugman face a giant robotic boss in Cuphead",
+      },
+      {
+        src: "/images/games/cuphead/screenshot-02.jpg",
+        alt: "The brothers race go-karts through a cartoon track in Cuphead",
+      },
+      {
+        src: "/images/games/cuphead/screenshot-03.jpg",
+        alt: "Cuphead flies a plane through a desert stage in Cuphead",
+      },
+      {
+        src: "/images/games/cuphead/screenshot-04.jpg",
+        alt: "Cuphead swims past underwater enemies in Cuphead",
+      },
+      {
+        src: "/images/games/cuphead/screenshot-05.jpg",
+        alt: "Cuphead and Mugman battle on a casino table in Cuphead",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Cuphead by Studio MDHR. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/268910/Cuphead/",
+    accent: "#C94A3B",
+    description:
+      "A hand-drawn run-and-gun about two cups, a debt to the devil, and bosses that demand pattern recognition.",
+    overview: [
+      "Cuphead is a run-and-gun boss rush inspired by 1930s animation. Cuphead and Mugman lose a bet to the Devil and must collect soul contracts from a cast of cartoon bosses.",
+      "The game is famous for its hand-drawn art, jazz score, and difficulty. Most levels are boss fights, with a few run-and-gun stages and parry challenges. Success comes from learning telegraphs, choosing the right weapon, and accepting repeated attempts.",
+    ],
+    funFact:
+      "The bosses and backgrounds were drawn by hand in a style meant to evoke 1930s cartoons, including deliberate film grain and watercolor backgrounds.",
+    tags: [
+      "cuphead",
+      "run and gun",
+      "boss rush",
+      "hand drawn",
+      "jazz",
+      "difficulty",
+    ],
+    featured: true,
+    popularity: 91,
+    relatedGames: ["hollow-knight", "celeste", "dead-cells"],
+  },
 ];

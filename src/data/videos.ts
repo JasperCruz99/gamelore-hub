@@ -695,6 +695,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "builds", "scrolls", "parry", "routes", "tutorial"],
   },
+  {
+    slug: "cuphead-first-bosses-video",
+    title: "Cuphead: Reading boss patterns without losing your temper",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "cuphead",
+    thumbnailImage: "/images/games/cuphead/screenshot-01.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering weapon choices, parry timing, phase transitions, Simple Mode, and local co-op.",
+    url: youtubeSearchUrl("Cuphead beginner guide boss patterns weapons parry simple mode"),
+    placeholder: true,
+    tags: ["beginner", "bosses", "parry", "weapons", "simple mode", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

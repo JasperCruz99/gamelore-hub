@@ -975,5 +975,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Dead Cells' biomes, environmental details, and run structure. Contains mild spoilers for the island's backstory and late-game areas.",
   },
+  {
+    slug: "cuphead-inkwell-isle-as-stage",
+    title: "Inkwell Isle Is a Cartoon Stage, Not a World Map",
+    gameSlug: "cuphead",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The overworld, the contracts, and the boss introductions frame the game as a vaudeville bill performed for the player.",
+    paragraphs: [
+      "Cuphead does not pretend to be a realistic world. Inkwell Isle is an overworld shaped like a cartoon short, with themed regions, talking objects, and boss arenas that feel like stage sets. The presentation is the setting.",
+      "The soul contracts give the journey a simple frame: the Devil holds a debt, and the brothers need signatures to pay it. Each boss is introduced like a performer, complete with a title card and a musical cue. The game is less a war than a bill of attractions.",
+      "That theatrical structure explains why the bosses are so varied. A casino, a circus, a pirate ship, and a flower garden can coexist because they are acts in the same show rather than parts of a coherent geography. The visual style ties them together.",
+      "The result is a world that feels handmade in both senses. It is literally drawn, and it is arranged for an audience. Cuphead's lore is thin by design; the texture is in the ink, the music, and the curtain call.",
+    ],
+    tags: ["inkwell isle", "cartoon", "stage", "contracts", "worldbuilding", "bosses"],
+    sourceNote:
+      "An editorial reading of Cuphead's overworld, boss introductions, and visual presentation. Contains mild spoilers for the game's framing and early bosses.",
+  },
 ];
 
