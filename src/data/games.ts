@@ -3160,4 +3160,76 @@ export const games: Game[] = [
     popularity: 91,
     relatedGames: ["factorio", "project-zomboid", "the-sims-4"],
   },
+  {
+    slug: "dead-cells",
+    title: "Dead Cells",
+    tagline:
+      "A headless prisoner, a cursed island, and the next run being the one that works.",
+    genres: ["Roguelike", "Metroidvania", "Action"],
+    developer: "Motion Twin",
+    publisher: "Motion Twin",
+    releaseDate: "2018-08-06",
+    releaseYear: 2018,
+    platforms: [
+      "PC",
+      "macOS",
+      "Linux",
+      "PS4",
+      "Xbox One",
+      "Nintendo Switch",
+      "iOS",
+      "Android",
+    ],
+    modes: ["Single-player"],
+    coverImage: "/images/games/dead-cells/cover.jpg",
+    coverAlt: "Official cover art for Dead Cells",
+    heroImage: "/images/games/dead-cells/hero.jpg",
+    heroAlt:
+      "A pale figure and a ruined island appear under a red moon in Dead Cells",
+    screenshots: [
+      {
+        src: "/images/games/dead-cells/screenshot-01.jpg",
+        alt: "The Beheaded fights enemies with a fiery sword in Dead Cells",
+      },
+      {
+        src: "/images/games/dead-cells/screenshot-02.jpg",
+        alt: "A bridge battle against a boss under a bright moon in Dead Cells",
+      },
+      {
+        src: "/images/games/dead-cells/screenshot-03.jpg",
+        alt: "A lantern-lit tavern area with platforms in Dead Cells",
+      },
+      {
+        src: "/images/games/dead-cells/screenshot-04.jpg",
+        alt: "A glowing underground cavern with chained platforms in Dead Cells",
+      },
+      {
+        src: "/images/games/dead-cells/screenshot-05.jpg",
+        alt: "A dark dungeon cell lit by a single window in Dead Cells",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Dead Cells by Motion Twin. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/588650/Dead_Cells/",
+    accent: "#3FA7A0",
+    description:
+      "A fast roguelike about a headless prisoner, a cursed island, and the next run being the one that works.",
+    overview: [
+      "Dead Cells is a roguelike action-platformer set on a plague-ridden island. Runs are short, death is expected, and permanent unlocks gradually widen the weapons and routes available.",
+      "Combat rewards aggression, parries, and build synergy. Each run combines a melee weapon, ranged weapon, two skills, and mutations. The game has shuffled between DLC and free updates, but the core loop remains: learn enemy patterns, manage health, and push deeper.",
+    ],
+    funFact:
+      "The player character is referred to as the Beheaded. The game's 2.5D look uses 3D models rendered into a pixel-art style, which lets the team animate fluid combat without hand-drawing every frame.",
+    tags: [
+      "roguelike",
+      "metroidvania",
+      "action",
+      "motion twin",
+      "permadeath",
+      "builds",
+    ],
+    featured: true,
+    popularity: 90,
+    relatedGames: ["hades", "hollow-knight", "celeste"],
+  },
 ];

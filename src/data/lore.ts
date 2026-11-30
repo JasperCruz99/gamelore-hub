@@ -957,5 +957,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of RimWorld's storyteller system and colony structure. It does not describe a canonical plot, because the game deliberately avoids one.",
   },
+  {
+    slug: "dead-cells-island-as-loop",
+    title: "Dead Cells' Island Is a History Written in Ruins",
+    gameSlug: "dead-cells",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The island's biomes, plague, and repeating runs imply a catastrophe that the Beheaded keeps walking through.",
+    paragraphs: [
+      "Dead Cells presents an island in the aftermath of a catastrophe. Prisons, ramparts, sewers, and a clock tower are all still standing, but the people who built them are gone or transformed. The architecture tells the story before any character does.",
+      "The plague is both a biological disaster and a political one. The island's rulers, alchemists, and guards all tried to contain something they did not fully understand. The result is a landscape where ordinary institutions have become dungeons and the dead keep patrolling their old posts.",
+      "The repeating run is not just a roguelike convenience. It turns the island into a loop the Beheaded cannot escape, and it lets the game reveal the same places in different states. A route that was a prison at the start can become a route through a ruined castle later.",
+      "The game rarely explains the full chronology, and that ambiguity is part of the point. Dead Cells is less interested in a clean history than in the feeling of walking through a place whose disaster is still in progress.",
+    ],
+    tags: ["island", "plague", "ruins", "loop", "worldbuilding", "malaise"],
+    sourceNote:
+      "An editorial reading of Dead Cells' biomes, environmental details, and run structure. Contains mild spoilers for the island's backstory and late-game areas.",
+  },
 ];
 

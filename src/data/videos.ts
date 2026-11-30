@@ -682,6 +682,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "colony", "food", "defense", "mood", "tutorial"],
   },
+  {
+    slug: "dead-cells-first-runs-video",
+    title: "Dead Cells: Reading builds, scrolls, and enemy patterns",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "dead-cells",
+    thumbnailImage: "/images/games/dead-cells/screenshot-01.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering color scaling, scroll choices, route pacing, parrying, and spending cells.",
+    url: youtubeSearchUrl("Dead Cells beginner guide builds scrolls routes parry"),
+    placeholder: true,
+    tags: ["beginner", "builds", "scrolls", "parry", "routes", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

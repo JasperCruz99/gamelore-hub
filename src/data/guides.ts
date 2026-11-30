@@ -3850,4 +3850,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "colony", "work priorities", "defense", "mood", "food"],
     featured: true,
   },
+  {
+    slug: "dead-cells-first-runs",
+    title: "Dead Cells: What to Learn From Your First Runs",
+    gameSlug: "dead-cells",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Treat each death as information. Here is how to read builds, scrolls, and enemy patterns without grinding.",
+    intro:
+      "Dead Cells is designed to kill you, but it is also designed to teach you something each time. The first runs are not a test of reflexes alone; they are a lesson in reading the build, the route, and the fight in front of you.",
+    updatedAt: "2026-11-30",
+    author: EDITOR,
+    sections: [
+      {
+        id: "build-around-one-color",
+        heading: "Build around one color",
+        paragraphs: [
+          "Weapons and skills scale with Brutality, Tactics, or Survival. Scrolls raise one of those stats and increase the damage of matching gear. Spreading scrolls across all three colors usually leaves you with a collection of weak tools instead of a build.",
+          "Pick the color that matches the weapon you enjoy, then favor scrolls and gear in that color. A strong melee build wants Brutality; a ranged or turret build leans Tactics; a shield-heavy, high-health build leans Survival. You can still carry an off-color utility item, but your damage should have a clear home.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Synergy beats raw numbers",
+          body: "A weapon that applies a status effect and a skill that punishes that status can outperform two individually stronger items. Read the affixes before you sell or recycle.",
+        },
+      },
+      {
+        id: "health-is-a-route-resource",
+        heading: "Health is a route resource",
+        paragraphs: [
+          "Your health flask is limited, and healing between biomes is not guaranteed. Every fight you take is a trade between loot, cells, and the health you might lose. Avoid unnecessary enemies when your flask is low, and do not open a cursed chest unless you can clear the curse safely.",
+          "Route choices matter. Timed doors reward speed, while kill doors reward thorough clearing. Neither is mandatory. Pick the route that matches your build and your current health, not the one a speedrunner would choose.",
+        ],
+        bullets: [
+          "Do not fight every enemy in a biome.",
+          "Save at least one flask charge for the boss.",
+          "Clear curses before opening another cursed chest.",
+          "Choose timed or kill doors based on your build.",
+        ],
+      },
+      {
+        id: "learn-patterns",
+        heading: "Learn enemy patterns before chasing damage",
+        paragraphs: [
+          "Most enemies telegraph their attacks. Learn the wind-up, the range, and the recovery window before trying to squeeze in extra hits. Dodging through an attack is often safer than backing away, and a shield can turn a defensive read into a parry.",
+          "Do not panic-roll. Rolling has a recovery window, and repeated rolls can leave you out of position. Stay calm, watch the enemy, and punish the opening you understand. A slower fight you survive is better than a fast fight you lose.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Elites change the rules",
+          body: "Elite enemies have extra abilities and can punish autopilot. Clear the room first, keep an escape route, and do not assume a normal enemy pattern applies.",
+        },
+      },
+      {
+        id: "spend-cells-with-purpose",
+        heading: "Spend cells and unlock with purpose",
+        paragraphs: [
+          "Cells are lost if you die before spending them. Bank them at the collector when you can, and prioritize permanent upgrades that improve every run. The Legendary Forge is a long-term investment; blueprints add variety, but variety is not always power.",
+          "Unlock new weapons to find a playstyle you like, but do not feel obligated to use everything. Boss Cells add difficulty for players who want it, and Assist Mode is available if you want to adjust the experience. Neither choice is a moral failing.",
+        ],
+        bullets: [
+          "Spend cells before a boss if you are likely to die.",
+          "Prioritize permanent health and flask upgrades early.",
+          "Unlock weapons selectively instead of flooding the loot pool.",
+          "Use Assist Mode if the base difficulty is not fun.",
+        ],
+      },
+    ],
+    tags: ["beginner", "builds", "scrolls", "routes", "boss cells", "roguelike"],
+    featured: true,
+  },
 ];

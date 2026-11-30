@@ -2272,4 +2272,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "undertale",
     note: "No official cheat codes or built-in console. Debug tools require modifying game files and can affect save data, so this hub does not cover them. Use the ACT menu, MERCY, and the game's own difficulty curve instead.",
   },
+  {
+    gameSlug: "dead-cells",
+    note: "No official cheat codes or built-in console. Assist Mode and Custom Mode are supported ways to adjust difficulty and rules. Debug tools require mods and are outside this hub's scope.",
+  },
 ];
