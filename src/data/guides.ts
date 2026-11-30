@@ -3766,4 +3766,88 @@ export const guides: Guide[] = [
     tags: ["beginner", "safe house", "noise", "infection", "survival", "knox country"],
     featured: true,
   },
+  {
+    slug: "rimworld-first-colony",
+    title: "RimWorld: A First Colony That Does Not Collapse",
+    gameSlug: "rimworld",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Prioritize food, shelter, and a stockpile before you recruit everyone. A practical start for a small colony.",
+    intro:
+      "RimWorld is less about winning than about managing a chain of problems. The first colony should be small, stable, and boring enough to survive its first raids. This guide focuses on the decisions that keep a settlement from collapsing in its first season.",
+    updatedAt: "2026-11-30",
+    author: EDITOR,
+    sections: [
+      {
+        id: "choose-a-storyteller",
+        heading: "Choose a storyteller you can learn from",
+        paragraphs: [
+          "The storyteller controls the pace and size of events. Cassandra Classic builds toward escalating challenges, Phoebe Chillax gives more breathing room, and Randy Random is unpredictable by design. For a first colony, a lower difficulty and a predictable storyteller make it easier to see the consequences of your decisions.",
+          "You can play on reload-anytime while learning. Commitment mode is dramatic, but it is a harsh teacher when you are still figuring out how food, temperature, and raids interact.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Boring is a valid strategy",
+          body: "A colony that spends its first week cooking, building, and researching is not falling behind. Stability is what lets you survive the first real crisis.",
+        },
+      },
+      {
+        id: "first-priorities",
+        heading: "First priorities: food, shelter, and a stockpile",
+        paragraphs: [
+          "Start with a small growing zone, a place to store food, and simple bedrooms. Rice grows quickly; potatoes and corn are useful in different climates. Build a table and chairs, because eating without a table creates unnecessary mood penalties.",
+          "Keep your stockpile indoors and out of the rain. Set up a butcher table and a simple kitchen when you can, and make sure your cook is not also your only researcher and builder. The first base does not need to be beautiful, but it does need to function.",
+        ],
+        bullets: [
+          "Plant a small crop before expanding the base.",
+          "Build a roofed stockpile for food and materials.",
+          "Give every colonist a bed and a place to eat.",
+          "Keep a reserve of simple meals.",
+        ],
+      },
+      {
+        id: "work-priorities",
+        heading: "Work priorities beat micromanagement",
+        paragraphs: [
+          "Open the work tab and assign jobs deliberately. A colonist who is good at cooking should cook; a colonist who cannot fight should not be your first line of defense. Manual priorities let you put critical jobs ahead of low-value tasks without constantly dragging pawns around.",
+          "Bills are your friend. Set a target number of meals, keep a small stock of components, and avoid queueing enormous projects that consume all your materials. A colony with clear priorities runs itself; a colony with none needs constant attention.",
+        ],
+        callout: {
+          type: "note",
+          title: "Specialists are fragile",
+          body: "A single cook or doctor is a single point of failure. Train a backup before you need one, and do not send your only skilled colonist into every fight.",
+        },
+      },
+      {
+        id: "defense-is-part-of-the-base",
+        heading: "Defense is part of the base",
+        paragraphs: [
+          "Raids are not an interruption; they are part of the design. Build with chokepoints, keep cover available, and make attackers come through a controlled approach rather than an open field. Sandbags, walls, and doors shape the fight before it starts.",
+          "Draft colonists when a raid arrives, position them behind cover, and focus fire on the most dangerous target. Keep medicine and a clean hospital area ready. Do not wall off the entire map early; a smaller, defensible base is easier to protect than a sprawling one.",
+        ],
+        bullets: [
+          "Create one clear approach to your base.",
+          "Put cover where colonists can use it.",
+          "Keep a stock of medicine and herbal medicine.",
+          "Do not send unarmed colonists into melee.",
+        ],
+      },
+      {
+        id: "mood-health-wealth",
+        heading: "Mood, health, and wealth are connected",
+        paragraphs: [
+          "Colonists need food, sleep, recreation, beauty, and reasonable rooms. Mood breaks are easier to prevent than to fix, so check the needs tab before a crisis. A beautiful dining room and a few recreational objects can carry a colony through a hard week.",
+          "Wealth affects raid size. Stockpiling enormous amounts of silver or unused equipment makes the colony a bigger target. Build what you need, sell what you do not, and keep your defenses growing alongside your resources.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not ignore infections",
+          body: "A minor wound can become a serious infection without a doctor and medicine. Treat injuries early, and keep your hospital clean and stocked.",
+        },
+      },
+    ],
+    tags: ["beginner", "colony", "work priorities", "defense", "mood", "food"],
+    featured: true,
+  },
 ];

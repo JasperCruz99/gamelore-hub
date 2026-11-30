@@ -3098,4 +3098,66 @@ export const games: Game[] = [
     popularity: 91,
     relatedGames: ["left-4-dead-2", "valheim", "fallout-4"],
   },
+  {
+    slug: "rimworld",
+    title: "RimWorld",
+    tagline:
+      "Three survivors, a hostile planet, and a story that keeps finding new ways to go wrong.",
+    genres: ["Colony sim", "Management", "Sci-fi"],
+    developer: "Ludeon Studios",
+    publisher: "Ludeon Studios",
+    releaseDate: "2018-10-17",
+    releaseYear: 2018,
+    platforms: ["PC", "macOS", "Linux", "PS4", "Xbox One"],
+    modes: ["Single-player"],
+    coverImage: "/images/games/rimworld/cover.jpg",
+    coverAlt: "Official cover art for RimWorld",
+    heroImage: "/images/games/rimworld/hero.jpg",
+    heroAlt: "A red-haired colonist stands before a planet in RimWorld",
+    screenshots: [
+      {
+        src: "/images/games/rimworld/screenshot-01.jpg",
+        alt: "A growing colony with farms and workshops in RimWorld",
+      },
+      {
+        src: "/images/games/rimworld/screenshot-02.jpg",
+        alt: "A mountain base carved into a cave system in RimWorld",
+      },
+      {
+        src: "/images/games/rimworld/screenshot-03.jpg",
+        alt: "A planet selection screen with terrain and landing sites in RimWorld",
+      },
+      {
+        src: "/images/games/rimworld/screenshot-04.jpg",
+        alt: "A generated world map with settlements and terrain in RimWorld",
+      },
+      {
+        src: "/images/games/rimworld/screenshot-05.jpg",
+        alt: "A desert colony surrounded by walls and fields in RimWorld",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for RimWorld by Ludeon Studios. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/294100/RimWorld/",
+    accent: "#C87B3A",
+    description:
+      "A colony-building story generator about three survivors, a hostile planet, and the stories that emerge when everything goes wrong.",
+    overview: [
+      "RimWorld strands a small group of survivors on a distant world and asks the player to keep them alive. The game is a colony sim, but its real subject is narrative: raids, illnesses, relationships, and bad decisions produce stories that no scripted campaign could plan.",
+      "Players manage work priorities, rooms, food, power, defense, and mood. Difficulty settings and storytellers control the pace of events, while expansions add ideology, royalty, and biotech systems. There is no single correct base, only trade-offs.",
+    ],
+    funFact:
+      "RimWorld calls itself a story generator. The AI storyteller watches wealth, population, and mood, then chooses events designed to create drama rather than a fixed difficulty curve.",
+    tags: [
+      "colony sim",
+      "story generator",
+      "management",
+      "survival",
+      "sci-fi",
+      "base building",
+    ],
+    featured: true,
+    popularity: 91,
+    relatedGames: ["factorio", "project-zomboid", "the-sims-4"],
+  },
 ];

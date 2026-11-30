@@ -197,6 +197,13 @@ const PROJECT_ZOMBOID_SOURCES = [
   },
 ];
 
+const RIMWORLD_SOURCES = [
+  {
+    label: "RimWorld Wiki - Dev mode",
+    url: "https://rimworldwiki.com/wiki/Dev_mode",
+  },
+];
+
 export const cheats: Cheat[] = [
   {
     slug: "minecraft-creative-mode",
@@ -2072,6 +2079,87 @@ export const cheats: Cheat[] = [
       sources: PROJECT_ZOMBOID_SOURCES,
     },
     tags: ["spawn", "items", "vehicles", "debug", "pc"],
+  },
+  {
+    slug: "rimworld-dev-mode",
+    title: "Enable developer mode",
+    gameSlug: "rimworld",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Open Options, find the Developer mode checkbox, and enable it. The developer toolbar appears at the top of the screen.",
+    whatItDoes:
+      "Unlocks RimWorld's developer tools, including debug actions, spawn menus, and testing options.",
+    requirements:
+      "PC, macOS, or Linux. The tools are intended for development and testing; using them can change the current save and bypass normal progression.",
+    effects: [
+      "Adds the developer toolbar",
+      "Unlocks debug actions and spawn menus",
+      "Can be disabled again from Options",
+      "Does not itself change the colony",
+    ],
+    achievementWarning: false,
+    saveWarning: false,
+    verification: {
+      status: "documented",
+      note: "The RimWorld Wiki documents developer mode as an option that enables the debug toolbar and testing tools.",
+      sources: RIMWORLD_SOURCES,
+    },
+    tags: ["dev mode", "developer tools", "pc", "settings"],
+  },
+  {
+    slug: "rimworld-god-mode",
+    title: "Toggle god mode",
+    gameSlug: "rimworld",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Enable developer mode and use the God mode toggle in the developer toolbar. Turn it off when you are done testing.",
+    whatItDoes:
+      "Activates the game's god-mode testing toggle, which is intended to keep pawns from suffering normal damage while it is active.",
+    requirements:
+      "PC, macOS, or Linux with developer mode enabled. Intended for testing rather than normal play, and it can make a colony much harder to lose.",
+    effects: [
+      "Toggles the god-mode testing option",
+      "Reduces or prevents normal damage while active",
+      "Does not replace normal defense planning",
+      "Can be turned off from the developer toolbar",
+    ],
+    achievementWarning: false,
+    saveWarning: false,
+    verification: {
+      status: "documented",
+      note: "The RimWorld Wiki documents the god-mode toggle among the developer tools. Its exact behavior is intended for testing rather than a normal difficulty option.",
+      sources: RIMWORLD_SOURCES,
+    },
+    tags: ["god mode", "developer tools", "testing", "pc"],
+  },
+  {
+    slug: "rimworld-spawn-items",
+    title: "Spawn items with the developer tools",
+    gameSlug: "rimworld",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Enable developer mode, open the spawn menu from the developer toolbar, search for the desired item, and place it on the map.",
+    whatItDoes:
+      "Creates the selected item, resource, or building without requiring normal research, crafting, or trade.",
+    requirements:
+      "PC, macOS, or Linux with developer mode enabled. Spawning resources bypasses progression and can distort raid difficulty by increasing colony wealth.",
+    effects: [
+      "Spawns the selected item or building",
+      "Bypasses research and crafting costs",
+      "Can increase colony wealth",
+      "Changes the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "documented",
+      note: "The RimWorld Wiki documents the developer spawn tools and notes that developer actions are intended for testing and debugging.",
+      sources: RIMWORLD_SOURCES,
+    },
+    tags: ["spawn", "items", "developer tools", "wealth", "pc"],
   },
 ];
 

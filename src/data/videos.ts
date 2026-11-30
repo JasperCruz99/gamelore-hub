@@ -669,6 +669,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "safe house", "water", "infection", "survival", "tutorial"],
   },
+  {
+    slug: "rimworld-first-colony-video",
+    title: "RimWorld: A stable first colony, one system at a time",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "rimworld",
+    thumbnailImage: "/images/games/rimworld/screenshot-01.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering food, work priorities, room setup, defense, mood, and the first raids.",
+    url: youtubeSearchUrl("RimWorld beginner guide first colony food work priorities defense"),
+    placeholder: true,
+    tags: ["beginner", "colony", "food", "defense", "mood", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

@@ -939,5 +939,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Project Zomboid's premise, radio broadcasts, and survival structure. Contains mild spoilers for the game's opening situation and setting.",
   },
+  {
+    slug: "rimworld-storyteller-as-author",
+    title: "RimWorld's Real Main Character Is the Storyteller",
+    gameSlug: "rimworld",
+    type: "Worldbuilding",
+    spoiler: "none",
+    excerpt:
+      "Cassandra, Phoebe, and Randy are not characters in the usual sense, but their event pacing shapes every colony's plot.",
+    paragraphs: [
+      "RimWorld does not have a campaign with a fixed cast. It has a storyteller who watches the colony's wealth, population, and mood, then chooses events to create drama. The story is not written in advance; it is improvised around the state of the save.",
+      "That makes the storyteller the closest thing the game has to an author. Cassandra Classic builds pressure over time, Phoebe Chillax leaves longer gaps, and Randy Random removes the promise of a fair curve. The choice changes not just difficulty but the kind of story that can emerge.",
+      "The player is a co-author, but not an omnipotent one. A raid, a illness, or a social fight can interrupt a carefully planned build. The colony's history is the record of those interruptions, which is why players remember individual pawns more vividly than most scripted protagonists.",
+      "This is also why RimWorld's lore is largely local. The planet has factions, ruins, and a wider setting, but the game is most interested in what happens inside the walls the player built. The storyteller turns a management sim into a sequence of small, irreversible events.",
+    ],
+    tags: ["storyteller", "narrative", "colony", "emergent story", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of RimWorld's storyteller system and colony structure. It does not describe a canonical plot, because the game deliberately avoids one.",
+  },
 ];
 
