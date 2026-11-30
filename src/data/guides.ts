@@ -3542,4 +3542,74 @@ export const guides: Guide[] = [
     tags: ["beginner", "bohemia", "combat", "saving", "reputation", "historical"],
     featured: true,
   },
+  {
+    slug: "undertale-first-run",
+    title: "Undertale: A Spoiler-Light First Run",
+    gameSlug: "undertale",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "How to start Undertale without grinding, how mercy works, and why your save file is part of the story.",
+    intro:
+      "Undertale is short enough to finish in a weekend, but it is built around choices that change what the game remembers. This guide covers the first few hours without naming endings, major twists, or specific story events.",
+    updatedAt: "2026-11-30",
+    author: EDITOR,
+    sections: [
+      {
+        id: "read-the-battle-menu",
+        heading: "Read the battle menu before you choose a route",
+        paragraphs: [
+          "Every encounter opens with four options: FIGHT, ACT, ITEM, and MERCY. FIGHT is the obvious one, but ACT lets you check an enemy, talk to it, or perform a specific action. MERCY is how you end a fight without killing, though sparing usually requires the right conditions rather than pressing the button immediately.",
+          "Pay attention to enemy dialogue and the flavor text. Those lines are hints. If an enemy is not ready to be spared, keep using ACT, survive the bullet patterns, and look for a change in the text. The game is teaching you its rules through the encounter itself.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Check first, act second",
+          body: "The Check option costs a turn but tells you what you are dealing with. Information is usually worth more than an extra hit.",
+        },
+      },
+      {
+        id: "choose-a-route",
+        heading: "Choose a route with intention",
+        paragraphs: [
+          "Undertale tracks how you resolve encounters. A pacifist run avoids killing, a neutral run mixes choices, and a violent route commits to killing. You do not need a step-by-step checklist to start; the important thing is to decide what kind of run you want and be consistent.",
+          "If you are aiming for pacifism, do not grind random encounters for levels. Fight only when you have to and use ACT and MERCY to end battles. If you change your mind later, the game will respond, but some consequences are not undone by a simple reset.",
+        ],
+        callout: {
+          type: "note",
+          title: "Spoilers are part of the design",
+          body: "The game's best moments depend on surprise. A guide that lists every event can flatten the experience, so this one stays at the level of systems.",
+        },
+      },
+      {
+        id: "explore-at-your-own-pace",
+        heading: "Treat exploration as pacing",
+        paragraphs: [
+          "The Underground is full of puzzles, signs, and small conversations. Save points heal you and mark progress, so touch them when you find them. Talk to NPCs more than once; some of the best jokes and hints are optional.",
+          "Do not hoard healing items for a perfect run. If a fight is wearing you down, use what you have and move on. The game is not built around resource scarcity, and a comfortable inventory makes experimentation easier.",
+        ],
+        bullets: [
+          "Save at every save point you pass.",
+          "Talk to NPCs until their dialogue starts repeating.",
+          "Use items when they solve a problem; they are not trophies.",
+          "Leave a route if it stops being fun and start a new file.",
+        ],
+      },
+      {
+        id: "protect-the-surprise",
+        heading: "Keep a clean save and protect the surprise",
+        paragraphs: [
+          "Undertale is short, and its routes are different enough to justify a second file. Keep one save for your main run and start a separate file if you want to experiment. Before a major decision, know whether you are willing to live with the result.",
+          "Avoid reading full route guides on your first pass. If you get stuck, look up the specific room or battle rather than the whole ending. The game is more interesting when you have to interpret its signals yourself.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Resetting is not always a clean slate",
+          body: "The game may remember more than a normal save file suggests. That is intentional, and it is part of the experience.",
+        },
+      },
+    ],
+    tags: ["beginner", "pacifist", "mercy", "battle system", "spoiler light", "rpg"],
+    featured: true,
+  },
 ];

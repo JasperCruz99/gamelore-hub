@@ -2907,4 +2907,68 @@ export const games: Game[] = [
       "red-dead-redemption-2",
     ],
   },
+  {
+    slug: "undertale",
+    title: "Undertale",
+    tagline:
+      "A small RPG where mercy is a mechanic, not a cutscene.",
+    genres: ["RPG", "Bullet hell", "Narrative"],
+    developer: "Toby Fox",
+    publisher: "Toby Fox",
+    releaseDate: "2015-09-15",
+    releaseYear: 2015,
+    platforms: ["PC", "macOS", "Linux", "PS4", "Xbox One", "Nintendo Switch"],
+    modes: ["Single-player"],
+    coverImage: "/images/games/undertale/cover.jpg",
+    coverAlt: "Official cover art for Undertale",
+    heroImage: "/images/games/undertale/hero.jpg",
+    heroAlt:
+      "The Annoying Dog appears across a black-and-white pixel pattern in Undertale",
+    screenshots: [
+      {
+        src: "/images/games/undertale/screenshot-01.jpg",
+        alt: "Two pixel-art children stand beneath a storybook introduction in Undertale",
+      },
+      {
+        src: "/images/games/undertale/screenshot-02.jpg",
+        alt: "Golden flowers glow in a dark underground room in Undertale",
+      },
+      {
+        src: "/images/games/undertale/screenshot-03.jpg",
+        alt: "Froggit and Whimsun appear in a battle encounter in Undertale",
+      },
+      {
+        src: "/images/games/undertale/screenshot-04.jpg",
+        alt: "A red-leafed corridor in the Ruins in Undertale",
+      },
+      {
+        src: "/images/games/undertale/screenshot-05.jpg",
+        alt: "Three enemies face the player in a battle screen in Undertale",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Undertale by Toby Fox. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/391540/Undertale/",
+    accent: "#D94B4B",
+    description:
+      "A compact role-playing game about a child who falls into the Underground, where every encounter can be fought, talked down, or spared.",
+    overview: [
+      "Undertale begins when a human child falls into the Underground, a world of monsters sealed beneath the surface. The game looks like a classic RPG, but its battles mix turn-based menus with bullet-hell patterns and a MERCY option that is as important as FIGHT.",
+      "The story reacts to what the player does, not just what they say. Pacifist, neutral, and violent routes change encounters, dialogue, and endings. It is short enough to replay, and its jokes, music, and habit of remembering the player's choices are why it still gets discussed.",
+    ],
+    funFact:
+      "Toby Fox composed much of the soundtrack and built the game largely on his own. The battle system was designed so that players could resolve fights through ACT commands and mercy rather than treating combat as the only answer.",
+    tags: [
+      "undertale",
+      "toby fox",
+      "pacifist",
+      "mercy",
+      "bullet hell",
+      "rpg",
+      "indie",
+    ],
+    featured: true,
+    popularity: 93,
+    relatedGames: ["celeste", "hollow-knight", "slay-the-spire"],
+  },
 ];

@@ -630,6 +630,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "combat", "saving", "reputation", "tutorial"],
   },
+  {
+    slug: "undertale-first-run-video",
+    title: "Undertale: Mercy, ACT, and a spoiler-light first run",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "undertale",
+    thumbnailImage: "/images/games/undertale/screenshot-03.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering the battle menu, ACT commands, sparing enemies, and how to start a pacifist run without a full walkthrough.",
+    url: youtubeSearchUrl("Undertale beginner guide mercy pacifist spoiler free"),
+    placeholder: true,
+    tags: ["beginner", "mercy", "pacifist", "battle system", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

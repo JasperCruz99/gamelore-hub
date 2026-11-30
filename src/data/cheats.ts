@@ -1937,4 +1937,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "slay-the-spire",
     note: "No built-in cheat console. Console commands require ModTheSpire and BaseMod, which are unofficial mods, so this hub does not list them. Use custom runs and ascension levels if you want to change the experience.",
   },
+  {
+    gameSlug: "undertale",
+    note: "No official cheat codes or built-in console. Debug tools require modifying game files and can affect save data, so this hub does not cover them. Use the ACT menu, MERCY, and the game's own difficulty curve instead.",
+  },
 ];

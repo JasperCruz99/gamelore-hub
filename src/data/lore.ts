@@ -885,5 +885,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of the game's historical setting, map design, and social systems. It discusses the game's interpretation of history rather than treating it as a complete historical record.",
   },
+  {
+    slug: "undertale-mercy-as-mechanic",
+    title: "Mercy Is Not a Cutscene in Undertale",
+    gameSlug: "undertale",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The spare button, the ACT menu, and the game's memory of violence turn compassion into a system the player has to use.",
+    paragraphs: [
+      "Undertale presents itself as a familiar RPG: stats, levels, random encounters, and a FIGHT button. Then it places MERCY beside FIGHT and makes the choice to spare an enemy something the player has to learn.",
+      "Mercy is not a single button press. It requires reading the enemy, using ACT, surviving the bullet patterns, and recognizing when a fight has run its course. The system turns compassion into a skill, which is why pacifist runs feel different from simply choosing the nice dialogue option.",
+      "The game's vocabulary reinforces the point. EXP and LV look like standard RPG progress, but the story recontextualizes what they mean. Enemies have names, jokes, and small lives; the battle screen is where the game asks whether the player is reading any of it.",
+      "That is why the route system matters. The game remembers how encounters were resolved and lets the world answer back. Mercy is not a cutscene that happens after the violence; it is the mechanic that determines whether the violence happens at all.",
+    ],
+    tags: ["mercy", "act", "pacifist", "battle system", "choices", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of Undertale's battle system, ACT menu, and route structure. Contains mild thematic spoilers but does not describe specific endings.",
+  },
 ];
 
