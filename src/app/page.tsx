@@ -54,30 +54,30 @@ export const metadata: Metadata = {
 };
 
 const homeGameOrder = [
+  "undertale",
+  "valheim",
+  "project-zomboid",
+  "rimworld",
+  "dead-cells",
+  "cuphead",
   "doom-eternal",
   "terraria",
   "celeste",
   "factorio",
   "slay-the-spire",
   "kingdom-come-deliverance",
-  "grand-theft-auto-v",
-  "elden-ring",
-  "fallout-4",
-  "baldurs-gate-3",
-  "portal",
-  "left-4-dead-2",
 ];
 
 const spotlightLoreSlugs = [
-  "terraria-world-as-layered-ruin",
-  "celeste-mountain-as-internal-landscape",
-  "kingdom-come-bohemia-political-map",
+  "undertale-mercy-as-mechanic",
+  "project-zomboid-this-is-how-you-died",
+  "rimworld-storyteller-as-author",
 ];
 
 const spotlightVideoSlugs = [
-  "doom-eternal-combat-loop-video",
-  "celeste-first-climb-video",
-  "factorio-first-factory-video",
+  "valheim-first-base-video",
+  "project-zomboid-first-week-video",
+  "cuphead-first-bosses-video",
 ];
 
 export default function HomePage() {

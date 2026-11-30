@@ -155,7 +155,8 @@ Sources:
   Persona 5 Royal, Monster Hunter: World, Half-Life 2, Subnautica, Fallout 4,
   Portal, Left 4 Dead 2, The Elder Scrolls IV: Oblivion, The Sims 4,
   Age of Empires II: Definitive Edition, DOOM Eternal, Terraria, Celeste,
-  Factorio, Slay the Spire, and Kingdom Come: Deliverance.
+  Factorio, Slay the Spire, Kingdom Come: Deliverance, Undertale, Valheim,
+  Project Zomboid, RimWorld, Dead Cells, and Cuphead.
 - Minecraft: official Minecraft key art and 1.21 screenshots from
   `minecraft.net`.
 

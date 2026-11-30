@@ -338,7 +338,7 @@ export const games: Game[] = [
     ],
     featured: false,
     popularity: 100,
-    relatedGames: ["terraria", "factorio", "stardew-valley"],
+    relatedGames: ["valheim", "terraria", "project-zomboid"],
   },
   {
     slug: "red-dead-redemption-2",
@@ -831,7 +831,7 @@ export const games: Game[] = [
     ],
     featured: false,
     popularity: 92,
-    relatedGames: ["terraria", "the-sims-4", "minecraft"],
+    relatedGames: ["rimworld", "terraria", "the-sims-4"],
   },
   {
     slug: "hades",
@@ -903,7 +903,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 93,
-    relatedGames: ["slay-the-spire", "hollow-knight", "elden-ring"],
+    relatedGames: ["dead-cells", "slay-the-spire", "hollow-knight"],
   },
   {
     slug: "hollow-knight",
@@ -975,7 +975,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 95,
-    relatedGames: ["celeste", "portal-2", "hades"],
+    relatedGames: ["undertale", "dead-cells", "cuphead"],
   },
   {
     slug: "disco-elysium",
@@ -2149,9 +2149,9 @@ export const games: Game[] = [
     featured: true,
     popularity: 94,
     relatedGames: [
+      "project-zomboid",
       "the-elder-scrolls-v-skyrim",
       "fallout-new-vegas",
-      "starfield",
     ],
   },
   {
@@ -2287,7 +2287,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["doom-eternal", "portal-2", "half-life-2"],
+    relatedGames: ["project-zomboid", "doom-eternal", "portal-2"],
   },
   {
     slug: "the-elder-scrolls-iv-oblivion",
@@ -2420,7 +2420,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 88,
-    relatedGames: ["stardew-valley", "minecraft", "baldurs-gate-3"],
+    relatedGames: ["rimworld", "stardew-valley", "minecraft"],
   },
   {
     slug: "age-of-empires-ii-definitive-edition",
@@ -2624,7 +2624,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 94,
-    relatedGames: ["minecraft", "stardew-valley", "hollow-knight"],
+    relatedGames: ["valheim", "minecraft", "stardew-valley"],
   },
   {
     slug: "celeste",
@@ -2695,7 +2695,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 92,
-    relatedGames: ["hollow-knight", "hades", "portal"],
+    relatedGames: ["undertale", "dead-cells", "hollow-knight"],
   },
   {
     slug: "factorio",
@@ -2759,11 +2759,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: [
-      "minecraft",
-      "age-of-empires-ii-definitive-edition",
-      "stardew-valley",
-    ],
+    relatedGames: ["rimworld", "minecraft", "age-of-empires-ii-definitive-edition"],
   },
   {
     slug: "slay-the-spire",
@@ -2836,7 +2832,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["hades", "baldurs-gate-3", "monster-hunter-world"],
+    relatedGames: ["dead-cells", "undertale", "hades"],
   },
   {
     slug: "kingdom-come-deliverance",
@@ -3032,7 +3028,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 92,
-    relatedGames: ["minecraft", "terraria", "factorio"],
+    relatedGames: ["project-zomboid", "minecraft", "terraria"],
   },
   {
     slug: "project-zomboid",
@@ -3096,7 +3092,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["left-4-dead-2", "valheim", "fallout-4"],
+    relatedGames: ["left-4-dead-2", "valheim", "rimworld"],
   },
   {
     slug: "rimworld",
@@ -3230,7 +3226,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["hades", "hollow-knight", "celeste"],
+    relatedGames: ["cuphead", "hades", "celeste"],
   },
   {
     slug: "cuphead",
