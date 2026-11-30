@@ -903,5 +903,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Undertale's battle system, ACT menu, and route structure. Contains mild thematic spoilers but does not describe specific endings.",
   },
+  {
+    slug: "valheim-tenth-world-frontier",
+    title: "Valheim's Tenth World Is a Frontier Held Together by Myth",
+    gameSlug: "valheim",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "Yggdrasil, the forsaken altars, and the biome order turn Norse cosmology into a survival map.",
+    paragraphs: [
+      "Valheim calls its setting the tenth world, a frontier hanging from Yggdrasil. The game does not begin with a chosen hero; it begins with a Viking dropped onto a shore with a horn, a shirt, and no explanation.",
+      "The altars and bosses give the world a mythic structure. Each forsaken one guards a fragment of the world's order, and defeating them unlocks resources that make the next biome survivable. The progression is a survival loop, but it is also a small saga of pushing back a hostile wilderness.",
+      "The environment carries most of the story. Ruined stone towers, burial chambers, and abandoned villages imply older inhabitants and older wars. The player is not restoring a kingdom; they are making a temporary camp in a world that has already outlived several attempts at settlement.",
+      "That tension between mythic scale and mundane survival is the point. The world tree is real, but you still need to cook dinner and fix the roof before you can worry about the gods.",
+    ],
+    tags: ["valheim", "yggdrasil", "norse", "forsaken", "worldbuilding", "frontier"],
+    sourceNote:
+      "An editorial reading of Valheim's world structure, altars, and environmental storytelling. It discusses the game's use of Norse mythology rather than presenting a complete lore chronology.",
+  },
 ];
 

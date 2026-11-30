@@ -3612,4 +3612,74 @@ export const guides: Guide[] = [
     tags: ["beginner", "pacifist", "mercy", "battle system", "spoiler light", "rpg"],
     featured: true,
   },
+  {
+    slug: "valheim-first-viking",
+    title: "Valheim: Your First Viking, First Base, and First Boss",
+    gameSlug: "valheim",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Start with food, a roof, and a plan for the first boss instead of sprinting into the Black Forest with an empty stomach.",
+    intro:
+      "Valheim is generous with freedom and stingy with explanations. The first hours are about turning a patch of meadow into a place you can return to, then using that base to push into the next biome without losing everything.",
+    updatedAt: "2026-11-30",
+    author: EDITOR,
+    sections: [
+      {
+        id: "build-small-first",
+        heading: "Build a small base before a big one",
+        paragraphs: [
+          "A workbench, a bed, a fire, and a roof are the first real milestones. The bed sets your respawn point, the fire keeps you warm, and the workbench unlocks repairs and early crafting. A small enclosed room with a door and a chimney is enough for the first nights.",
+          "Smoke needs a way out. A fire indoors without ventilation can fill the room and hurt you. Leave a gap in the roof or build a chimney, and keep the bed close to the fire so the comfort bonus is easy to maintain. Do not expand until you have a stable food supply.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Repair before you explore",
+          body: "The workbench can repair your gear without consuming materials. Make a habit of topping up before every trip; a broken weapon is worse than a full inventory.",
+        },
+      },
+      {
+        id: "food-is-a-budget",
+        heading: "Food is a budget, not a buffet",
+        paragraphs: [
+          "Valheim's food system uses three slots, each with health and stamina values. Cooked meat, berries, mushrooms, and honey are early staples. Raw meat is a poor use of a slot; cooking it improves the values and makes the next fight more forgiving.",
+          "Eat before a dangerous trip, not after. A stamina-heavy meal helps with running, chopping, and dodging, while a health-heavy meal helps you survive a mistake. Carry a stack of cooked food and do not let the slots sit empty.",
+        ],
+        bullets: [
+          "Cook meat on a spit instead of eating it raw.",
+          "Mix one stamina food with two health foods for general exploring.",
+          "Keep a spare meal in the boat or base chest.",
+          "Do not save your best food for a boss you have not scouted yet.",
+        ],
+      },
+      {
+        id: "respect-the-biome-order",
+        heading: "Respect the biome order",
+        paragraphs: [
+          "The Meadows teach the basics. The Black Forest introduces harder enemies and the first boss, Eikthyr. Summon Eikthyr at the altar with two deer trophies, prepare a clear fighting area, and use the abilities it unlocks to push into the next biome. Skipping ahead usually means losing a corpse run.",
+          "Each biome adds a resource wall: tin and copper, then iron, then silver. Build the next tier of tools before treating a new biome as a normal place to explore. If enemies take too many hits, you are probably in the wrong biome or using the wrong gear.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Corpse runs compound mistakes",
+          body: "If you die far from home with your best gear, do not immediately run back into the same fight. Craft a backup weapon, eat properly, and clear the route first.",
+        },
+      },
+      {
+        id: "sail-with-a-plan",
+        heading: "Sail with a plan, not a whim",
+        paragraphs: [
+          "Boats are how Valheim becomes an open-world game. A raft is slow and fragile; a karve is a better first proper ship. Carry materials for a portal, keep food and a spare weapon on board, and do not overload a small ship in rough water.",
+          "Mark your home on the map and note any useful coastline. Sailing at night or in a storm is dramatic, but it is also how cargo ends up at the bottom of the ocean. Travel during the day until you know the route.",
+        ],
+        callout: {
+          type: "note",
+          title: "The sea is not a safe shortcut",
+          body: "Weather, currents, and serpents can turn a short crossing into a recovery operation. A longer coastal route is often faster than losing a ship and its cargo.",
+        },
+      },
+    ],
+    tags: ["beginner", "base building", "food", "eikthyr", "sailing", "survival"],
+    featured: true,
+  },
 ];

@@ -643,6 +643,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "mercy", "pacifist", "battle system", "tutorial"],
   },
+  {
+    slug: "valheim-first-base-video",
+    title: "Valheim: A first base that survives the first raids",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "valheim",
+    thumbnailImage: "/images/games/valheim/screenshot-05.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering shelter, smoke ventilation, food slots, Eikthyr, and the first cautious voyage.",
+    url: youtubeSearchUrl("Valheim beginner guide first base food Eikthyr sailing"),
+    placeholder: true,
+    tags: ["beginner", "base building", "food", "eikthyr", "sailing", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

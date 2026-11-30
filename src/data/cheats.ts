@@ -166,12 +166,23 @@ const FACTORIO_SOURCES = [
 
 const KINGDOM_COME_SOURCES = [
   {
-    label: "Kingdom Come: Deliverance Wiki — Console commands",
+    label: "Kingdom Come: Deliverance Wiki - Console commands",
     url: "https://kingdomcomedeliverance.wiki.gg/wiki/Console_commands",
   },
   {
-    label: "PC Gamer — Kingdom Come: Deliverance console commands",
+    label: "PC Gamer - Kingdom Come: Deliverance console commands",
     url: "https://www.pcgamer.com/kingdom-come-deliverance-console-commands/",
+  },
+];
+
+const VALHEIM_SOURCES = [
+  {
+    label: "Valheim Wiki - Console Commands",
+    url: "https://valheim.fandom.com/wiki/Console_Commands",
+  },
+  {
+    label: "PC Gamer - Valheim console commands",
+    url: "https://www.pcgamer.com/valheim-console-commands/",
   },
 ];
 
@@ -1829,6 +1840,118 @@ export const cheats: Cheat[] = [
       sources: KINGDOM_COME_SOURCES,
     },
     tags: ["items", "inventory", "devmode", "console command", "pc"],
+  },
+  {
+    slug: "valheim-enable-console",
+    title: "Enable the Valheim console",
+    gameSlug: "valheim",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "In Steam, right-click Valheim, open Properties, and add -console to Launch Options. Launch the game, then press F5 to open the console.",
+    code: "-console",
+    whatItDoes:
+      "Adds the developer console to the game. The console is the entry point for Valheim's cheat and debug commands.",
+    requirements:
+      "PC version. Close and relaunch the game after changing launch options. In multiplayer, some commands require server admin permissions.",
+    effects: [
+      "Unlocks the F5 console",
+      "Persists until the launch option is removed",
+      "Does not itself change the world",
+      "Some commands require admin rights in multiplayer",
+    ],
+    achievementWarning: false,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Valheim Wiki documents the -console launch option and the F5 console. Current builds use devcommands to unlock cheat commands; older guides may mention imacheater.",
+      sources: VALHEIM_SOURCES,
+    },
+    tags: ["console", "launch option", "pc", "cheats"],
+  },
+  {
+    slug: "valheim-devcommands",
+    title: "Unlock developer commands",
+    gameSlug: "valheim",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "After enabling the console, press F5, type devcommands, and press Enter. Older guides may use imacheater instead, but current builds use devcommands.",
+    code: "devcommands",
+    whatItDoes:
+      "Unlocks the developer command set used for spawning items, toggling god mode, and other debug actions.",
+    requirements:
+      "PC version with -console enabled. In multiplayer, run the command as a server admin. Commands can affect the world for every player.",
+    effects: [
+      "Enables cheat and debug commands",
+      "Remains active for the session",
+      "Works in local worlds and on servers with admin rights",
+      "Does not grant items or abilities by itself",
+    ],
+    achievementWarning: false,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Valheim Wiki lists devcommands as the current command that enables cheat commands, replacing the older imacheater command.",
+      sources: VALHEIM_SOURCES,
+    },
+    tags: ["devcommands", "cheats", "console command", "pc"],
+  },
+  {
+    slug: "valheim-god-mode",
+    title: "Toggle god mode",
+    gameSlug: "valheim",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Open the console with F5, enter devcommands, then enter god. Run god again to turn the effect off.",
+    code: "god",
+    whatItDoes:
+      "Toggles invulnerability for the player, preventing most forms of damage while the command is active.",
+    requirements:
+      "PC version with the console enabled and devcommands unlocked. Intended for testing and sandbox play; it changes the challenge of combat.",
+    effects: [
+      "Toggles player invulnerability",
+      "Does not automatically restore health",
+      "Can be turned off by running the command again",
+      "Does not protect structures from damage",
+    ],
+    achievementWarning: false,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Valheim Wiki documents god as a toggle that makes the player invulnerable. It requires devcommands to be active.",
+      sources: VALHEIM_SOURCES,
+    },
+    tags: ["god mode", "invulnerability", "console command", "pc"],
+  },
+  {
+    slug: "valheim-spawn-items",
+    title: "Spawn items or creatures",
+    gameSlug: "valheim",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Enable devcommands, then use spawn followed by an item or creature name. For example, spawn Wood 50 creates 50 wood. The optional level argument applies to creature spawns.",
+    code: "spawn [item] [amount] [level]",
+    whatItDoes:
+      "Spawns the named item or creature near the player. Item and creature names use Valheim's internal prefab names rather than always matching the display name.",
+    requirements:
+      "PC version with devcommands active. Spawning resources bypasses normal progression, and spawning creatures can create immediate danger. Save before experimenting.",
+    effects: [
+      "Spawns the requested item or creature",
+      "Amount and level are optional arguments",
+      "Uses internal prefab names",
+      "Can clutter the world or create hostile encounters",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The Valheim Wiki documents the spawn command, its optional amount and level arguments, and the need to enable devcommands first.",
+      sources: VALHEIM_SOURCES,
+    },
+    tags: ["spawn", "items", "creatures", "console command", "pc"],
   },
 ];
 

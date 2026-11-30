@@ -2971,4 +2971,67 @@ export const games: Game[] = [
     popularity: 93,
     relatedGames: ["celeste", "hollow-knight", "slay-the-spire"],
   },
+  {
+    slug: "valheim",
+    title: "Valheim",
+    tagline:
+      "A Viking survival world where the first roof matters more than the first battle.",
+    genres: ["Survival", "Open-world", "Co-op"],
+    developer: "Iron Gate AB",
+    publisher: "Coffee Stain Publishing",
+    releaseDate: "2021-02-02",
+    releaseYear: 2021,
+    platforms: ["PC", "macOS", "Linux", "Xbox Series X|S", "Xbox One"],
+    modes: ["Single-player", "Online co-op"],
+    coverImage: "/images/games/valheim/cover.jpg",
+    coverAlt: "Official cover art for Valheim",
+    heroImage: "/images/games/valheim/hero.jpg",
+    heroAlt: "A blue troll stands among dark trees in Valheim",
+    screenshots: [
+      {
+        src: "/images/games/valheim/screenshot-01.jpg",
+        alt: "A Viking longship sails across calm water at sunset in Valheim",
+      },
+      {
+        src: "/images/games/valheim/screenshot-02.jpg",
+        alt: "A longship with a striped sail travels past a forested shore in Valheim",
+      },
+      {
+        src: "/images/games/valheim/screenshot-03.jpg",
+        alt: "A player stands before a glowing rune door in a stone crypt in Valheim",
+      },
+      {
+        src: "/images/games/valheim/screenshot-04.jpg",
+        alt: "A blue troll looms over the player in a sunlit forest in Valheim",
+      },
+      {
+        src: "/images/games/valheim/screenshot-05.jpg",
+        alt: "A player builds in a snowy biome while a stone structure rises nearby in Valheim",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Valheim by Iron Gate AB / Coffee Stain Publishing. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/892970/Valheim/",
+    accent: "#7FA7B8",
+    description:
+      "A Norse survival game about building a longhouse, sailing between biomes, and fighting the creatures that guard the world tree.",
+    overview: [
+      "Valheim drops a Viking into the tenth world and asks them to survive with stone, wood, and a lot of walking. The loop is familiar survival crafting: gather resources, build a shelter, cook food, and push into harder biomes.",
+      "What sets it apart is the scale and the sailing. Bosses gate new abilities and resources, while longships turn exploration into a voyage with weather, cargo, and dangerous coastlines. The game supports solo play and small co-op servers, and after several years in early access it reached 1.0 in September 2026.",
+    ],
+    funFact:
+      "The world is procedurally generated, but the biome progression is fixed by bosses. Defeating a boss often unlocks a new resource or ability that changes how the next biome can be approached.",
+    tags: [
+      "valheim",
+      "viking",
+      "survival",
+      "co-op",
+      "sailing",
+      "base building",
+      "norse",
+    ],
+    featured: true,
+    popularity: 92,
+    relatedGames: ["minecraft", "terraria", "factorio"],
+  },
 ];
