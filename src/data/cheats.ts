@@ -186,6 +186,17 @@ const VALHEIM_SOURCES = [
   },
 ];
 
+const PROJECT_ZOMBOID_SOURCES = [
+  {
+    label: "PZ Wiki - Debug mode",
+    url: "https://pzwiki.net/wiki/Debug_mode",
+  },
+  {
+    label: "PZ Wiki - Console commands",
+    url: "https://pzwiki.net/wiki/Console_commands",
+  },
+];
+
 export const cheats: Cheat[] = [
   {
     slug: "minecraft-creative-mode",
@@ -1952,6 +1963,115 @@ export const cheats: Cheat[] = [
       sources: VALHEIM_SOURCES,
     },
     tags: ["spawn", "items", "creatures", "console command", "pc"],
+  },
+  {
+    slug: "project-zomboid-enable-debug",
+    title: "Enable debug mode",
+    gameSlug: "project-zomboid",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "In Steam, right-click Project Zomboid, open Properties, and add -debug to Launch Options. Close and relaunch the game.",
+    code: "-debug",
+    whatItDoes:
+      "Starts Project Zomboid with developer tools enabled, including the debug menu and additional in-game panels.",
+    requirements:
+      "PC version. Back up the save before experimenting; debug tools can alter the world, inventory, and character state. Multiplayer servers may restrict these tools.",
+    effects: [
+      "Adds the debug menu",
+      "Exposes item and vehicle spawning tools",
+      "Shows additional developer information",
+      "Can change the current save if tools are used",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The PZ Wiki documents the -debug launch option and the debug menu. The tools are intended for development and testing, not normal play.",
+      sources: PROJECT_ZOMBOID_SOURCES,
+    },
+    tags: ["debug mode", "launch option", "pc", "developer tools"],
+  },
+  {
+    slug: "project-zomboid-debug-menu",
+    title: "Open the debug menu",
+    gameSlug: "project-zomboid",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Launch the game with -debug, then open the debug menu from the main menu or the in-game debug panel. The exact placement depends on the game version.",
+    whatItDoes:
+      "Provides access to item spawning, vehicle spawning, player tools, world controls, and other developer functions.",
+    requirements:
+      "PC version with -debug enabled. Some options only work in a local game, and multiplayer servers may block or ignore debug actions.",
+    effects: [
+      "Opens the developer tool panel",
+      "Includes item and vehicle spawners",
+      "Includes player and world tools",
+      "Can change the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The PZ Wiki documents the debug menu and the tools it exposes. Menu layout has changed across builds, so the in-game labels may differ.",
+      sources: PROJECT_ZOMBOID_SOURCES,
+    },
+    tags: ["debug menu", "developer tools", "pc", "spawn"],
+  },
+  {
+    slug: "project-zomboid-god-mode",
+    title: "Toggle god mode for a player",
+    gameSlug: "project-zomboid",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Enable debug mode, open the debug menu, and use the god-mode or invulnerability option for the selected player. Turn it off when you are done testing.",
+    whatItDoes:
+      "Prevents the selected character from taking normal damage while the debug option is active.",
+    requirements:
+      "PC version with -debug enabled. Intended for testing and sandbox play; it removes much of the survival challenge and can affect the save.",
+    effects: [
+      "Protects the selected player from normal damage",
+      "Does not change the rest of the world",
+      "Can be toggled off from the debug tools",
+      "Does not make the run legitimate for normal progression",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The PZ Wiki documents player invulnerability and god-mode options within the debug tools. Exact labels vary by build.",
+      sources: PROJECT_ZOMBOID_SOURCES,
+    },
+    tags: ["god mode", "invulnerability", "debug", "pc"],
+  },
+  {
+    slug: "project-zomboid-spawn-items",
+    title: "Spawn items from the debug menu",
+    gameSlug: "project-zomboid",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Enable debug mode, open the item spawner, search for an item, and place it in the world or add it to a container. Use the vehicle spawner for cars.",
+    whatItDoes:
+      "Creates the selected item or vehicle without requiring the normal loot or crafting path.",
+    requirements:
+      "PC version with -debug enabled. Spawning items bypasses progression and can clutter or destabilize a save if overused.",
+    effects: [
+      "Adds the selected item or vehicle",
+      "Bypasses normal loot and crafting",
+      "Can be used repeatedly",
+      "Changes the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The PZ Wiki documents the debug item and vehicle spawners. The exact menu path depends on the current build.",
+      sources: PROJECT_ZOMBOID_SOURCES,
+    },
+    tags: ["spawn", "items", "vehicles", "debug", "pc"],
   },
 ];
 

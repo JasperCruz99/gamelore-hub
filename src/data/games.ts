@@ -3034,4 +3034,68 @@ export const games: Game[] = [
     popularity: 92,
     relatedGames: ["minecraft", "terraria", "factorio"],
   },
+  {
+    slug: "project-zomboid",
+    title: "Project Zomboid",
+    tagline:
+      "A quiet house, a broken window, and a story that ends the same way every time.",
+    genres: ["Survival", "Zombie", "Isometric"],
+    developer: "The Indie Stone",
+    publisher: "The Indie Stone",
+    releaseDate: "2013-11-08",
+    releaseYear: 2013,
+    platforms: ["PC", "macOS", "Linux"],
+    modes: ["Single-player", "Online co-op", "Online PvP"],
+    coverImage: "/images/games/project-zomboid/cover.jpg",
+    coverAlt: "Official cover art for Project Zomboid",
+    heroImage: "/images/games/project-zomboid/hero.jpg",
+    heroAlt:
+      "Spiffo the raccoon stands in front of a crowd of zombies in Project Zomboid",
+    screenshots: [
+      {
+        src: "/images/games/project-zomboid/screenshot-01.jpg",
+        alt: "A quiet Knox Country neighborhood at night in Project Zomboid",
+      },
+      {
+        src: "/images/games/project-zomboid/screenshot-02.jpg",
+        alt: "A large horde shambles through a suburban street in Project Zomboid",
+      },
+      {
+        src: "/images/games/project-zomboid/screenshot-03.jpg",
+        alt: "A snow-covered house beside a frozen lake in Project Zomboid",
+      },
+      {
+        src: "/images/games/project-zomboid/screenshot-04.jpg",
+        alt: "Survivors build a wooden base inside an unfinished room in Project Zomboid",
+      },
+      {
+        src: "/images/games/project-zomboid/screenshot-05.jpg",
+        alt: "A survivor moves through a dark alley past abandoned buildings in Project Zomboid",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Project Zomboid by The Indie Stone. Used for identification and commentary.",
+    imageSourceUrl:
+      "https://store.steampowered.com/app/108600/Project_Zomboid/",
+    accent: "#8A3B2E",
+    description:
+      "A hard zombie survival sim about a quiet house, an infected scratch, and the sound of a window breaking.",
+    overview: [
+      "Project Zomboid drops survivors into Knox Country during a zombie outbreak. The camera is isometric, but the simulation is detailed: hunger, thirst, fatigue, injuries, mood, weather, electricity, and noise all matter.",
+      "There is no winning. The goal is to survive longer, build a safe routine, and make decisions that do not get you killed. Multiplayer adds co-op and PvP, while the mod scene expands vehicles, maps, and quality-of-life tools.",
+    ],
+    funFact:
+      "The game's tagline is 'This is how you died.' Death is permanent by default, and even a small scratch can become a serious infection.",
+    tags: [
+      "zombies",
+      "survival",
+      "knox country",
+      "permadeath",
+      "base building",
+      "isometric",
+    ],
+    featured: true,
+    popularity: 91,
+    relatedGames: ["left-4-dead-2", "valheim", "fallout-4"],
+  },
 ];

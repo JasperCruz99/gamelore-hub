@@ -921,5 +921,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Valheim's world structure, altars, and environmental storytelling. It discusses the game's use of Norse mythology rather than presenting a complete lore chronology.",
   },
+  {
+    slug: "project-zomboid-this-is-how-you-died",
+    title: "Project Zomboid Is a Story About the End, Not a Cure",
+    gameSlug: "project-zomboid",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The tagline, the broadcast, and the permadeath loop frame survival as a story that already has an ending.",
+    paragraphs: [
+      "Project Zomboid opens with a simple promise: this is how you died. The phrasing matters. It does not promise a cure, a final boss, or a clean escape. It promises a story with an ending, and then asks how long you can delay it.",
+      "The Knox Event is presented through radio broadcasts, news reports, and the ordinary details of a quarantined American town. The game rarely turns the outbreak into a cutscene. Instead, the disaster is in the empty streets, the abandoned cars, and the fact that the people who used to live here are still walking around.",
+      "Base building is therefore temporary by design. A safe house is not a permanent home; it is a place to sleep between runs into a world that is getting worse. The player's attachment to a character makes every risk feel larger, and the permadeath rule gives the story its shape.",
+      "That is why the game's most memorable moments are often small: a close call at a window, a bad meal, a car that will not start. The end of the world is not a spectacle here. It is a routine that keeps interrupting itself.",
+    ],
+    tags: ["knox event", "permadeath", "story", "survival", "worldbuilding", "zombies"],
+    sourceNote:
+      "An editorial reading of Project Zomboid's premise, radio broadcasts, and survival structure. Contains mild spoilers for the game's opening situation and setting.",
+  },
 ];
 

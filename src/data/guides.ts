@@ -3682,4 +3682,88 @@ export const guides: Guide[] = [
     tags: ["beginner", "base building", "food", "eikthyr", "sailing", "survival"],
     featured: true,
   },
+  {
+    slug: "project-zomboid-first-week",
+    title: "Project Zomboid: Surviving the First Week",
+    gameSlug: "project-zomboid",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Find a safe house, manage noise, and avoid the fight you do not need. A spoiler-light plan for the first seven days.",
+    intro:
+      "Project Zomboid does not give you a hero's toolkit. You start with a house, a few supplies, and a world that is already ending. The first week is about building a routine that keeps you alive long enough to learn the systems.",
+    updatedAt: "2026-11-30",
+    author: EDITOR,
+    sections: [
+      {
+        id: "choose-a-safe-house",
+        heading: "Choose a safe house, not a fortress",
+        paragraphs: [
+          "Look for a house with a second floor, at least two exits, and a water source nearby. Curtains matter: they block line of sight and make a room less attractive to zombies. A small, controllable space is better than a large building with too many windows.",
+          "Do not barricade every opening on day one. You need a way out if a horde finds you, and a house that traps you is a coffin. Secure the room you sleep in first, then expand outward as you find tools and materials.",
+        ],
+        bullets: [
+          "Prefer a second-floor bedroom with a window escape.",
+          "Cover windows with sheets before the first night.",
+          "Keep a weapon and a bag near the bed.",
+          "Clear the immediate block before moving in.",
+        ],
+      },
+      {
+        id: "water-and-food",
+        heading: "Water and food are infrastructure",
+        paragraphs: [
+          "Collect pots, pans, water bottles, and canned food early. A can opener is worth carrying, and a cooking pot lets you purify water and prepare meals. Utilities will not last forever, so treat every working sink and refrigerator as a temporary resource.",
+          "Eat regularly and cook when you can. A full stomach supports healing and stamina, while hunger weakens everything else. Do not eat unknown food just because it is available; food poisoning is a bad way to lose a run.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Fill containers before the water stops",
+          body: "Bottles, pots, and bathtubs can hold water for later. When the taps run dry, a stocked house is worth more than a fancy weapon.",
+        },
+      },
+      {
+        id: "noise-is-the-enemy",
+        heading: "Noise is the real enemy",
+        paragraphs: [
+          "Running, breaking windows, car alarms, and gunshots all carry. Zombies are attracted to sound, and a single noisy mistake can pull a block's worth of them toward you. Crouch when moving through dangerous areas and close doors behind you.",
+          "Melee combat is quieter than firearms, but it is not silent. Fight one or two zombies at a time, use fences and windows to control approach angles, and retreat when a group starts to gather. A survivor who runs away lives to loot another day.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not fire a gun to solve a small problem",
+          body: "Guns are loud and can turn a manageable street into a horde. Save them for emergencies or for situations where the alternative is certain death.",
+        },
+      },
+      {
+        id: "scratches-and-infection",
+        heading: "Treat every scratch as serious",
+        paragraphs: [
+          "Injuries need cleaning and bandaging, and bites can transmit the infection. A scratch is not automatically fatal, but it is dangerous enough to change your plans. Rest, keep the wound clean, and watch for symptoms instead of pretending a bad roll did not happen.",
+          "Carry bandages and disinfectant when you can. If you are injured, avoid unnecessary fights and prioritize a safe place to recover. The game is designed around consequences; a survivor who ignores a wound often loses the run to a later mistake.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Infection changes the plan",
+          body: "If you are bitten, do not assume you have unlimited time. Secure your base, sort your gear, and decide what you want to do with the run.",
+        },
+      },
+      {
+        id: "build-a-daily-routine",
+        heading: "Build a daily routine",
+        paragraphs: [
+          "Loot in the morning, return before dark, and leave enough time to cook, clean, and repair. A routine reduces the number of decisions you make while tired or hungry, and it makes it easier to notice when something is wrong.",
+          "Check your moodles, your weapon condition, and your exits before you sleep. Keep a small go-bag with food, water, bandages, and a backup weapon. The goal is not to clear the map; it is to make it to tomorrow with options.",
+        ],
+        bullets: [
+          "Loot nearby houses first and expand your radius slowly.",
+          "Return home before sunset while you are still learning.",
+          "Repair or replace your main weapon before it breaks.",
+          "Keep one bag packed for an emergency evacuation.",
+        ],
+      },
+    ],
+    tags: ["beginner", "safe house", "noise", "infection", "survival", "knox country"],
+    featured: true,
+  },
 ];

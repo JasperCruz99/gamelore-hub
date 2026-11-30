@@ -656,6 +656,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "base building", "food", "eikthyr", "sailing", "tutorial"],
   },
+  {
+    slug: "project-zomboid-first-week-video",
+    title: "Project Zomboid: A first week that does not end in a bite",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "project-zomboid",
+    thumbnailImage: "/images/games/project-zomboid/screenshot-04.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering safe houses, water storage, noise discipline, infection, and a sustainable daily routine.",
+    url: youtubeSearchUrl("Project Zomboid beginner guide first week safe house water infection"),
+    placeholder: true,
+    tags: ["beginner", "safe house", "water", "infection", "survival", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [
