@@ -2653,4 +2653,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "outer-wilds",
     note: "No official cheat codes or built-in console. Progress is knowledge-based, and debug tools require unofficial modifications. Use the ship log and your own notes; external trainers and save editors are outside this hub's scope.",
   },
+  {
+    gameSlug: "deep-rock-galactic",
+    note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or multiplayer sessions, so this hub does not cover them. Use hazard levels, class upgrades, and team play to adjust difficulty.",
+  },
 ];

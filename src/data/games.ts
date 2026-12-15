@@ -3563,4 +3563,69 @@ export const games: Game[] = [
     popularity: 90,
     relatedGames: ["baldurs-gate-3", "darkest-dungeon", "starfield"],
   },
+  {
+    slug: "deep-rock-galactic",
+    title: "Deep Rock Galactic",
+    tagline:
+      "A co-op mining trip where the cave is the enemy and the drop pod is the finish line.",
+    genres: ["Co-op FPS", "Action", "Mining"],
+    developer: "Ghost Ship Games",
+    publisher: "Coffee Stain Publishing",
+    releaseDate: "2020-05-13",
+    releaseYear: 2020,
+    platforms: ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X|S"],
+    modes: ["Single-player", "Online co-op"],
+    coverImage: "/images/games/deep-rock-galactic/cover.jpg",
+    coverAlt: "Official cover art for Deep Rock Galactic",
+    heroImage: "/images/games/deep-rock-galactic/hero.jpg",
+    heroAlt:
+      "A dwarf operates a massive drill in a golden cavern in Deep Rock Galactic",
+    screenshots: [
+      {
+        src: "/images/games/deep-rock-galactic/screenshot-01.jpg",
+        alt: "A dwarf fires a weapon at glowing alien creatures in an icy cave in Deep Rock Galactic",
+      },
+      {
+        src: "/images/games/deep-rock-galactic/screenshot-02.jpg",
+        alt: "A dwarf stands in a character customization screen in Deep Rock Galactic",
+      },
+      {
+        src: "/images/games/deep-rock-galactic/screenshot-03.jpg",
+        alt: "A squad of dwarves stands together in a cavern in Deep Rock Galactic",
+      },
+      {
+        src: "/images/games/deep-rock-galactic/screenshot-04.jpg",
+        alt: "A green-lit cavern with machinery and platforms in Deep Rock Galactic",
+      },
+      {
+        src: "/images/games/deep-rock-galactic/screenshot-05.jpg",
+        alt: "Dwarves fire blue energy beams in a dark cave in Deep Rock Galactic",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Deep Rock Galactic by Ghost Ship Games / Coffee Stain Publishing. Used for identification and commentary.",
+    imageSourceUrl:
+      "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+    accent: "#D98B2B",
+    description:
+      "A cooperative first-person shooter about four dwarves, a corporate mining quota, and caves that do not want you there.",
+    overview: [
+      "Deep Rock Galactic sends a team of up to four dwarves into procedurally generated caves on Hoxxes IV. Each mission has a corporate objective: mine morkite, collect eggs, build pipelines, or escort a drilldozer, while swarms of alien bugs try to stop you.",
+      "The game is built around class teamwork. Scouts light caves and reach high ledges, Engineers build platforms and turrets, Drillers carve tunnels, and Gunners provide firepower and zip lines. Missions are short, rewards are cosmetic and upgrade-focused, and the cave generation keeps objectives from feeling identical.",
+    ],
+    funFact:
+      "The caves are fully destructible and procedurally generated. Drillers can carve tunnels through terrain, which means the shortest route to an objective is sometimes one the player makes.",
+    tags: [
+      "co-op",
+      "fps",
+      "dwarves",
+      "mining",
+      "procedural",
+      "ghost ship",
+      "hoxxes",
+    ],
+    featured: true,
+    popularity: 91,
+    relatedGames: ["left-4-dead-2", "factorio", "project-zomboid"],
+  },
 ];

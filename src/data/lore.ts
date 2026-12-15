@@ -1065,5 +1065,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of XCOM 2's premise, Avenger base, and campaign structure. Contains mild spoilers for the game's setting and strategic framing.",
   },
+  {
+    slug: "deep-rock-galactic-corporate-frontier",
+    title: "Hoxxes IV Is a Company Town With Teeth",
+    gameSlug: "deep-rock-galactic",
+    type: "Worldbuilding",
+    spoiler: "none",
+    excerpt:
+      "Deep Rock Galactic's comedy works because the dwarves are workers, the company is a bureaucracy, and the planet is a hostile workplace.",
+    paragraphs: [
+      "Deep Rock Galactic is set in a future where a mining corporation owns the operation, the equipment, and probably the paperwork. The dwarves are employees sent into a planet that eats machinery, and the game's tone is less heroic adventure than a very dangerous shift with good benefits.",
+      "The corporate satire is in the details. Mission Control gives orders over a crackling radio, the drop pod is a company vehicle, and the objectives are quotas. The dwarves' bravado and the repeated cry of Rock and Stone read as solidarity among workers who know the company does not care about them individually.",
+      "Hoxxes IV is an ecosystem rather than a dungeon. Glyphid swarms react to noise and light, caves collapse and regenerate, and the environment is fully destructible. The planet is not a puzzle box with a final boss; it is a workplace hazard that keeps producing new emergencies.",
+      "That is why the game's stories are usually about the team. A heroic last stand, a rescue under a swarm, or a mad dash to the drop pod matters because the players made it happen together. The lore is thin on purpose; the camaraderie is the setting.",
+    ],
+    tags: ["deep rock galactic", "hoxxes", "corporate satire", "dwarves", "co-op", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of Deep Rock Galactic's setting, mission barks, and cooperative structure. It does not treat the game's corporate satire as a complete external timeline.",
+  },
 ];
 

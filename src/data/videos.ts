@@ -760,6 +760,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "tactics", "cover", "squad", "avatar project", "tutorial"],
   },
+  {
+    slug: "deep-rock-galactic-first-shift-video",
+    title: "Deep Rock Galactic: Greenbeard tips for classes, caves, and co-op",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "deep-rock-galactic",
+    thumbnailImage: "/images/games/deep-rock-galactic/screenshot-01.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering class roles, the terrain scanner, nitra and resupply, swarms, objectives, and extraction.",
+    url: youtubeSearchUrl("Deep Rock Galactic beginner guide classes terrain scanner co-op tips"),
+    placeholder: true,
+    tags: ["beginner", "co-op", "classes", "terrain scanner", "nitra", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

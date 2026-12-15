@@ -4282,4 +4282,88 @@ export const guides: Guide[] = [
     tags: ["beginner", "strategy", "tactics", "avatar project", "squad", "research"],
     featured: true,
   },
+  {
+    slug: "deep-rock-galactic-first-shift",
+    title: "Deep Rock Galactic: Your First Shift as a Greenbeard",
+    gameSlug: "deep-rock-galactic",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Pick a class, learn the terrain scanner, and stay with your team. Rock and Stone is optional but recommended.",
+    intro:
+      "Deep Rock Galactic is friendly to new players as long as they communicate and stay near the team. The caves are dangerous, but most failures come from wandering off, running out of ammo, or forgetting that the objective is a team job.",
+    updatedAt: "2026-12-01",
+    author: EDITOR,
+    sections: [
+      {
+        id: "choose-a-class",
+        heading: "Choose a class that matches your instincts",
+        paragraphs: [
+          "Every class can mine, shoot, and revive, but each has a specialty. Scouts light the cave and reach high places, Engineers build platforms and turrets, Drillers carve tunnels and clear swarms, and Gunners bring heavy firepower and zip lines.",
+          "Try each class for a mission or two before deciding on a main. The class you enjoy playing is more important than the one a guide calls best, and a team with four of the same class can still succeed if everyone works together.",
+        ],
+        bullets: [
+          "Scout: flares, grappling hook, high mobility.",
+          "Engineer: platforms, sentries, area denial.",
+          "Driller: drills, flamethrower, tunnels.",
+          "Gunner: minigun, shield, zip lines.",
+        ],
+      },
+      {
+        id: "read-the-terrain-scanner",
+        heading: "The terrain scanner is your map",
+        paragraphs: [
+          "Hold the map key to open the terrain scanner. It shows the cave layout, objectives, teammates, and the path back to the drop pod. Check it when you enter a new cavern and before you start digging.",
+          "Ping objectives and resources for your team. A quick ping is often faster than voice chat, and it helps newer players see what matters. If you find nitra or the main objective, mark it so the team can plan.",
+        ],
+        callout: {
+          type: "tip",
+          title: "The cave is not a straight line",
+          body: "Look up and down, not just forward. Many objectives are on ceilings, behind walls, or below the floor you are standing on.",
+        },
+      },
+      {
+        id: "stay-with-the-team",
+        heading: "Teamwork is the difficulty setting",
+        paragraphs: [
+          "Stick close enough to revive a teammate and far enough apart to avoid one explosion wiping the squad. When a swarm starts, group up, use your class tools, and focus on staying alive instead of chasing every bug.",
+          "If you go down, a teammate can revive you. If everyone goes down, the mission fails. That makes positioning and communication more valuable than individual heroics. The drop pod will not wait for stragglers.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not call the drop pod alone",
+          body: "The evacuation timer starts when someone calls the pod. Make sure the team is ready to leave before you press the button.",
+        },
+      },
+      {
+        id: "ammo-and-nitra",
+        heading: "Manage ammo and nitra",
+        paragraphs: [
+          "Resupply pods cost nitra, and a team that runs out of ammo in a long cave is in trouble. Mine nitra when you see it, but do not call a resupply pod in the middle of a fight unless you need it immediately.",
+          "Use your class tools to save ammo and create space. Flares reveal threats before they reach you, platforms give you a height advantage, and shields can turn a losing fight into a revive. Communication is cheaper than a failed mission.",
+        ],
+        bullets: [
+          "Collect nitra as you explore, not only when ammo is low.",
+          "Call resupply pods in a safe spot when possible.",
+          "Use flares before entering dark caverns.",
+          "Save shields and other panic tools for emergencies.",
+        ],
+      },
+      {
+        id: "learn-the-objectives",
+        heading: "Start on lower hazards and learn the objectives",
+        paragraphs: [
+          "Each mission type has its own rhythm: mining morkite is about routes, egg hunts are about clearing rooms, pipelines are about building a path, and escort missions are about keeping the drilldozer moving. Learn one objective at a time on Hazard 1 or 2.",
+          "Assignments and promotions give you goals, but they are not a race. Stay on a lower hazard until the controls and class tools feel natural. A successful extraction at Hazard 2 teaches more than a failed attempt at Hazard 4.",
+        ],
+        callout: {
+          type: "note",
+          title: "No dwarf left behind",
+          body: "The mission is not over until everyone is on the drop pod. Turn around for a downed teammate when it is safe, and do not leave someone behind just because the timer is close.",
+        },
+      },
+    ],
+    tags: ["beginner", "co-op", "classes", "terrain scanner", "nitra", "hazard"],
+    featured: true,
+  },
 ];
