@@ -3291,4 +3291,68 @@ export const games: Game[] = [
     popularity: 91,
     relatedGames: ["hollow-knight", "celeste", "dead-cells"],
   },
+  {
+    slug: "outer-wilds",
+    title: "Outer Wilds",
+    tagline:
+      "A tiny solar system, a 22-minute loop, and a mystery that only knowledge can solve.",
+    genres: ["Action-adventure", "Exploration", "Mystery"],
+    developer: "Mobius Digital",
+    publisher: "Annapurna Interactive",
+    releaseDate: "2020-06-18",
+    releaseYear: 2020,
+    platforms: ["PC", "PS4", "Xbox One", "Nintendo Switch"],
+    modes: ["Single-player"],
+    coverImage: "/images/games/outer-wilds/cover.jpg",
+    coverAlt: "Official cover art for Outer Wilds",
+    heroImage: "/images/games/outer-wilds/hero.jpg",
+    heroAlt:
+      "A campfire burns beneath a starry sky on Timber Hearth in Outer Wilds",
+    screenshots: [
+      {
+        src: "/images/games/outer-wilds/screenshot-01.jpg",
+        alt: "A Hearthian settlement and observatory sit beneath a bright sun in Outer Wilds",
+      },
+      {
+        src: "/images/games/outer-wilds/screenshot-02.jpg",
+        alt: "A Nomai wall of glowing spiral writing beside a translator device in Outer Wilds",
+      },
+      {
+        src: "/images/games/outer-wilds/screenshot-03.jpg",
+        alt: "An anglerfish drifts through fog in the Dark Bramble in Outer Wilds",
+      },
+      {
+        src: "/images/games/outer-wilds/screenshot-04.jpg",
+        alt: "A cluttered wooden interior with shelves and equipment in Outer Wilds",
+      },
+      {
+        src: "/images/games/outer-wilds/screenshot-05.jpg",
+        alt: "A Hearthian sits beside a campfire under a dark sky in Outer Wilds",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Outer Wilds by Mobius Digital / Annapurna Interactive. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/753640/Outer_Wilds/",
+    accent: "#D98A3C",
+    description:
+      "A handcrafted space mystery about a small solar system stuck in a time loop and the knowledge you carry between attempts.",
+    overview: [
+      "Outer Wilds puts players in the boots of a Hearthian explorer on the eve of their first launch. The solar system is small, strange, and fully simulated: planets orbit, sand flows, storms move, and a supernova ends the loop after roughly 22 minutes.",
+      "There are no upgrades to grind and no combat to master. Progress comes from understanding: a translated message, a discovered route, or a connection between two places lets you reach somewhere you could not before. The game is at its best when you follow curiosity and keep your own notes.",
+    ],
+    funFact:
+      "The solar system runs on a clock. Sand drains from one planet to another, a tornado lifts objects on another, and the sun's collapse is on a fixed timer, so places change depending on when you visit.",
+    tags: [
+      "space",
+      "time loop",
+      "exploration",
+      "mystery",
+      "nomai",
+      "knowledge",
+      "indie",
+    ],
+    featured: true,
+    popularity: 93,
+    relatedGames: ["subnautica", "portal-2", "disco-elysium"],
+  },
 ];

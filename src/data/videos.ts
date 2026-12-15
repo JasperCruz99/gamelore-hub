@@ -708,6 +708,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "bosses", "parry", "weapons", "simple mode", "tutorial"],
   },
+  {
+    slug: "outer-wilds-first-loop-video",
+    title: "Outer Wilds: Getting started without spoiling the mystery",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "outer-wilds",
+    thumbnailImage: "/images/games/outer-wilds/screenshot-02.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering the ship log, the 22-minute loop, reading Nomai text, and exploring without a full walkthrough.",
+    url: youtubeSearchUrl("Outer Wilds beginner guide no spoilers ship log time loop"),
+    placeholder: true,
+    tags: ["beginner", "time loop", "ship log", "exploration", "spoiler light", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

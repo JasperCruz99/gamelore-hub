@@ -3991,4 +3991,69 @@ export const guides: Guide[] = [
     tags: ["beginner", "bosses", "parry", "weapons", "simple mode", "co-op"],
     featured: true,
   },
+  {
+    slug: "outer-wilds-first-loop",
+    title: "Outer Wilds: How to Start Without Spoiling the Mystery",
+    gameSlug: "outer-wilds",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Follow the signals, keep notes, and treat the time loop as a schedule rather than a failure.",
+    intro:
+      "Outer Wilds is a game about being curious in a place that is designed to be investigated. It gives you very little direction on purpose. This guide covers the habits that make the first loops productive without naming the discoveries you are meant to make yourself.",
+    updatedAt: "2026-12-01",
+    author: EDITOR,
+    sections: [
+      {
+        id: "let-curiosity-choose",
+        heading: "Let curiosity pick the first destination",
+        paragraphs: [
+          "Talk to the Hearthians around the village before you leave. They introduce the solar system, the ship, and the equipment you will use. Once you launch, the ship log records what you have seen and hints at what is still unresolved.",
+          "You do not need to visit every planet in a fixed order. Pick the signal or landmark that interests you, go there, and follow the thread until it runs out. The game is built so that several mysteries can be pursued at once.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Use the ship log's rumor mode",
+          body: "The log connects clues and marks places with more to find. Check it after each loop instead of relying on memory alone.",
+        },
+      },
+      {
+        id: "treat-the-loop-as-a-schedule",
+        heading: "Treat the 22-minute loop as a schedule",
+        paragraphs: [
+          "The supernova is not a punishment. It is a timer that changes what is possible. Some locations are only accessible early in the loop, while others open up as the planets move. Rest at a campfire if you need to pass time quickly.",
+          "If you are close to a discovery when the loop ends, you still keep the knowledge. The next version of you can go straight back with a better plan. Do not feel pressure to finish everything in one attempt.",
+        ],
+      },
+      {
+        id: "take-notes-outside-the-game",
+        heading: "Take notes outside the game",
+        paragraphs: [
+          "The ship log is good, but a notebook is better for connecting clues across planets. Write down names, symbols, locations, and the time of day when something happens. The game rewards players who notice patterns.",
+          "Avoid reading a full walkthrough on the first playthrough. If you are stuck, look up the specific planet or mechanic you are missing rather than the solution to the whole mystery. The discoveries are the reward.",
+        ],
+        bullets: [
+          "Note which planet or moon each clue belongs to.",
+          "Record time-sensitive observations.",
+          "Revisit places after learning new information.",
+          "Ask a traveler or read a Nomai wall again when a clue stops making sense.",
+        ],
+      },
+      {
+        id: "learn-your-equipment",
+        heading: "Learn your equipment early",
+        paragraphs: [
+          "The jetpack, landing camera, scout launcher, and translator are your main tools. Practice matching velocity and landing gently before you attempt tricky maneuvers. A clumsy landing can end a loop before you reach the mystery.",
+          "The translator is central to the game. Read both the text and the diagrams on Nomai walls; many clues are visual as well as verbal. The scout launcher can mark locations and test environments, so experiment with it.",
+        ],
+        callout: {
+          type: "note",
+          title: "No upgrades, no shame",
+          body: "There is no gear treadmill here. If a route feels impossible, you are probably missing a piece of knowledge rather than a power-up.",
+        },
+      },
+    ],
+    tags: ["beginner", "time loop", "ship log", "exploration", "notes", "spoiler light"],
+    featured: true,
+  },
 ];

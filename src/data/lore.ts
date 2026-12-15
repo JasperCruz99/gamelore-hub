@@ -993,5 +993,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Cuphead's overworld, boss introductions, and visual presentation. Contains mild spoilers for the game's framing and early bosses.",
   },
+  {
+    slug: "outer-wilds-knowledge-as-progression",
+    title: "In Outer Wilds, the Only Upgrade Is Understanding",
+    gameSlug: "outer-wilds",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The time loop erases progress, but the player's knowledge survives. That design turns discovery into the real progression system.",
+    paragraphs: [
+      "Outer Wilds resets the solar system every 22 minutes. Your ship returns to the launch pad, your fuel is refilled, and nothing you collected survives. The one thing that carries over is what you, the player, have learned.",
+      "That makes the game's progression unusual. A locked door is not opened by a better key; it is opened by knowing when the door appears, what the symbols mean, or which route avoids the hazard. The solar system is a clockwork puzzle, and the player is the only part that changes.",
+      "The Nomai writing reinforces the theme. Their story is uncovered through translation and archaeology rather than exposition, and their curiosity has consequences that the player gradually understands. Knowledge is presented as powerful and dangerous, not as a collectible.",
+      "The loop also makes failure cheap. A wrecked ship or a missed jump costs time, not progress. That design encourages experimentation and allows the game to be genuinely mysterious: the answer is often something you have to think of, not something you have to unlock.",
+    ],
+    tags: ["time loop", "knowledge", "exploration", "nomai", "design", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of Outer Wilds' time-loop structure, ship log, and Nomai text. It avoids describing specific puzzle solutions or late-game revelations.",
+  },
 ];
 
