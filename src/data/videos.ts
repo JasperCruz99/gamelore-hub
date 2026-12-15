@@ -734,6 +734,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "floors", "items", "health", "unlocks", "tutorial"],
   },
+  {
+    slug: "darkest-dungeon-first-expedition-video",
+    title: "Darkest Dungeon: Party roles, stress, and knowing when to retreat",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "darkest-dungeon",
+    thumbnailImage: "/images/games/darkest-dungeon/screenshot-01.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering formation, stress management, torchlight, provisions, retreating, and hamlet upgrades.",
+    url: youtubeSearchUrl("Darkest Dungeon beginner guide party stress torchlight retreat"),
+    placeholder: true,
+    tags: ["beginner", "party", "stress", "torchlight", "retreat", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

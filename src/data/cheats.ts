@@ -215,6 +215,17 @@ const ISAAC_SOURCES = [
   },
 ];
 
+const DARKEST_DUNGEON_SOURCES = [
+  {
+    label: "Official Darkest Dungeon Wiki - Cheating",
+    url: "https://darkestdungeon.wiki.gg/wiki/Cheating",
+  },
+  {
+    label: "Steam Community - Debug Input Guide",
+    url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3010073049",
+  },
+];
+
 export const cheats: Cheat[] = [
   {
     slug: "minecraft-creative-mode",
@@ -2283,6 +2294,118 @@ export const cheats: Cheat[] = [
       sources: ISAAC_SOURCES,
     },
     tags: ["debug", "damage", "console command", "pc"],
+  },
+  {
+    slug: "darkest-dungeon-enable-debug-input",
+    title: "Enable debug input",
+    gameSlug: "darkest-dungeon",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "In Steam, right-click Darkest Dungeon, open Properties, and add -enabledebuginput to Launch Options. While loaded into a save and not typing in a text field, you can also type debugon to toggle the debug input without the launch option.",
+    code: "-enabledebuginput",
+    whatItDoes:
+      "Enables developer debug hotkeys for the current game session. The hotkeys can change gold, heirlooms, stress, torchlight, hero stats, and combat state.",
+    requirements:
+      "PC version. Debug hotkeys are intended for testing and can change saves or bypass normal progression. Keep a backup save before experimenting.",
+    effects: [
+      "Enables the debug hotkey set",
+      "Works only while a save is loaded",
+      "Can be toggled with debugon or debugoff",
+      "Can change the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The Official Darkest Dungeon Wiki and the Steam Community Debug Input Guide both document -enabledebuginput and the debugon toggle.",
+      sources: DARKEST_DUNGEON_SOURCES,
+    },
+    tags: ["debug", "launch option", "hotkeys", "pc"],
+  },
+  {
+    slug: "darkest-dungeon-debugon",
+    title: "Toggle debug input inside a save",
+    gameSlug: "darkest-dungeon",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Load a save, make sure you are not typing in a text field, and type debugon to enable debug input. Type debugoff to disable it again.",
+    code: "debugon",
+    whatItDoes:
+      "Turns the debug hotkeys on or off without requiring the -enabledebuginput launch option.",
+    requirements:
+      "PC version. The command only works while a save is loaded and no text field is active. Debug input is intended for testing and can alter the save.",
+    effects: [
+      "Enables debug hotkeys",
+      "Turns off with debugoff",
+      "Requires a loaded save",
+      "Can change the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The Steam Community Debug Input Guide and the Darkest Dungeon Wiki document typing debugon and debugoff while a save is loaded.",
+      sources: DARKEST_DUNGEON_SOURCES,
+    },
+    tags: ["debug", "hotkeys", "toggle", "pc"],
+  },
+  {
+    slug: "darkest-dungeon-add-gold-heirlooms",
+    title: "Add gold, heirlooms, and shards",
+    gameSlug: "darkest-dungeon",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Enable debug input, return to the hamlet, and press Ctrl+E. The cheat adds gold and a stack of each heirloom and shard while the game is in the hamlet, not during a mission.",
+    code: "Ctrl+E",
+    whatItDoes:
+      "Adds 10,000 gold and 10 of each heirloom and shard to the player's resources.",
+    requirements:
+      "PC version with debug input enabled. Must be used while loaded into the hamlet. Changes the current save.",
+    effects: [
+      "Adds 10,000 gold",
+      "Adds 10 of each heirloom and shard",
+      "Only works in the hamlet",
+      "Changes the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The Official Darkest Dungeon Wiki lists Ctrl+E as a hamlet-only debug hotkey that adds 10k gold and 10 of each heirloom and shard.",
+      sources: DARKEST_DUNGEON_SOURCES,
+    },
+    tags: ["gold", "heirlooms", "hamlet", "debug", "pc"],
+  },
+  {
+    slug: "darkest-dungeon-heal-stress",
+    title: "Heal stress on the selected hero",
+    gameSlug: "darkest-dungeon",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Enable debug input, select a hero during a mission, and press F6 to clear that hero's stress. The hotkey works on the selected hero, so check your selection first.",
+    code: "F6",
+    whatItDoes:
+      "Removes all stress from the currently selected hero. It is one of the debug mode hotkeys available during a dungeon mission.",
+    requirements:
+      "PC version with debug input enabled. Must be used during a mission with a valid hero selected. Changes the current save.",
+    effects: [
+      "Removes all stress from the selected hero",
+      "Works only during a mission",
+      "Affects one hero at a time",
+      "Changes the current save",
+    ],
+    achievementWarning: false,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "The Official Darkest Dungeon Wiki lists F6 as a mission-only debug hotkey that heals all stress on the selected hero.",
+      sources: DARKEST_DUNGEON_SOURCES,
+    },
+    tags: ["stress", "heal", "debug", "hotkeys", "pc"],
   },
 ];
 

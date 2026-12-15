@@ -3427,4 +3427,77 @@ export const games: Game[] = [
     popularity: 92,
     relatedGames: ["hades", "dead-cells", "slay-the-spire"],
   },
+  {
+    slug: "darkest-dungeon",
+    title: "Darkest Dungeon",
+    tagline:
+      "A gothic dungeon crawler where the heroes are as dangerous as the monsters.",
+    genres: ["Turn-based RPG", "Dungeon crawler", "Gothic"],
+    developer: "Red Hook Studios",
+    publisher: "Red Hook Studios",
+    releaseDate: "2016-01-19",
+    releaseYear: 2016,
+    platforms: [
+      "PC",
+      "macOS",
+      "Linux",
+      "PS4",
+      "Xbox One",
+      "Nintendo Switch",
+      "PS Vita",
+    ],
+    modes: ["Single-player", "Online PvP (Butcher's Circus)"],
+    coverImage: "/images/games/darkest-dungeon/cover.jpg",
+    coverAlt: "Official cover art for Darkest Dungeon",
+    heroImage: "/images/games/darkest-dungeon/hero.jpg",
+    heroAlt:
+      "Two armed heroes stand in a dark corridor lit by red torchlight in Darkest Dungeon",
+    screenshots: [
+      {
+        src: "/images/games/darkest-dungeon/screenshot-01.jpg",
+        alt: "A party of heroes faces enemies in a torchlit ruin in Darkest Dungeon",
+      },
+      {
+        src: "/images/games/darkest-dungeon/screenshot-02.jpg",
+        alt: "The hamlet's buildings stand under a red sky in Darkest Dungeon",
+      },
+      {
+        src: "/images/games/darkest-dungeon/screenshot-03.jpg",
+        alt: "A hero's character sheet displays stats, skills, and equipment in Darkest Dungeon",
+      },
+      {
+        src: "/images/games/darkest-dungeon/screenshot-04.jpg",
+        alt: "A party advances through a blue-lit dungeon corridor in Darkest Dungeon",
+      },
+      {
+        src: "/images/games/darkest-dungeon/screenshot-05.jpg",
+        alt: "The Blacksmith offers weapon and armor upgrades in Darkest Dungeon",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Darkest Dungeon by Red Hook Studios. Used for identification and commentary.",
+    imageSourceUrl:
+      "https://store.steampowered.com/app/262060/Darkest_Dungeon/",
+    accent: "#8A3A2E",
+    description:
+      "A turn-based gothic RPG about stress, sacrifice, and managing a roster of flawed heroes in a ruined estate.",
+    overview: [
+      "Darkest Dungeon sends the player back to a crumbling estate above an ancient evil. Each expedition is a side-scrolling dungeon run with a party of four, turn-based combat, and a heavy emphasis on positioning, resources, and attrition.",
+      "The game's signature system is the stress meter. Heroes accumulate stress from darkness, traps, monsters, and each other; at high stress they become afflicted, and at full stress they can have a heart attack. Recovery happens in the hamlet between expeditions, where upgrades and roster management are as important as combat.",
+    ],
+    funFact:
+      "The narrator is voiced by Wayne June, whose baritone performance became one of the game's defining features. The art style uses heavy black shadows and exaggerated proportions inspired by dark comic-book illustration.",
+    tags: [
+      "gothic",
+      "stress",
+      "turn-based",
+      "dungeon crawler",
+      "red hook",
+      "lovecraftian",
+      "party",
+    ],
+    featured: true,
+    popularity: 89,
+    relatedGames: ["slay-the-spire", "dark-souls-iii", "baldurs-gate-3"],
+  },
 ];

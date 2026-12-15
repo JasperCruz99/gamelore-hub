@@ -4127,4 +4127,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "floors", "items", "health", "unlocks", "roguelike"],
     featured: true,
   },
+  {
+    slug: "darkest-dungeon-first-expedition",
+    title: "Darkest Dungeon: Your First Expedition and a Roster That Survives",
+    gameSlug: "darkest-dungeon",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Build a party with clear roles, treat stress as a second health bar, and learn when to retreat.",
+    intro:
+      "Darkest Dungeon is a game about attrition. A successful expedition is not the one that kills the most monsters; it is the one that returns with a party still able to go back out. This guide covers the habits that keep a roster alive through the early game.",
+    updatedAt: "2026-12-01",
+    author: EDITOR,
+    sections: [
+      {
+        id: "party-roles-and-rank",
+        heading: "Build a party with roles, not favorites",
+        paragraphs: [
+          "Heroes have preferred positions in the formation. A Crusader wants to be near the front, a Vestal wants to stay in the back and heal, and a Plague Doctor wants to sit behind the front line. Check where each skill can be used before you enter the dungeon.",
+          "A balanced early party usually has a front-line damage dealer, a healer, a stress healer or utility hero, and a ranged damage dealer. You do not need the perfect composition, but you do need a way to heal health and stress as well as deal damage.",
+        ],
+        bullets: [
+          "Place heroes where their skills can reach.",
+          "Bring a healer and a stress healer when you can.",
+          "Keep at least one hero who can hit the enemy back line.",
+          "Do not send a party with no provisions.",
+        ],
+      },
+      {
+        id: "stress-is-a-second-health-bar",
+        heading: "Stress is the real health bar",
+        paragraphs: [
+          "Stress accumulates from darkness, traps, enemy attacks, and unpleasant events. At high stress, a hero becomes afflicted and starts behaving badly; at full stress, they can suffer a heart attack. Stress does not disappear when the mission ends, so recovery in the hamlet is part of the loop.",
+          "Leave room in your provisions for stress relief. A Jester or Flagellant can help manage stress on the road, and the Abbey or Tavern can repair it between runs. Do not push a party with high stress into a boss fight just because the monsters are almost dead.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Afflictions are contagious",
+          body: "An afflicted hero can stress the rest of the party and refuse healing. If a run starts to spiral, retreat before the whole roster pays for it.",
+        },
+      },
+      {
+        id: "torchlight-and-provisions",
+        heading: "Torchlight and provisions are part of the strategy",
+        paragraphs: [
+          "Bright light reduces the chance of being surprised and lowers stress damage. Darker runs are more dangerous, though they can increase some rewards. For early expeditions, keep your torch level up until you are comfortable with the dungeon.",
+          "Pack food, shovels, torches, bandages, and keys. A shovel is not a luxury in a dungeon full of obstacles, and running out of food at the end of a run can turn a victory into a loss. Buy provisions based on the length of the expedition, not the size of your purse.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Retreat is a button, not a failure",
+          body: "Abandoning a quest costs some rewards, but it preserves the heroes and their gear. A living roster is worth more than a failed run's loot.",
+        },
+      },
+      {
+        id: "hamlet-is-part-of-the-run",
+        heading: "The hamlet is part of the run",
+        paragraphs: [
+          "Between expeditions, upgrade the Guild and Blacksmith so fresh heroes and veteran heroes stay useful. The Sanitarium removes quirks and diseases, while the Stage Coach brings in replacements. The hamlet is where a roster recovers and grows.",
+          "Do not spread upgrades evenly just to make the numbers go up. Decide which heroes are part of your core team and invest in them. Keep a few lower-level heroes available for easier missions so your veterans do not have to carry every expedition.",
+        ],
+        bullets: [
+          "Upgrade the Guild and Blacksmith early.",
+          "Use the Sanitarium to remove dangerous quirks.",
+          "Recruit replacements before you need them.",
+          "Retire or dismiss heroes who are too costly to maintain.",
+        ],
+      },
+    ],
+    tags: ["beginner", "party", "stress", "torchlight", "provisions", "hamlet"],
+    featured: true,
+  },
 ];

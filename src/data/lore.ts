@@ -1029,5 +1029,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of The Binding of Isaac's premise, item transformations, and visual style. Contains mild thematic spoilers but avoids detailed ending descriptions.",
   },
+  {
+    slug: "darkest-dungeon-estate-as-inheritance",
+    title: "The Estate Is an Inheritance You Did Not Earn",
+    gameSlug: "darkest-dungeon",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The Ancestor's mansion, the hamlet, and the ruins make Darkest Dungeon a story about legacy, guilt, and the cost of curiosity.",
+    paragraphs: [
+      "Darkest Dungeon begins with a letter from a relative who has done terrible things. The player inherits an estate, a ruined hamlet, and a dungeon full of consequences. The tone is established before the first fight: this is not a heroic rescue, but a cleanup.",
+      "The hamlet matters because it is fragile. The buildings are upgrades, but they are also a community trying to survive next to the source of its destruction. The Ancestor's narration fills in the history without making the player a witness to it; the ruins are evidence, not exposition.",
+      "The stress system turns that history inward. Heroes are not blank fantasy adventurers; they have quirks, fears, and breaking points. A dungeon can be cleared and still leave the party worse than it started, which is why the game feels more like a campaign of attrition than a power fantasy.",
+      "The cosmic horror underneath the estate gives the story its scale. The Ancestor's curiosity opened something that cannot be closed, and the player's job is to keep pushing back the dark long enough for another expedition. Victory is always temporary, and the game's narration never lets you forget it.",
+    ],
+    tags: ["ancestor", "hamlet", "estate", "stress", "gothic", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of Darkest Dungeon's framing, hamlet, narration, and stress systems. Contains mild spoilers for the game's premise and early lore.",
+  },
 ];
 
