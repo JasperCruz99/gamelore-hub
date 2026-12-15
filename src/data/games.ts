@@ -268,7 +268,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 98,
-    relatedGames: ["slay-the-spire", "the-witcher-3", "disco-elysium"],
+    relatedGames: ["xcom-2", "darkest-dungeon", "slay-the-spire"],
   },
   {
     slug: "minecraft",
@@ -470,9 +470,9 @@ export const games: Game[] = [
     featured: true,
     popularity: 87,
     relatedGames: [
+      "xcom-2",
       "mass-effect-legendary-edition",
       "the-elder-scrolls-v-skyrim",
-      "fallout-new-vegas",
     ],
   },
   {
@@ -613,9 +613,9 @@ export const games: Game[] = [
     featured: true,
     popularity: 93,
     relatedGames: [
+      "batman-arkham-knight",
       "elden-ring",
       "sekiro-shadows-die-twice",
-      "nier-automata",
     ],
   },
   {
@@ -682,9 +682,9 @@ export const games: Game[] = [
     featured: false,
     popularity: 90,
     relatedGames: [
+      "batman-arkham-knight",
       "dark-souls-iii",
       "elden-ring",
-      "god-of-war",
     ],
   },
   {
@@ -903,7 +903,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 93,
-    relatedGames: ["dead-cells", "slay-the-spire", "hollow-knight"],
+    relatedGames: ["binding-of-isaac-rebirth", "dead-cells", "slay-the-spire"],
   },
   {
     slug: "hollow-knight",
@@ -1048,7 +1048,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["la-noire", "baldurs-gate-3", "fallout-new-vegas"],
+    relatedGames: ["outer-wilds", "la-noire", "baldurs-gate-3"],
   },
   {
     slug: "fallout-new-vegas",
@@ -1402,8 +1402,8 @@ export const games: Game[] = [
     featured: true,
     popularity: 99,
     relatedGames: [
+      "batman-arkham-knight",
       "grand-theft-auto-iv",
-      "la-noire",
       "red-dead-redemption-2",
     ],
   },
@@ -1684,7 +1684,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 96,
-    relatedGames: ["portal", "half-life-2", "bioshock-remastered"],
+    relatedGames: ["outer-wilds", "portal", "half-life-2"],
   },
   {
     slug: "dark-souls-iii",
@@ -1748,7 +1748,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 95,
-    relatedGames: ["elden-ring", "sekiro-shadows-die-twice", "monster-hunter-world"],
+    relatedGames: ["darkest-dungeon", "elden-ring", "sekiro-shadows-die-twice"],
   },
   {
     slug: "mass-effect-legendary-edition",
@@ -2084,7 +2084,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["starfield", "minecraft", "bioshock-remastered"],
+    relatedGames: ["outer-wilds", "starfield", "minecraft"],
   },
   {
     slug: "fallout-4",
@@ -2287,7 +2287,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["project-zomboid", "doom-eternal", "portal-2"],
+    relatedGames: ["deep-rock-galactic", "project-zomboid", "doom-eternal"],
   },
   {
     slug: "the-elder-scrolls-iv-oblivion",
@@ -2759,7 +2759,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["rimworld", "minecraft", "age-of-empires-ii-definitive-edition"],
+    relatedGames: ["deep-rock-galactic", "rimworld", "minecraft"],
   },
   {
     slug: "slay-the-spire",
@@ -2832,7 +2832,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["dead-cells", "undertale", "hades"],
+    relatedGames: ["binding-of-isaac-rebirth", "darkest-dungeon", "dead-cells"],
   },
   {
     slug: "kingdom-come-deliverance",
@@ -3092,7 +3092,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["left-4-dead-2", "valheim", "rimworld"],
+    relatedGames: ["deep-rock-galactic", "left-4-dead-2", "valheim"],
   },
   {
     slug: "rimworld",
@@ -3226,7 +3226,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["cuphead", "hades", "celeste"],
+    relatedGames: ["binding-of-isaac-rebirth", "cuphead", "hades"],
   },
   {
     slug: "cuphead",

@@ -156,7 +156,9 @@ Sources:
   Portal, Left 4 Dead 2, The Elder Scrolls IV: Oblivion, The Sims 4,
   Age of Empires II: Definitive Edition, DOOM Eternal, Terraria, Celeste,
   Factorio, Slay the Spire, Kingdom Come: Deliverance, Undertale, Valheim,
-  Project Zomboid, RimWorld, Dead Cells, and Cuphead.
+  Project Zomboid, RimWorld, Dead Cells, Cuphead, Outer Wilds, The Binding of
+  Isaac: Rebirth, Darkest Dungeon, XCOM 2, Deep Rock Galactic, and Batman:
+  Arkham Knight.
 - Minecraft: official Minecraft key art and 1.21 screenshots from
   `minecraft.net`.
 

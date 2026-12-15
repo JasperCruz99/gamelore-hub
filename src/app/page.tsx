@@ -54,30 +54,30 @@ export const metadata: Metadata = {
 };
 
 const homeGameOrder = [
+  "outer-wilds",
+  "binding-of-isaac-rebirth",
+  "darkest-dungeon",
+  "xcom-2",
+  "deep-rock-galactic",
+  "batman-arkham-knight",
   "undertale",
   "valheim",
   "project-zomboid",
   "rimworld",
   "dead-cells",
   "cuphead",
-  "doom-eternal",
-  "terraria",
-  "celeste",
-  "factorio",
-  "slay-the-spire",
-  "kingdom-come-deliverance",
 ];
 
 const spotlightLoreSlugs = [
-  "undertale-mercy-as-mechanic",
-  "project-zomboid-this-is-how-you-died",
-  "rimworld-storyteller-as-author",
+  "outer-wilds-knowledge-as-progression",
+  "darkest-dungeon-estate-as-inheritance",
+  "xcom-2-avenger-as-home",
 ];
 
 const spotlightVideoSlugs = [
-  "valheim-first-base-video",
-  "project-zomboid-first-week-video",
-  "cuphead-first-bosses-video",
+  "outer-wilds-first-loop-video",
+  "binding-of-isaac-first-runs-video",
+  "deep-rock-galactic-first-shift-video",
 ];
 
 export default function HomePage() {
