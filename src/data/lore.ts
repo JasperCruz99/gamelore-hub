@@ -1047,5 +1047,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Darkest Dungeon's framing, hamlet, narration, and stress systems. Contains mild spoilers for the game's premise and early lore.",
   },
+  {
+    slug: "xcom-2-avenger-as-home",
+    title: "The Avenger Is a Home Built Inside a Stolen Ship",
+    gameSlug: "xcom-2",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "XCOM 2's resistance is small, mobile, and always one bad mission from collapse. The Avenger makes that fragility visible.",
+    paragraphs: [
+      "XCOM 2 begins with humanity defeated. ADVENT governs the cities, the alien administration controls the narrative, and the resistance is a scattering of people with stolen equipment and a ship that should not be theirs.",
+      "The Avenger is the campaign's home base, and its name is deliberate. It is a stolen alien supply vessel converted into a mobile headquarters, which makes the resistance's strategy visible: use the occupier's technology to move faster than the occupier expects.",
+      "The strategic layer turns that ship into a map of hard choices. Every scan, mission, and research project takes time, and the people aboard are not an unlimited resource. The Avenger feels like a home because it is small, crowded, and always in danger of being found.",
+      "The soldiers make that fragility personal. They have names, faces, and histories that the player helps create, and when one dies the campaign continues with a gap in the roster. XCOM 2 is less a story about winning a war than about keeping a small group of people alive long enough to keep fighting it.",
+    ],
+    tags: ["avenger", "resistance", "advent", "xcom", "worldbuilding", "occupation"],
+    sourceNote:
+      "An editorial reading of XCOM 2's premise, Avenger base, and campaign structure. Contains mild spoilers for the game's setting and strategic framing.",
+  },
 ];
 

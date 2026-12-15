@@ -4198,4 +4198,88 @@ export const guides: Guide[] = [
     tags: ["beginner", "party", "stress", "torchlight", "provisions", "hamlet"],
     featured: true,
   },
+  {
+    slug: "xcom-2-first-campaign",
+    title: "XCOM 2: A First Campaign Without Losing the Avenger",
+    gameSlug: "xcom-2",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Manage the Avatar clock, fight from cover, and build a squad instead of a collection of rookies.",
+    intro:
+      "XCOM 2 asks you to run a resistance movement and a tactical squad at the same time. The strategic layer controls how much time you have; the tactical layer decides whether the people you sent come back. This guide covers the first campaign without assuming perfect play.",
+    updatedAt: "2026-12-01",
+    author: EDITOR,
+    sections: [
+      {
+        id: "watch-the-avatar-clock",
+        heading: "The strategic layer sets the clock",
+        paragraphs: [
+          "The Avatar Project is the alien victory timer. It advances through story events and dark events, and it can end the campaign if it fills. You do not need to panic at the first red blocks, but you should always know how much time you have and which missions can reduce the project.",
+          "Build resistance contacts and radio relays to open new regions, and use the Geoscape to plan your next move. A campaign that ignores the strategic layer will eventually drown in alien upgrades even if the tactical missions are going well.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Progress, not perfection",
+          body: "You do not need to complete every mission or scan every site. Prioritize the ones that reduce the Avatar clock or improve your squad.",
+        },
+      },
+      {
+        id: "cover-and-action-economy",
+        heading: "Cover and action economy win missions",
+        paragraphs: [
+          "Every soldier usually gets two actions. Moving into the open uses both and leaves you vulnerable, while moving between cover and shooting is the basic rhythm of a good turn. Half cover is better than none; full cover is better than half.",
+          "Flanking removes an enemy's cover bonus, and grenades can destroy cover entirely. Overwatch is useful when you have no good shot or expect an enemy to move, but it is not a substitute for a plan. Do not sprint into fog of war and expect the squad to survive the ambush.",
+        ],
+        bullets: [
+          "End turns in cover whenever possible.",
+          "Use grenades to remove cover, not just to deal damage.",
+          "Flank enemies when you can do it without exposing your soldier.",
+          "Save a dash for emergencies rather than opening every turn with it.",
+        ],
+      },
+      {
+        id: "build-a-squad",
+        heading: "Build a squad, not a collection",
+        paragraphs: [
+          "Rangers, Specialists, Grenadiers, and Sharpshooters fill different roles. A balanced squad has someone who can scout, someone who can heal or hack, and enough firepower to remove priority targets. Bring a mix rather than five of the same class.",
+          "Soldiers improve by surviving missions, so rotating a few reliable troops is usually better than sending a new rookie on every dangerous operation. Keep a bench, but invest in the soldiers you trust. Losing a colonel hurts because the squad has learned to work together.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Permadeath is part of the campaign",
+          body: "A dead soldier does not come back. If a mission goes badly, extract what you can and accept the loss. Rebuilding is part of the resistance story.",
+        },
+      },
+      {
+        id: "research-and-engineering",
+        heading: "Research and engineering are a queue",
+        paragraphs: [
+          "Research unlocks better weapons, armor, and story progress. Engineering turns those discoveries into equipment and buildings. A common mistake is researching everything interesting and building nothing, so keep an eye on the Foundry and Proving Ground projects that improve your squad.",
+          "Upgrade weapons and armor for your active soldiers before expanding into every shiny project. A squad with better gear survives longer, and survivors are the real resource in XCOM 2. If a project does not improve the next mission, it can wait.",
+        ],
+        bullets: [
+          "Prioritize weapon and armor research that helps your current squad.",
+          "Check engineering projects after each major research unlock.",
+          "Do not ignore the Proving Ground and its experimental gear.",
+          "Train specialists for hacking and healing when the campaign allows.",
+        ],
+      },
+      {
+        id: "losses-and-recovery",
+        heading: "Accept losses and keep moving",
+        paragraphs: [
+          "XCOM 2 is designed to create setbacks. A missed 90% shot or a surprise pod can turn a clean mission into a rescue operation. The campaign is long enough that one bad mission is rarely the end, as long as you do not lose the Avenger's progress.",
+          "Ironman mode is not recommended for a first campaign. Reloading a bad turn is a legitimate way to learn the systems, but try to understand what went wrong before you reload. The goal is to build a resistance that can survive the next crisis.",
+        ],
+        callout: {
+          type: "note",
+          title: "The War of the Chosen is optional",
+          body: "The expansion adds factions, chosen enemies, and more systems. Play the base campaign first if you want a clearer introduction to the core loop.",
+        },
+      },
+    ],
+    tags: ["beginner", "strategy", "tactics", "avatar project", "squad", "research"],
+    featured: true,
+  },
 ];

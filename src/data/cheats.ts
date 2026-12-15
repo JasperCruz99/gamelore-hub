@@ -226,6 +226,17 @@ const DARKEST_DUNGEON_SOURCES = [
   },
 ];
 
+const XCOM_2_SOURCES = [
+  {
+    label: "GameWatcher - XCOM 2 console commands and cheats",
+    url: "https://www.gamewatcher.com/xcom-2-console-commands-and-cheats",
+  },
+  {
+    label: "Tweak.gg - How to enable and use the console in XCOM 2",
+    url: "https://tweak.gg/xcom2/blog/console-help",
+  },
+];
+
 export const cheats: Cheat[] = [
   {
     slug: "minecraft-creative-mode",
@@ -2406,6 +2417,118 @@ export const cheats: Cheat[] = [
       sources: DARKEST_DUNGEON_SOURCES,
     },
     tags: ["stress", "heal", "debug", "hotkeys", "pc"],
+  },
+  {
+    slug: "xcom-2-enable-console",
+    title: "Enable the developer console",
+    gameSlug: "xcom-2",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "In Steam, right-click XCOM 2, open Properties, and add -allowconsole to Launch Options. Launch the game and press the tilde (~) key or backslash (\\) to open the console in a mission or aboard the Avenger.",
+    code: "-allowconsole",
+    whatItDoes:
+      "Enables the developer console, which accepts commands for resources, facilities, technologies, soldier classes, and combat cheats.",
+    requirements:
+      "PC version. Console commands are developer tools and can change the campaign or affect achievement eligibility. Use a separate save for testing.",
+    effects: [
+      "Enables the console in missions and on the Avenger",
+      "Opens with the tilde or backslash key",
+      "Accepts case-insensitive commands",
+      "Can change the current campaign",
+    ],
+    achievementWarning: true,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "GameWatcher and Tweak.gg both document -allowconsole as the Steam launch option and describe opening the console with the tilde key.",
+      sources: XCOM_2_SOURCES,
+    },
+    tags: ["console", "launch option", "pc", "developer tools"],
+  },
+  {
+    slug: "xcom-2-give-resource",
+    title: "Add supplies, intel, or alien resources",
+    gameSlug: "xcom-2",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Open the console aboard the Avenger and enter GiveResource followed by the resource name and amount. For example, GiveResource Supplies 300 adds 300 supplies. Exit and re-enter a room on the Avenger to refresh the displayed total.",
+    code: "GiveResource Supplies 300",
+    whatItDoes:
+      "Adds the chosen quantity of a resource such as Supplies, Intel, EleriumDust, EleriumCore, or AlienAlloy to the campaign.",
+    requirements:
+      "PC version with the console enabled. The command generally requires you to already have at least one of the resource you are adding. Changes the current campaign.",
+    effects: [
+      "Adds the selected resource and amount",
+      "Works for supplies, intel, alloys, dust, and cores",
+      "Displayed totals may need a screen refresh",
+      "Changes the current campaign",
+    ],
+    achievementWarning: true,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "GameWatcher and Keengamer list GiveResource with resource names and quantities, and note that the displayed total updates after changing rooms on the Avenger.",
+      sources: XCOM_2_SOURCES,
+    },
+    tags: ["resources", "supplies", "intel", "console command", "pc"],
+  },
+  {
+    slug: "xcom-2-powerup",
+    title: "Enable mission god mode",
+    gameSlug: "xcom-2",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Open the console during a tactical mission and enter PowerUp. Enter PowerUp again to disable it. The effect does not carry between missions or save loads.",
+    code: "PowerUp",
+    whatItDoes:
+      "Turns on the game's mission god mode: infinite action points, no reloading required, most shots hit, and soldiers take no damage.",
+    requirements:
+      "PC version with the console enabled. Must be used during a mission and re-enabled after loading a save or starting a new battle. Some players report crashes when using it heavily.",
+    effects: [
+      "Grants infinite action points",
+      "Removes reloading requirements",
+      "Most shots hit",
+      "Soldiers take no damage",
+    ],
+    achievementWarning: true,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "GameWatcher and Keengamer document PowerUp as XCOM 2's mission god mode, note that it resets between battles and save loads, and warn about possible crashes.",
+      sources: XCOM_2_SOURCES,
+    },
+    tags: ["god mode", "powerup", "mission", "console command", "pc"],
+  },
+  {
+    slug: "xcom-2-take-no-damage",
+    title: "Toggle no damage in a mission",
+    gameSlug: "xcom-2",
+    type: "Console Command",
+    platform: "PC",
+    instructions:
+      "Open the console during a tactical mission and enter TakeNoDamage. Enter the command again to disable it.",
+    code: "TakeNoDamage",
+    whatItDoes:
+      "Toggles damage immunity for the squad during the current mission without granting the extra actions and accuracy of PowerUp.",
+    requirements:
+      "PC version with the console enabled. Must be used during a mission, and the toggle resets between battles or save loads.",
+    effects: [
+      "Soldiers take no damage while active",
+      "Does not grant unlimited actions",
+      "Toggles off with the same command",
+      "Resets between missions",
+    ],
+    achievementWarning: true,
+    saveWarning: true,
+    verification: {
+      status: "community-verified",
+      note: "GameWatcher and Keengamer list TakeNoDamage as a toggle that makes the squad immune to enemy damage during a mission.",
+      sources: XCOM_2_SOURCES,
+    },
+    tags: ["no damage", "invulnerability", "console command", "pc"],
   },
 ];
 

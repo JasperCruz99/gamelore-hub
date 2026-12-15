@@ -3500,4 +3500,67 @@ export const games: Game[] = [
     popularity: 89,
     relatedGames: ["slay-the-spire", "dark-souls-iii", "baldurs-gate-3"],
   },
+  {
+    slug: "xcom-2",
+    title: "XCOM 2",
+    tagline:
+      "A guerrilla war fought one turn, one soldier, and one terrible risk at a time.",
+    genres: ["Turn-based tactics", "Strategy", "Sci-fi"],
+    developer: "Firaxis Games",
+    publisher: "2K",
+    releaseDate: "2016-02-04",
+    releaseYear: 2016,
+    platforms: ["PC", "macOS", "Linux", "PS4", "Xbox One", "Nintendo Switch"],
+    modes: ["Single-player", "Online multiplayer"],
+    coverImage: "/images/games/xcom-2/cover.jpg",
+    coverAlt: "Official cover art for XCOM 2",
+    heroImage: "/images/games/xcom-2/hero.jpg",
+    heroAlt: "An alien face stares forward in the XCOM 2 hero image",
+    screenshots: [
+      {
+        src: "/images/games/xcom-2/screenshot-01.jpg",
+        alt: "An XCOM soldier fires a rifle at a sectoid aboard a ship in XCOM 2",
+      },
+      {
+        src: "/images/games/xcom-2/screenshot-02.jpg",
+        alt: "A heavily armored alien stands in a snowy forest in XCOM 2",
+      },
+      {
+        src: "/images/games/xcom-2/screenshot-03.jpg",
+        alt: "An armored soldier advances through a facility at night in XCOM 2",
+      },
+      {
+        src: "/images/games/xcom-2/screenshot-04.jpg",
+        alt: "A soldier aims a rifle in a forest in XCOM 2",
+      },
+      {
+        src: "/images/games/xcom-2/screenshot-05.jpg",
+        alt: "An XCOM squad fights a Viper during a tactical mission in XCOM 2",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for XCOM 2 by Firaxis Games / 2K. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/268500/XCOM_2/",
+    accent: "#4C9CD6",
+    description:
+      "A turn-based tactics game about rebuilding a resistance, training soldiers, and surviving a war where every loss is permanent.",
+    overview: [
+      "XCOM 2 is set 20 years after humanity lost the war in XCOM: Enemy Unknown. The alien ADVENT administration controls Earth, and a small resistance group operates from a stolen supply ship called the Avenger.",
+      "The campaign alternates between strategic planning and turn-based tactical missions. On the Avenger, players manage research, engineering, resistance contacts, and soldier training. In missions, permadeath, fog of war, and a two-action turn system make every position and every shot matter. The War of the Chosen expansion adds factions, chosen enemies, and more mission variety.",
+    ],
+    funFact:
+      "The game's soldiers are procedurally generated and can be customized in detail, which is why losing a high-ranked soldier often feels more personal than losing a generic unit in other strategy games.",
+    tags: [
+      "turn-based",
+      "tactics",
+      "strategy",
+      "aliens",
+      "resistance",
+      "firaxis",
+      "permadeath",
+    ],
+    featured: true,
+    popularity: 90,
+    relatedGames: ["baldurs-gate-3", "darkest-dungeon", "starfield"],
+  },
 ];

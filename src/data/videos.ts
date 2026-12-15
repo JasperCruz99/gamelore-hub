@@ -747,6 +747,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "party", "stress", "torchlight", "retreat", "tutorial"],
   },
+  {
+    slug: "xcom-2-first-campaign-video",
+    title: "XCOM 2: Cover, squad building, and the Avatar clock",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "xcom-2",
+    thumbnailImage: "/images/games/xcom-2/screenshot-05.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering cover and positioning, action economy, squad roles, research priorities, and the Avatar Project.",
+    url: youtubeSearchUrl("XCOM 2 beginner guide cover squad building avatar project"),
+    placeholder: true,
+    tags: ["beginner", "tactics", "cover", "squad", "avatar project", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [
