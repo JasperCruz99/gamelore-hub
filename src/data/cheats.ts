@@ -2657,4 +2657,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "deep-rock-galactic",
     note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or multiplayer sessions, so this hub does not cover them. Use hazard levels, class upgrades, and team play to adjust difficulty.",
   },
+  {
+    gameSlug: "batman-arkham-knight",
+    note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or achievements, so this hub does not cover them. Use difficulty settings, AR challenges, and upgrades to adjust the experience.",
+  },
 ];

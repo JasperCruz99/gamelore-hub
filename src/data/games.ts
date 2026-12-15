@@ -3628,4 +3628,72 @@ export const games: Game[] = [
     popularity: 91,
     relatedGames: ["left-4-dead-2", "factorio", "project-zomboid"],
   },
+  {
+    slug: "batman-arkham-knight",
+    title: "Batman: Arkham Knight",
+    tagline:
+      "A city under siege, a tank in the streets, and a villain who knows the Bat too well.",
+    genres: ["Action-adventure", "Open-world", "Superhero"],
+    developer: "Rocksteady Studios",
+    publisher: "WB Games",
+    releaseDate: "2015-06-23",
+    releaseYear: 2015,
+    platforms: ["PC", "PS4", "Xbox One"],
+    modes: ["Single-player"],
+    coverImage: "/images/games/batman-arkham-knight/cover.jpg",
+    coverAlt: "Official cover art for Batman: Arkham Knight",
+    heroImage: "/images/games/batman-arkham-knight/hero.jpg",
+    heroAlt: "Batman crouches on a rooftop above Gotham City in Batman: Arkham Knight",
+    screenshots: [
+      {
+        src: "/images/games/batman-arkham-knight/screenshot-01.jpg",
+        alt: "Batman fights a thug beside the Batmobile in a rainy Gotham street in Batman: Arkham Knight",
+      },
+      {
+        src: "/images/games/batman-arkham-knight/screenshot-02.jpg",
+        alt: "Two thugs in a neon-lit alley look up toward a figure in Batman: Arkham Knight",
+      },
+      {
+        src: "/images/games/batman-arkham-knight/screenshot-03.jpg",
+        alt: "Batman stands on a rooftop overlooking a burning Gotham street in Batman: Arkham Knight",
+      },
+      {
+        src: "/images/games/batman-arkham-knight/screenshot-04.jpg",
+        alt: "Batman grapples a heavily armored enemy inside a building in Batman: Arkham Knight",
+      },
+      {
+        src: "/images/games/batman-arkham-knight/screenshot-05.jpg",
+        alt: "Batman glides through the rain toward Ace Chemicals in Batman: Arkham Knight",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Batman: Arkham Knight by Rocksteady Studios / WB Games. Used for identification and commentary.",
+    imageSourceUrl:
+      "https://store.steampowered.com/app/208650/Batman_Arkham_Knight/",
+    accent: "#D9A521",
+    description:
+      "The finale of Rocksteady's Arkham trilogy, mixing freeflow combat, stealth, Batmobile battles, and a Gotham City under attack.",
+    overview: [
+      "Batman: Arkham Knight takes place in a sealed-off Gotham City on the night the Scarecrow and a new paramilitary force called the Arkham Knight launch a coordinated attack. Batman must stop the Scarecrow's fear toxin while dealing with the Knight and the Joker's lingering influence.",
+      "The game expands the Arkham formula with a fully realized Gotham, a drivable Batmobile, and dual-play side missions. Combat remains freeflow, stealth returns in predator rooms, and the Batmobile is used for puzzles, chases, and tank battles. It is the most ambitious and divisive entry in the series.",
+    ],
+    funFact:
+      "The Batmobile can be summoned remotely and switched into a combat mode. It is used for puzzles and chases as well as tank battles, which made it one of the game's most discussed additions.",
+    tags: [
+      "batman",
+      "gotham",
+      "arkham",
+      "batmobile",
+      "rocksteady",
+      "action",
+      "open world",
+    ],
+    featured: true,
+    popularity: 88,
+    relatedGames: [
+      "grand-theft-auto-v",
+      "sekiro-shadows-die-twice",
+      "god-of-war",
+    ],
+  },
 ];

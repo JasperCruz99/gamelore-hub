@@ -1083,5 +1083,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Deep Rock Galactic's setting, mission barks, and cooperative structure. It does not treat the game's corporate satire as a complete external timeline.",
   },
+  {
+    slug: "batman-arkham-knight-gotham-as-target",
+    title: "Gotham Is the Real Target of the Arkham Knight",
+    gameSlug: "batman-arkham-knight",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The Arkham trilogy's final city is a stage for fear, occupation, and the question of whether Batman is a protector or a symptom.",
+    paragraphs: [
+      "Arkham Knight begins with Gotham evacuated. The bridges are closed, the streets are under military control, and the villains have turned the city into a test site. The setting is not a backdrop for Batman's fights; it is the thing being fought over.",
+      "The Scarecrow's fear toxin gives the night a psychological shape. The Arkham Knight supplies the military force, but the real weapon is uncertainty: who is in control, who can be trusted, and what Batman is willing to do when the city is watching.",
+      "Batman's role is deliberately ambiguous. He is the protector of a city that fears him, and his methods have always relied on that fear. Arkham Knight pushes the contradiction further, asking whether the symbol that keeps Gotham safe also teaches it to depend on violence.",
+      "The game's ending imagery and its emphasis on Batman's legacy make the city the final character. Gotham does not get a clean victory; it gets a story about what it costs to keep a city alive, and who is left behind to carry the symbol.",
+    ],
+    tags: ["gotham", "scarecrow", "arkham knight", "fear", "symbol", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of Batman: Arkham Knight's setting, themes, and city design. Contains mild thematic spoilers but avoids major identity and ending reveals.",
+  },
 ];
 

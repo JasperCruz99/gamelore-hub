@@ -773,6 +773,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "co-op", "classes", "terrain scanner", "nitra", "tutorial"],
   },
+  {
+    slug: "batman-arkham-knight-first-night-video",
+    title: "Batman: Arkham Knight - Combat, predator rooms, and the Batmobile",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "batman-arkham-knight",
+    thumbnailImage: "/images/games/batman-arkham-knight/screenshot-01.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering freeflow combat, counter timing, stealth takedowns, Batmobile controls, and upgrade priorities.",
+    url: youtubeSearchUrl("Batman Arkham Knight beginner guide combat predator Batmobile upgrades"),
+    placeholder: true,
+    tags: ["beginner", "combat", "stealth", "batmobile", "upgrades", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

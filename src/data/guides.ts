@@ -4366,4 +4366,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "co-op", "classes", "terrain scanner", "nitra", "hazard"],
     featured: true,
   },
+  {
+    slug: "batman-arkham-knight-first-night",
+    title: "Batman: Arkham Knight - Surviving Your First Night in Gotham",
+    gameSlug: "batman-arkham-knight",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Read the combo meter, use the Batmobile deliberately, and treat predator rooms as puzzles.",
+    intro:
+      "Arkham Knight throws a lot of systems at the player: freeflow combat, stealth, gadgets, side missions, and a drivable Batmobile. The first night is manageable if you learn the rhythm of each mode instead of trying to master all of them at once.",
+    updatedAt: "2026-12-01",
+    author: EDITOR,
+    sections: [
+      {
+        id: "freeflow-is-rhythm",
+        heading: "Freeflow combat is rhythm, not button mashing",
+        paragraphs: [
+          "Batman's strikes flow into each other as long as you keep the combo meter alive. Counter when an enemy flashes, use cape stuns to break shields, and evade when the crowd gets too tight. A clean rhythm is safer than a long string of attacks that leaves you open.",
+          "Special takedowns become available as the combo grows. Do not spend them immediately on a random thug; use them to remove the most dangerous enemy or to create space. Gadgets can be quick-fired to interrupt enemies without breaking your flow.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Watch the attack indicators",
+          body: "The white and red icons above enemies tell you who is about to strike. Countering early is usually better than finishing a combo on the wrong target.",
+        },
+      },
+      {
+        id: "predator-rooms-are-puzzles",
+        heading: "Predator rooms belong to fear",
+        paragraphs: [
+          "When a room is full of armed guards, do not walk in through the front door. Use detective vision to count enemies, find vantage points, and look for vents, grates, and weak walls. A takedown from above or a silent glide kick removes a threat without starting a firefight.",
+          "Move after every takedown. Guards investigate missing allies, and a predictable hiding spot gets you shot. The goal is to reduce the room until the remaining enemies are easy to handle, not to fight everyone head-on.",
+        ],
+        bullets: [
+          "Scan the room before entering.",
+          "Use vantage points and silent takedowns.",
+          "Change position after each takedown.",
+          "Save explosive takedowns for groups or heavy enemies.",
+        ],
+      },
+      {
+        id: "batmobile-is-a-tool",
+        heading: "The Batmobile is a tool and a tank",
+        paragraphs: [
+          "The Batmobile can be summoned from almost anywhere, which makes it a fast way to cross Gotham and a useful puzzle tool. In combat mode, it strafes, boosts, and fires weapons. Use it when the game asks for it, but do not rely on it to solve every street fight.",
+          "Tank battles are about movement. Keep strafing, dodge when the targeting laser locks on, and aim for weak points. Do not sit still trading shots; the Batmobile can take damage, and a destroyed vehicle leaves Batman exposed.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not ignore the upgrade tree",
+          body: "Armor, Batmobile weapons, and gadget upgrades make a real difference. Spend upgrade points before a major mission instead of hoarding them.",
+        },
+      },
+      {
+        id: "pace-the-open-world",
+        heading: "Pace the open world",
+        paragraphs: [
+          "Gotham is packed with side missions, AR challenges, and Riddler collectibles. You do not need to clear every icon before advancing the story. Follow the main thread until you have the tools you want, then dip into side content when it interests you.",
+          "Side missions often teach a system or introduce a villain, but the collected Riddler trophies can become a grind if you chase them too early. Play at the pace that keeps the city fun. The story will still be there when you come back.",
+        ],
+        bullets: [
+          "Advance the main story to unlock useful gadgets.",
+          "Do side missions that introduce new locations or villains.",
+          "Leave Riddler collectibles for a dedicated cleanup pass.",
+          "Use fast travel and the Batmobile to avoid unnecessary backtracking.",
+        ],
+      },
+    ],
+    tags: ["beginner", "combat", "stealth", "batmobile", "gotham", "upgrades"],
+    featured: true,
+  },
 ];
