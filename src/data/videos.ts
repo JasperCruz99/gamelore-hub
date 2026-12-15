@@ -721,6 +721,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "time loop", "ship log", "exploration", "spoiler light", "tutorial"],
   },
+  {
+    slug: "binding-of-isaac-first-runs-video",
+    title: "The Binding of Isaac: First runs, floor routing, and item basics",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "binding-of-isaac-rebirth",
+    thumbnailImage: "/images/games/binding-of-isaac-rebirth/screenshot-02.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering floor routing, keys and bombs, health, item basics, and unlock progression.",
+    url: youtubeSearchUrl("Binding of Isaac Rebirth beginner guide floors items health unlocks"),
+    placeholder: true,
+    tags: ["beginner", "floors", "items", "health", "unlocks", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

@@ -3355,4 +3355,76 @@ export const games: Game[] = [
     popularity: 93,
     relatedGames: ["subnautica", "portal-2", "disco-elysium"],
   },
+  {
+    slug: "binding-of-isaac-rebirth",
+    title: "The Binding of Isaac: Rebirth",
+    tagline: "A basement of tears, bad decisions, and one more run.",
+    genres: ["Roguelike", "Action", "Dungeon crawler"],
+    developer: "Nicalis, Inc., Edmund McMillen",
+    publisher: "Nicalis, Inc.",
+    releaseDate: "2014-11-04",
+    releaseYear: 2014,
+    platforms: [
+      "PC",
+      "macOS",
+      "Linux",
+      "PS4",
+      "Xbox One",
+      "Nintendo Switch",
+      "PS Vita",
+    ],
+    modes: ["Single-player", "Local co-op", "Online co-op"],
+    coverImage: "/images/games/binding-of-isaac-rebirth/cover.jpg",
+    coverAlt: "Official cover art for The Binding of Isaac: Rebirth",
+    heroImage: "/images/games/binding-of-isaac-rebirth/hero.jpg",
+    heroAlt:
+      "A crowded pile of Isaac characters and monsters fills the hero image in The Binding of Isaac: Rebirth",
+    screenshots: [
+      {
+        src: "/images/games/binding-of-isaac-rebirth/screenshot-01.jpg",
+        alt: "Isaac fires tears at monsters in a dark basement room in The Binding of Isaac: Rebirth",
+      },
+      {
+        src: "/images/games/binding-of-isaac-rebirth/screenshot-02.jpg",
+        alt: "A purple Brimstone laser sweeps across a room in The Binding of Isaac: Rebirth",
+      },
+      {
+        src: "/images/games/binding-of-isaac-rebirth/screenshot-03.jpg",
+        alt: "A boss health bar labels Mutant Spider during a fight in The Binding of Isaac: Rebirth",
+      },
+      {
+        src: "/images/games/binding-of-isaac-rebirth/screenshot-04.jpg",
+        alt: "Isaac faces a room full of enemies in The Binding of Isaac: Rebirth",
+      },
+      {
+        src: "/images/games/binding-of-isaac-rebirth/screenshot-05.jpg",
+        alt: "A versus card shows Isaac against Widow in The Binding of Isaac: Rebirth",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for The Binding of Isaac: Rebirth by Nicalis, Inc. / Edmund McMillen. Used for identification and commentary.",
+    imageSourceUrl:
+      "https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/",
+    accent: "#B05A3C",
+    description:
+      "A twin-stick roguelike about a crying child, a basement of monsters, and the item combinations that make every run strange.",
+    overview: [
+      "The Binding of Isaac: Rebirth is a roguelike remake of the original Flash game. Isaac escapes into the basement and fights through randomly generated floors, collecting items that change his tears, movement, and body in grotesque ways.",
+      "The game is built on repetition and discovery. Runs are short, secrets are hidden, and items can combine into effects that range from powerful to run-ending. Expansions such as Afterbirth+, Repentance, and Repentance+ add routes, characters, and bosses while keeping the same core loop.",
+    ],
+    funFact:
+      "Rebirth was rebuilt from the original Flash version with pixel art, new bosses, and mod support. The debug console is widely used by modders to test item interactions and can spawn items directly.",
+    tags: [
+      "roguelike",
+      "basement",
+      "tears",
+      "items",
+      "nicalis",
+      "edmund mcmillen",
+      "indie",
+    ],
+    featured: true,
+    popularity: 92,
+    relatedGames: ["hades", "dead-cells", "slay-the-spire"],
+  },
 ];

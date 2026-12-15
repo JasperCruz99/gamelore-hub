@@ -4056,4 +4056,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "time loop", "ship log", "exploration", "notes", "spoiler light"],
     featured: true,
   },
+  {
+    slug: "binding-of-isaac-first-runs",
+    title: "The Binding of Isaac: Rebirth - First Runs Without a Wiki",
+    gameSlug: "binding-of-isaac-rebirth",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Learn the floor loop, respect your hearts, and stop treating every item as an automatic upgrade.",
+    intro:
+      "The Binding of Isaac: Rebirth throws a huge item pool at new players and expects them to learn by dying. The first runs are easier when you focus on survival, map reading, and a few durable habits instead of trying to memorize every item at once.",
+    updatedAt: "2026-12-01",
+    author: EDITOR,
+    sections: [
+      {
+        id: "learn-the-floor-loop",
+        heading: "Learn the floor's rhythm",
+        paragraphs: [
+          "Each floor is a small map of rooms. Clear a room to open its doors, collect pickups, and look for the treasure room, shop, and boss room. Keys, bombs, and coins are route currency: a key spent on a treasure room is usually better than a key spent on a low-value chest.",
+          "Do not rush straight to the boss. Exploring a floor gives you items, coins, and health, and it helps you learn the room types. If a room looks too dangerous or your health is low, leave it and come back on a later run.",
+        ],
+        bullets: [
+          "Check the map after every room.",
+          "Save keys for treasure rooms and important doors.",
+          "Use bombs on tinted rocks and blocked paths when you have spares.",
+          "Leave a floor if you are low on health and the boss is optional.",
+        ],
+      },
+      {
+        id: "survival-stats-matter",
+        heading: "Survival stats are real stats",
+        paragraphs: [
+          "Damage is satisfying, but health, speed, and tears are what keep a run alive. A slow character with one red heart is fragile even if the damage number is high. Speed helps you dodge tear patterns; tears determine how often you can attack; health buys mistakes.",
+          "Be careful with deals that cost hearts. A powerful item is not worth a run if it leaves you one hit from death. Learn to recognize when an item improves your current situation instead of chasing a perfect synergy.",
+        ],
+        callout: {
+          type: "tip",
+          title: "One heart is not a build",
+          body: "If an item costs health, check your current hearts and the next floor before accepting. The best item is the one that lets you keep playing.",
+        },
+      },
+      {
+        id: "items-are-context",
+        heading: "Items are context, not just power",
+        paragraphs: [
+          "Items in Rebirth can change your tears, add familiars, alter your movement, or transform your body. Some are straightforward damage upgrades; others are situational tools. Read the effect and think about how it fits the run you actually have.",
+          "Active items share a charge slot, so carrying three actives usually means using none of them well. Trinkets are smaller, but they can still shape a run. Try things, notice what changed, and do not assume a familiar face is always a weak pick.",
+        ],
+        callout: {
+          type: "note",
+          title: "You do not need the wiki for every item",
+          body: "Pick up unfamiliar items and watch what happens. A few surprising runs will teach you more than memorizing a tier list.",
+        },
+      },
+      {
+        id: "dying-is-the-content",
+        heading: "Dying is the content",
+        paragraphs: [
+          "Unlocks are tied to completing runs with different characters and routes. Every death adds to the pool of things you have seen, even if the run did not finish. The game expects hundreds of short attempts, not a single careful campaign.",
+          "Try a new character after a few runs, but do not feel pressured to unlock everything immediately. Repentance and Repentance+ add alternate paths and more complex secrets. Those are long-term goals, not requirements for enjoying the basement.",
+        ],
+        bullets: [
+          "Treat each run as a scouting trip.",
+          "Try one new item or room type per run.",
+          "Unlock characters gradually instead of grinding one goal.",
+          "Take a break when runs start to blur together.",
+        ],
+      },
+    ],
+    tags: ["beginner", "floors", "items", "health", "unlocks", "roguelike"],
+    featured: true,
+  },
 ];

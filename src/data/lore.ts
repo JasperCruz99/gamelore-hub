@@ -1011,5 +1011,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Outer Wilds' time-loop structure, ship log, and Nomai text. It avoids describing specific puzzle solutions or late-game revelations.",
   },
+  {
+    slug: "binding-of-isaac-basement-as-mind",
+    title: "The Basement Is a Child's Nightmare, Not a Dungeon",
+    gameSlug: "binding-of-isaac-rebirth",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "Isaac's mother, the basement, and the item transformations turn religious horror into a child's attempt to understand a world that has turned on him.",
+    paragraphs: [
+      "The Binding of Isaac begins with a mother who hears a voice and a child who runs into the basement. The setup is drawn from a biblical story, but the game's tone is closer to a child's nightmare: cartoonish, gross, funny, and genuinely anxious at the same time.",
+      "The basement is not a normal dungeon. Floors are stacked like levels of fear, and each one is populated by creatures that look like toys, bodily functions, or nursery rhymes gone wrong. The architecture is less a place than a mental landscape Isaac is trying to survive.",
+      "Items make the metaphor physical. Isaac collects objects that alter his body, give him strange powers, or surround him with familiars. Some are useful, some are grotesque, and many are both. The transformations turn the item hunt into a story about a child trying on different versions of himself.",
+      "The game deliberately keeps its story ambiguous. Endings can be read as escape, acceptance, or something sadder, and the expansions add more routes without resolving every question. That openness is why players keep arguing about what the basement means.",
+    ],
+    tags: ["basement", "nightmare", "items", "body horror", "story", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of The Binding of Isaac's premise, item transformations, and visual style. Contains mild thematic spoilers but avoids detailed ending descriptions.",
+  },
 ];
 

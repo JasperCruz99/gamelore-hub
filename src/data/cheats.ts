@@ -204,6 +204,17 @@ const RIMWORLD_SOURCES = [
   },
 ];
 
+const ISAAC_SOURCES = [
+  {
+    label: "Binding of Isaac Wiki - Debug Console",
+    url: "https://bindingofisaacrebirth.wiki.gg/wiki/Debug_Console",
+  },
+  {
+    label: "Game Rant - Binding of Isaac cheats and console commands",
+    url: "https://gamerant.com/binding-of-isaac-cheats-console-commands/",
+  },
+];
+
 export const cheats: Cheat[] = [
   {
     slug: "minecraft-creative-mode",
@@ -2160,6 +2171,118 @@ export const cheats: Cheat[] = [
       sources: RIMWORLD_SOURCES,
     },
     tags: ["spawn", "items", "developer tools", "wealth", "pc"],
+  },
+  {
+    slug: "isaac-enable-debug-console",
+    title: "Enable the debug console",
+    gameSlug: "binding-of-isaac-rebirth",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Close the game, open options.ini in your Binding of Isaac save folder, change EnableDebugConsole=0 to EnableDebugConsole=1, and save the file. Launch the game and press the grave/tilde key during a run to open the console.",
+    code: "EnableDebugConsole=1",
+    whatItDoes:
+      "Unlocks the debug console for Afterbirth+, Repentance, and Repentance+. The console can spawn items, teleport between rooms, and run debug commands.",
+    requirements:
+      "PC, macOS, or Linux. Edit options.ini while the game is closed. On Afterbirth+, the wiki notes that an enabled mod can also open the console. Console use can block achievements and unlocks on a save until Mom has been defeated.",
+    effects: [
+      "Enables the debug console",
+      "Opens with the grave/tilde key",
+      "Requires a restart after editing options.ini",
+      "Can affect achievements and unlocks",
+    ],
+    achievementWarning: true,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Binding of Isaac Wiki documents EnableDebugConsole in options.ini and the grave/tilde console key. Game Rant also describes the options.ini edit.",
+      sources: ISAAC_SOURCES,
+    },
+    tags: ["console", "options.ini", "debug", "pc", "achievements"],
+  },
+  {
+    slug: "isaac-giveitem",
+    title: "Give yourself an item",
+    gameSlug: "binding-of-isaac-rebirth",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Open the debug console during a run and enter giveitem followed by an item name or ID. For example, giveitem Brimstone adds Brimstone. Use listcollectibles to see what Isaac is carrying.",
+    code: "giveitem Brimstone",
+    whatItDoes:
+      "Adds the named collectible to Isaac's inventory. The command accepts item names and ID forms, and item IDs can be prefixed with c.",
+    requirements:
+      "Debug console enabled. The command edits the current run and can disable achievements or unlocks on a save that has not defeated Mom.",
+    effects: [
+      "Adds the specified collectible",
+      "Works with item names or IDs",
+      "Changes the current run immediately",
+      "Can block achievements and unlocks",
+    ],
+    achievementWarning: true,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Binding of Isaac Wiki documents giveitem and its item-name and ID formats, plus the achievement caveat for saves that have not defeated Mom.",
+      sources: ISAAC_SOURCES,
+    },
+    tags: ["giveitem", "items", "console command", "pc", "achievements"],
+  },
+  {
+    slug: "isaac-infinite-hp",
+    title: "Enable infinite health",
+    gameSlug: "binding-of-isaac-rebirth",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Open the debug console and enter debug 3. Run the command again to turn the effect off.",
+    code: "debug 3",
+    whatItDoes:
+      "Enables the Infinite HP debug mode from the console's debug command. Taking damage does not reduce Isaac's health while it is active.",
+    requirements:
+      "Debug console enabled. This is a developer debug toggle, not a normal difficulty option, and it can affect achievements and unlocks.",
+    effects: [
+      "Isaac takes no health loss from damage",
+      "Toggles off when entered again",
+      "Does not prevent all run-ending situations",
+      "Can block achievements and unlocks",
+    ],
+    achievementWarning: true,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Binding of Isaac Wiki lists debug 3 as Infinite HP and documents the console's achievement caveat.",
+      sources: ISAAC_SOURCES,
+    },
+    tags: ["debug", "infinite hp", "health", "console command", "pc"],
+  },
+  {
+    slug: "isaac-high-damage",
+    title: "Enable high damage",
+    gameSlug: "binding-of-isaac-rebirth",
+    type: "Console Command",
+    platform: "PC, macOS, Linux",
+    instructions:
+      "Open the debug console and enter debug 4. Run the command again to turn the effect off.",
+    code: "debug 4",
+    whatItDoes:
+      "Enables the High Damage debug mode, adding a large flat damage bonus for testing and sandbox play.",
+    requirements:
+      "Debug console enabled. Intended for testing and debugging; it changes the run balance and can affect achievements and unlocks.",
+    effects: [
+      "Adds a large damage bonus",
+      "Toggles off when entered again",
+      "Can make fights trivially short",
+      "Can block achievements and unlocks",
+    ],
+    achievementWarning: true,
+    saveWarning: false,
+    verification: {
+      status: "community-verified",
+      note: "The Binding of Isaac Wiki lists debug 4 as High Damage. Debug modes are developer tools rather than normal gameplay options.",
+      sources: ISAAC_SOURCES,
+    },
+    tags: ["debug", "damage", "console command", "pc"],
   },
 ];
 
