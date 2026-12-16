@@ -1144,5 +1144,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Palworld's capturing, base assignment, and presentation of Pals. It contains mild thematic spoilers and no ending details.",
   },
+  {
+    slug: "lethal-company-corporate-horror",
+    title: "Lethal Company Is a Workplace Comedy With the Lights Off",
+    gameSlug: "lethal-company",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "The Company's quota turns cosmic horror into a temp job, and the funniest moments are the ones where nobody is okay.",
+    paragraphs: [
+      "Lethal Company begins with a simple employment arrangement: collect scrap, meet the quota, and do not ask too many questions. The Company communicates through a terminal, pays in a currency you never see, and replaces dead employees without ceremony. It is a job, and the job is the horror.",
+      "The monsters are memorable, but the quota is the real antagonist. It rises every few days, turning every successful trip into a reason to take a bigger risk next time. Scrap has a price, time has a deadline, and the crew is always one bad decision away from a failed run.",
+      "The game's tone keeps the horror from becoming grim. Low-poly models, clumsy physics, and voice chat full of screaming friends make even a disastrous expedition funny. The comedy is not scripted; it comes from people trying to stay calm in a situation that is clearly not designed for their safety.",
+      "Lethal Company leaves its world deliberately unexplained. There are moons, a Company, scattered notes, and a lot of things in the dark, but no grand lore dump. That emptiness keeps the focus on the crew and the story they create every time the ship doors open.",
+    ],
+    tags: ["the company", "quota", "satire", "co-op", "horror", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of Lethal Company's premise, quota structure, and tone. It contains mild thematic spoilers and no ending details.",
+  },
 ];
 

@@ -812,6 +812,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "base building", "automation", "pals", "survival", "tutorial"],
   },
+  {
+    slug: "lethal-company-first-quota-video",
+    title: "Lethal Company: First quota, scanner, and co-op survival",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "lethal-company",
+    thumbnailImage: "/images/games/lethal-company/screenshot-02.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering the terminal, scanner, quota, moon selection, inventory limits, and staying calm with a crew.",
+    url: youtubeSearchUrl("Lethal Company beginner guide first quota scanner co-op tips"),
+    placeholder: true,
+    tags: ["beginner", "co-op", "scanner", "quota", "horror", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

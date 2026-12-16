@@ -2669,4 +2669,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "palworld",
     note: "No official cheat codes or built-in console. Custom difficulty settings and world options are the supported ways to adjust the experience. Mods, trainers, and save editors can affect saves or multiplayer sessions, so this hub does not cover them.",
   },
+  {
+    gameSlug: "lethal-company",
+    note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or multiplayer sessions, so this hub does not cover them. Use moon risk ratings, weather forecasts, and crew coordination to adjust the challenge.",
+  },
 ];

@@ -4584,4 +4584,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "base building", "automation", "palbox", "pals", "survival"],
     featured: true,
   },
+  {
+    slug: "lethal-company-first-quota",
+    title: "Lethal Company: Surviving Your First Quota",
+    gameSlug: "lethal-company",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Scan before you grab, keep the ship as a lifeline, and treat every moon like it is trying to kill you — because it is.",
+    intro:
+      "Lethal Company does not spend much time explaining itself. The terminal, the scanner, and the quota are the whole tutorial. These habits will get a new crew through the first few days without turning every trip into a rescue mission.",
+    updatedAt: "2026-12-16",
+    author: EDITOR,
+    sections: [
+      {
+        id: "learn-ship-and-scanner",
+        heading: "Learn the ship and the scanner first",
+        paragraphs: [
+          "The ship terminal is where you choose a moon, check the weather, read the quota, and sell scrap. Spend a minute on it before every drop. The scanner shows the value of nearby scrap and the names of things you point it at, so scan first and pick up second.",
+          "You can only carry four items at a time, and heavy objects slow you down. Grab the most valuable scrap you can reasonably carry, then head back to the ship. A full inventory of cheap junk is worth less than one high-value item and a crew that makes it home.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Scan from the doorway",
+          body: "Use the scanner before entering a dark room. Knowing whether a shape is a valuable item, a hazard, or a coworker saves lives and inventory space.",
+        },
+      },
+      {
+        id: "pick-moons-carefully",
+        heading: "Pick moons and plan around the weather",
+        paragraphs: [
+          "Each moon has a risk rating, a scrap value, and a weather forecast. Start with the easier, cheaper moons while you learn the layout and the controls. A high-value moon is not a good deal if the crew dies before reaching the ship.",
+          "Weather changes the plan. Fog hides threats, rain makes noise and reduces visibility, and other conditions can make an easy route dangerous. Check the forecast on the terminal and agree on a plan before anyone leaves the ship.",
+        ],
+        bullets: [
+          "Read the quota and weather before selecting a moon.",
+          "Start with lower-risk moons while learning the game.",
+          "Agree on a meeting time and a route before splitting up.",
+          "Leave earlier than you think you need to.",
+        ],
+      },
+      {
+        id: "carry-only-what-matters",
+        heading: "Carry only what you can bring back",
+        paragraphs: [
+          "Loot is heavy. Two-handed items take up both hands, and running out of stamina while carrying something valuable is a common way to die. Use the ship as a safe drop-off point: make trips, deposit scrap, and go back out only if the crew still has time and light.",
+          "Do not fight everything you see. Many threats are easier to avoid than to kill, and some cannot be killed with the tools you have. Close doors, break line of sight, and retreat toward the ship. A brave stand in a dark hallway is usually just a free meal for whatever found you.",
+        ],
+        callout: {
+          type: "warning",
+          title: "The quota does not care about heroics",
+          body: "Dying with the crew's most valuable scrap in your hands can fail the run. Deposit first, then decide whether another trip is worth it.",
+        },
+      },
+      {
+        id: "communicate-when-things-go-wrong",
+        heading: "Stay calm when things go wrong",
+        paragraphs: [
+          "Proximity voice chat is the best tool in the game. Call out what you see, where you are, and what you are carrying. If someone dies, the survivors need to decide quickly whether recovering the body or the scrap is worth the risk. Panic is contagious; so is a clear plan.",
+          "The first quota is meant to be messy. You will get lost, drop things, and learn which noises mean danger. Treat each failed run as a scouting trip. Once the crew knows the ship layout and the scanner, the same moons become far less frightening.",
+        ],
+        bullets: [
+          "Use voice chat to share locations and warnings.",
+          "Do not split up further when someone is already missing.",
+          "Drop heavy scrap if you need to sprint.",
+          "Keep flashlights pointed where the crew is walking, not at faces.",
+        ],
+      },
+    ],
+    tags: ["beginner", "co-op", "scanner", "quota", "horror", "survival"],
+    featured: true,
+  },
 ];

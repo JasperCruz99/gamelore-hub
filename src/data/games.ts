@@ -3824,4 +3824,68 @@ export const games: Game[] = [
     popularity: 96,
     relatedGames: ["valheim", "rimworld", "factorio"],
   },
+  {
+    slug: "lethal-company",
+    title: "Lethal Company",
+    tagline:
+      "Four employees, one rising quota, and a ship full of things that should have stayed outside.",
+    genres: ["Co-op horror", "Survival horror", "First-person"],
+    developer: "Zeekerss",
+    publisher: "Zeekerss",
+    releaseDate: "2023-10-23",
+    releaseYear: 2023,
+    platforms: ["PC"],
+    modes: ["Single-player", "Online co-op"],
+    coverImage: "/images/games/lethal-company/cover.jpg",
+    coverAlt: "Official cover art for Lethal Company",
+    heroImage: "/images/games/lethal-company/hero.jpg",
+    heroAlt:
+      "Four employee silhouettes stand against a red emergency light in Lethal Company",
+    screenshots: [
+      {
+        src: "/images/games/lethal-company/screenshot-01.jpg",
+        alt: "A crew member holds a glowing scanner in a foggy forest at night in Lethal Company",
+      },
+      {
+        src: "/images/games/lethal-company/screenshot-02.jpg",
+        alt: "A player shines a light beside a large pipe outside an industrial bunker in Lethal Company",
+      },
+      {
+        src: "/images/games/lethal-company/screenshot-03.jpg",
+        alt: "A flashlight cuts through fog on a dark, muddy hillside in Lethal Company",
+      },
+      {
+        src: "/images/games/lethal-company/screenshot-04.jpg",
+        alt: "A service manual sits inside the ship beside a red locker and orange suit in Lethal Company",
+      },
+      {
+        src: "/images/games/lethal-company/screenshot-05.jpg",
+        alt: "A teammate's red outline appears across a bloodstained room in Lethal Company",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Lethal Company by Zeekerss. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/1966720/Lethal_Company/",
+    accent: "#F26A2E",
+    description:
+      "A co-op horror game about a crew of expendable employees scavenging abandoned moons for scrap, meeting a rising quota, and surviving whatever is waiting inside.",
+    overview: [
+      "Lethal Company sends up to four employees to abandoned industrial moons to collect scrap and bring it back to the ship. The Company sets a quota, the quota rises, and the crew has to decide how much risk is worth taking before the deadline.",
+      "The game is built for proximity voice chat and improvisation. Crewmates split up, get lost, drop their flashlights, and scream when something moves in the dark. It is funny and frightening in the same breath, and the low-fi visuals make every shadow feel unreliable.",
+    ],
+    funFact:
+      "Lethal Company was created by Zeekerss and became a breakout hit in late 2023 largely through clips of friends reacting to each other over proximity chat. The frantic, unscripted co-op moments are the point.",
+    tags: [
+      "co-op",
+      "horror",
+      "survival",
+      "scrap",
+      "quota",
+      "proximity chat",
+      "indie",
+    ],
+    featured: true,
+    popularity: 93,
+    relatedGames: ["deep-rock-galactic", "project-zomboid", "left-4-dead-2"],
+  },
 ];
