@@ -62,7 +62,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 96,
-    relatedGames: ["the-witcher-3", "nier-automata", "starfield"],
+    relatedGames: ["titanfall-2", "the-witcher-3", "nier-automata"],
   },
   {
     slug: "elden-ring",
@@ -268,7 +268,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 98,
-    relatedGames: ["xcom-2", "darkest-dungeon", "slay-the-spire"],
+    relatedGames: ["it-takes-two", "xcom-2", "darkest-dungeon"],
   },
   {
     slug: "minecraft",
@@ -1048,7 +1048,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["outer-wilds", "la-noire", "baldurs-gate-3"],
+    relatedGames: ["dishonored-2", "outer-wilds", "la-noire"],
   },
   {
     slug: "fallout-new-vegas",
@@ -1613,7 +1613,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 93,
-    relatedGames: ["portal-2", "nier-automata", "cyberpunk-2077"],
+    relatedGames: ["dishonored-2", "portal-2", "nier-automata"],
   },
   {
     slug: "portal-2",
@@ -1684,7 +1684,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 96,
-    relatedGames: ["outer-wilds", "portal", "half-life-2"],
+    relatedGames: ["it-takes-two", "dishonored-2", "outer-wilds"],
   },
   {
     slug: "dark-souls-iii",
@@ -2012,7 +2012,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 97,
-    relatedGames: ["doom-eternal", "portal", "left-4-dead-2"],
+    relatedGames: ["titanfall-2", "doom-eternal", "portal"],
   },
   {
     slug: "subnautica",
@@ -2084,7 +2084,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["outer-wilds", "starfield", "minecraft"],
+    relatedGames: ["it-takes-two", "outer-wilds", "starfield"],
   },
   {
     slug: "fallout-4",
@@ -2287,7 +2287,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["deep-rock-galactic", "project-zomboid", "doom-eternal"],
+    relatedGames: ["helldivers-2", "lethal-company", "deep-rock-galactic"],
   },
   {
     slug: "the-elder-scrolls-iv-oblivion",
@@ -2759,7 +2759,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["deep-rock-galactic", "rimworld", "minecraft"],
+    relatedGames: ["palworld", "deep-rock-galactic", "rimworld"],
   },
   {
     slug: "slay-the-spire",
@@ -3028,7 +3028,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 92,
-    relatedGames: ["project-zomboid", "minecraft", "terraria"],
+    relatedGames: ["palworld", "project-zomboid", "minecraft"],
   },
   {
     slug: "project-zomboid",
@@ -3092,7 +3092,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["deep-rock-galactic", "left-4-dead-2", "valheim"],
+    relatedGames: ["lethal-company", "deep-rock-galactic", "left-4-dead-2"],
   },
   {
     slug: "rimworld",
@@ -3154,7 +3154,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["factorio", "project-zomboid", "the-sims-4"],
+    relatedGames: ["palworld", "factorio", "project-zomboid"],
   },
   {
     slug: "dead-cells",
@@ -3561,7 +3561,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 90,
-    relatedGames: ["baldurs-gate-3", "darkest-dungeon", "starfield"],
+    relatedGames: ["helldivers-2", "baldurs-gate-3", "darkest-dungeon"],
   },
   {
     slug: "deep-rock-galactic",
@@ -3626,7 +3626,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 91,
-    relatedGames: ["left-4-dead-2", "factorio", "project-zomboid"],
+    relatedGames: ["helldivers-2", "lethal-company", "left-4-dead-2"],
   },
   {
     slug: "batman-arkham-knight",
@@ -3758,7 +3758,7 @@ export const games: Game[] = [
     ],
     featured: true,
     popularity: 95,
-    relatedGames: ["deep-rock-galactic", "left-4-dead-2", "xcom-2"],
+    relatedGames: ["deep-rock-galactic", "left-4-dead-2", "titanfall-2"],
   },
   {
     slug: "palworld",

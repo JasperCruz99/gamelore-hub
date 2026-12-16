@@ -157,8 +157,9 @@ Sources:
   Age of Empires II: Definitive Edition, DOOM Eternal, Terraria, Celeste,
   Factorio, Slay the Spire, Kingdom Come: Deliverance, Undertale, Valheim,
   Project Zomboid, RimWorld, Dead Cells, Cuphead, Outer Wilds, The Binding of
-  Isaac: Rebirth, Darkest Dungeon, XCOM 2, Deep Rock Galactic, and Batman:
-  Arkham Knight.
+  Isaac: Rebirth, Darkest Dungeon, XCOM 2, Deep Rock Galactic, Batman:
+  Arkham Knight, Helldivers 2, Palworld, Lethal Company, It Takes Two,
+  Dishonored 2, and Titanfall 2.
 - Minecraft: official Minecraft key art and 1.21 screenshots from
   `minecraft.net`.
 

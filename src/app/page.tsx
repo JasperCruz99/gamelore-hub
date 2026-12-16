@@ -54,6 +54,12 @@ export const metadata: Metadata = {
 };
 
 const homeGameOrder = [
+  "helldivers-2",
+  "palworld",
+  "lethal-company",
+  "it-takes-two",
+  "dishonored-2",
+  "titanfall-2",
   "outer-wilds",
   "binding-of-isaac-rebirth",
   "darkest-dungeon",
@@ -69,15 +75,15 @@ const homeGameOrder = [
 ];
 
 const spotlightLoreSlugs = [
-  "outer-wilds-knowledge-as-progression",
-  "darkest-dungeon-estate-as-inheritance",
-  "xcom-2-avenger-as-home",
+  "helldivers-2-managed-democracy-at-war",
+  "palworld-creatures-as-labor",
+  "lethal-company-corporate-horror",
 ];
 
 const spotlightVideoSlugs = [
-  "outer-wilds-first-loop-video",
-  "binding-of-isaac-first-runs-video",
-  "deep-rock-galactic-first-shift-video",
+  "helldivers-2-first-drop-video",
+  "palworld-first-base-video",
+  "it-takes-two-first-chapter-video",
 ];
 
 export default function HomePage() {
