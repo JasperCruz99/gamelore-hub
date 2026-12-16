@@ -1180,5 +1180,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of It Takes Two's premise, characters, and storybook framing. It contains mild thematic spoilers and avoids describing the final scenes.",
   },
+  {
+    slug: "dishonored-2-karnaca-as-memory",
+    title: "Karnaca Is a City Built on the Debts of Empire",
+    gameSlug: "dishonored-2",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "Dishonored 2 moves from plague-era Dunwall to a sunlit city where the cost of empire is visible in every street, mine, and locked door.",
+    paragraphs: [
+      "Dunwall was a city of plague, rain, and whale oil. Karnaca is brighter and warmer, but it is not a holiday from the series' politics. The capital of Serkonos is a company city: the Grand Palace overlooks districts where dust, mining, and poverty shape daily life.",
+      "The coup that puts Delilah Copperspoon on the throne is both personal and political. Delilah's claim draws on old grievances and a version of history that the Empire would rather forget. The game lets the player move through the city's class divisions rather than simply reading about them.",
+      "Karnaca's design makes the empire physical. Grand buildings sit above alleys where bloodflies breed, and the rail line cuts through neighborhoods with very different relationships to the law. The city is a map of who benefits from the current order and who is expected to absorb the cost.",
+      "The series' chaos system ties the setting to the player's actions. Violence leaves marks on the city, and the ending reflects how the player chose to use power. Karnaca is not just a backdrop for revenge; it is a place that remembers what the victors do to it.",
+    ],
+    tags: ["karnaca", "empire", "delilah", "class", "worldbuilding", "dishonored"],
+    sourceNote:
+      "An editorial reading of Dishonored 2's setting, politics, and visual design. It contains mild thematic spoilers for the opening and city context but avoids late-game revelations.",
+  },
 ];
 

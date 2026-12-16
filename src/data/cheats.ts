@@ -2677,4 +2677,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "it-takes-two",
     note: "No official cheat codes or built-in console. Chapter select and accessibility settings are the supported ways to adjust the experience. Mods and trainers can affect saves or co-op sessions, so this hub does not cover them.",
   },
+  {
+    gameSlug: "dishonored-2",
+    note: "No official cheat codes or built-in console. Custom difficulty options and accessibility settings are supported. Mods, trainers, and save editors can affect achievements or saves, so this hub does not cover them.",
+  },
 ];

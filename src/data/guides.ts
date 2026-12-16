@@ -4726,4 +4726,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "co-op", "puzzles", "platforming", "communication", "story"],
     featured: true,
   },
+  {
+    slug: "dishonored-2-first-playthrough",
+    title: "Dishonored 2: Approaching Your First Playthrough",
+    gameSlug: "dishonored-2",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Pick a playstyle, look up before you look forward, and let the chaos system respond to the choices you actually make.",
+    intro:
+      "Dishonored 2 gives you a toolbox and a city full of ways to use it. The first playthrough is more enjoyable when you choose a style you can sustain instead of trying to be perfectly stealthy and perfectly lethal at the same time.",
+    updatedAt: "2026-12-16",
+    author: EDITOR,
+    sections: [
+      {
+        id: "choose-your-assassin",
+        heading: "Choose Emily or Corvo, then commit for a while",
+        paragraphs: [
+          "Emily and Corvo share the same campaign but have different powers. Emily's set is built around mobility and misdirection, while Corvo's includes familiar tools from the first game. Both can be played stealthily or violently, so pick the one whose abilities appeal to you and learn them properly.",
+          "Do not try to use every power at once. Choose two or three that fit your style, upgrade them, and practice using them together. A simple combination used confidently is better than a large toolkit you forget about under pressure.",
+        ],
+        callout: {
+          type: "tip",
+          title: "New Game+ opens the full toolbox",
+          body: "After finishing the campaign, New Game+ lets the other character use both Emily and Corvo's powers. Save the completionist experiments for a second run.",
+        },
+      },
+      {
+        id: "look-up",
+        heading: "Look up before you look forward",
+        paragraphs: [
+          "Karnaca is built vertically. Rooftops, balconies, awnings, windows, and vents often offer a route that never touches the street. When a room looks heavily guarded, step back and check above it. Search for ledges you can reach with Blink or Far Reach.",
+          "Eavesdropping is part of the level design. Guards and civilians talk about patrol routes, safe combinations, and hidden passages. Listening is usually safer than knocking everyone out, and the information often opens a quieter path.",
+        ],
+        bullets: [
+          "Check rooftops and balconies before entering a guarded building.",
+          "Look for open windows, skylights, and ventilation shafts.",
+          "Listen to conversations for patrol and security hints.",
+          "Use distraction items to pull guards away from a doorway.",
+        ],
+      },
+      {
+        id: "decide-your-chaos",
+        heading: "Decide what kind of assassin you are",
+        paragraphs: [
+          "The chaos system tracks how much violence you cause. High chaos changes the city's mood, the number of threats, and the ending. Low chaos does not require a perfect no-kill run, but it does reward restraint and careful planning.",
+          "There is nothing wrong with playing lethally, but be intentional about it. If you want a low-chaos run, nonlethal takedowns, sleep darts, and environmental accidents are your main tools. If you are playing high chaos, lean into combat and do not worry about reloading every mistake.",
+        ],
+        callout: {
+          type: "note",
+          title: "Save scumming is allowed",
+          body: "Quick saves make experimentation cheap. Keep a manual save at the start of a mission in case you want to replay a section with a different approach.",
+        },
+      },
+      {
+        id: "use-the-environment",
+        heading: "Use the environment and your gadgets",
+        paragraphs: [
+          "Dishonored 2's gadgets are designed to solve problems without direct confrontation. Rewire security systems, disable walls of light, throw bottles to lure guards, and use sleep darts from high ground. Resources are limited early on, but hoarding everything is just as wasteful as spending it badly.",
+          "Explore for runes and bonecharms between objectives; the upgrades they buy make a real difference. Read notes, check black-market shops, and do not sprint through an area you might need to cross later. Knowing the exits before the alarm goes off is worth more than any single power.",
+        ],
+        bullets: [
+          "Disable or rewire security before fighting through it.",
+          "Use high ground and silent takedowns when possible.",
+          "Spend runes on the powers you actually use.",
+          "Plan an escape route before starting a fight.",
+        ],
+      },
+    ],
+    tags: ["beginner", "stealth", "powers", "chaos", "karnaca", "exploration"],
+    featured: true,
+  },
 ];

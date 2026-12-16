@@ -838,6 +838,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "co-op", "puzzles", "platforming", "story", "tutorial"],
   },
+  {
+    slug: "dishonored-2-first-playthrough-video",
+    title: "Dishonored 2: Stealth basics, powers, and low-chaos routes",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "dishonored-2",
+    thumbnailImage: "/images/games/dishonored-2/screenshot-03.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering Emily and Corvo's powers, stealth routes, nonlethal takedowns, chaos, and gadget use.",
+    url: youtubeSearchUrl("Dishonored 2 beginner guide stealth powers low chaos nonlethal tips"),
+    placeholder: true,
+    tags: ["beginner", "stealth", "powers", "chaos", "karnaca", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

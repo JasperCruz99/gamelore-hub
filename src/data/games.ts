@@ -3959,4 +3959,68 @@ export const games: Game[] = [
     popularity: 94,
     relatedGames: ["portal-2", "baldurs-gate-3", "subnautica"],
   },
+  {
+    slug: "dishonored-2",
+    title: "Dishonored 2",
+    tagline:
+      "Two assassins, one stolen throne, and a city that remembers every choice.",
+    genres: ["Immersive sim", "Stealth", "Action-adventure"],
+    developer: "Arkane Studios",
+    publisher: "Bethesda Softworks",
+    releaseDate: "2016-11-11",
+    releaseYear: 2016,
+    platforms: ["PC", "PS4", "Xbox One"],
+    modes: ["Single-player"],
+    coverImage: "/images/games/dishonored-2/cover.jpg",
+    coverAlt: "Official cover art for Dishonored 2",
+    heroImage: "/images/games/dishonored-2/hero.jpg",
+    heroAlt:
+      "Emily and Corvo's masks split over the Karnaca coastline in Dishonored 2",
+    screenshots: [
+      {
+        src: "/images/games/dishonored-2/screenshot-01.jpg",
+        alt: "A woman with short hair stands beside a uniformed guard in a warmly lit room in Dishonored 2",
+      },
+      {
+        src: "/images/games/dishonored-2/screenshot-02.jpg",
+        alt: "A mountain ridge and distant city overlook Karnaca from a balcony in Dishonored 2",
+      },
+      {
+        src: "/images/games/dishonored-2/screenshot-03.jpg",
+        alt: "Karnaca's sunlit streets and rail line wind between tall buildings in Dishonored 2",
+      },
+      {
+        src: "/images/games/dishonored-2/screenshot-04.jpg",
+        alt: "Bloodflies swarm around a man standing in a dark room in Dishonored 2",
+      },
+      {
+        src: "/images/games/dishonored-2/screenshot-05.jpg",
+        alt: "A clockwork soldier carries a body through a grand interior in Dishonored 2",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Dishonored 2 by Arkane Studios / Bethesda Softworks. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/403640/Dishonored_2/",
+    accent: "#4F9A9A",
+    description:
+      "An immersive-sim stealth and action game set in Karnaca, where Emily Kaldwin or Corvo Attano takes back a throne using powers, gadgets, and whatever route the player invents.",
+    overview: [
+      "Dishonored 2 begins with a coup. Delilah Copperspoon takes the throne of the Empire, and the player chooses whether Emily Kaldwin or her father Corvo Attano escapes Dunwall to fight back. The journey leads to Karnaca, a sunlit city of dust, industry, and old money.",
+      "Each character has a different set of supernatural powers, but both support stealth, nonlethal, and lethal approaches. The game's levels are built as dense sandboxes with rooftops, vents, alleys, and multiple entrances to every objective. The chaos system responds to how much violence the player causes.",
+    ],
+    funFact:
+      "Dishonored 2 lets you choose between Emily and Corvo at the start, and New Game+ lets the second character use both sets of powers. Two playthroughs can feel very different even when you visit the same rooms.",
+    tags: [
+      "immersive sim",
+      "stealth",
+      "dishonored",
+      "karnaca",
+      "emily kaldwin",
+      "corvo",
+      "choice",
+    ],
+    featured: true,
+    popularity: 90,
+    relatedGames: ["bioshock-remastered", "disco-elysium", "portal-2"],
+  },
 ];
