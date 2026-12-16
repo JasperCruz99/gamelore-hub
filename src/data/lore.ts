@@ -1126,5 +1126,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Helldivers 2's setting, mission briefings, and propaganda tone. It contains mild thematic spoilers but no plot or ending details.",
   },
+  {
+    slug: "palworld-creatures-as-labor",
+    title: "In Palworld, the Creature Collector Is Also a Labor System",
+    gameSlug: "palworld",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "Palworld's bright creatures and cheerful base automation sit next to an uncomfortable joke about what happens when friendship is also a workforce.",
+    paragraphs: [
+      "Palworld borrows the shape of a creature-collecting adventure, then hands the creatures a job. Pals fight beside you, but they also chop trees, mine ore, water crops, and staff production lines while you are away. The base is not a stable or a garden; it is a small automated economy.",
+      "The capturing sphere is the center of that economy. Catching a Pal adds it to a roster that can be assigned, upgraded, sold, or left in storage. Work suitabilities turn each creature into a set of skills, and the monitoring stand turns those skills into shift assignments.",
+      "The game keeps the tone bright. Pals are cute, the animations are exaggerated, and the image of a Lamball operating a mounted gun is played for laughs. That contrast is the point: the humor comes from how calmly the game combines companionship with industrial labor.",
+      "Palworld does not settle the question of whether Pals are friends, tools, or something in between. The player decides how to treat them, and the World Tree story added in 1.0 gestures at a larger mystery without turning the game into a moral lecture. The ambiguity is what makes the joke linger.",
+    ],
+    tags: ["pals", "labor", "automation", "satire", "worldbuilding", "survival"],
+    sourceNote:
+      "An editorial reading of Palworld's capturing, base assignment, and presentation of Pals. It contains mild thematic spoilers and no ending details.",
+  },
 ];
 

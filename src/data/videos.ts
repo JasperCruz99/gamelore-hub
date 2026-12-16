@@ -799,6 +799,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "co-op", "stratagems", "loadout", "objectives", "tutorial"],
   },
+  {
+    slug: "palworld-first-base-video",
+    title: "Palworld: First base, Pals, and progression basics",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "palworld",
+    thumbnailImage: "/images/games/palworld/screenshot-03.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering base placement, Pal work assignments, food and beds, production chains, and exploration.",
+    url: youtubeSearchUrl("Palworld beginner guide first base Pals automation progression"),
+    placeholder: true,
+    tags: ["beginner", "base building", "automation", "pals", "survival", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

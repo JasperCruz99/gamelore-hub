@@ -3760,4 +3760,68 @@ export const games: Game[] = [
     popularity: 95,
     relatedGames: ["deep-rock-galactic", "left-4-dead-2", "xcom-2"],
   },
+  {
+    slug: "palworld",
+    title: "Palworld",
+    tagline:
+      "Catch creatures, build a base, and decide how much work is too much for a friend.",
+    genres: ["Open-world survival", "Creature collector", "Action-adventure"],
+    developer: "Pocketpair",
+    publisher: "Pocketpair",
+    releaseDate: "2026-07-09",
+    releaseYear: 2026,
+    platforms: ["PC", "PS5", "Xbox Series X|S", "Xbox One"],
+    modes: ["Single-player", "Online co-op", "Online PvP"],
+    coverImage: "/images/games/palworld/cover.jpg",
+    coverAlt: "Official cover art for Palworld",
+    heroImage: "/images/games/palworld/hero.jpg",
+    heroAlt:
+      "Palworld creatures and armed players stand together in a bright meadow in Palworld",
+    screenshots: [
+      {
+        src: "/images/games/palworld/screenshot-01.jpg",
+        alt: "Three Lamballs stand behind mounted machine guns on a wooden platform in Palworld",
+      },
+      {
+        src: "/images/games/palworld/screenshot-02.jpg",
+        alt: "A player faces a large pink flower-like Pal in a shallow pool in Palworld",
+      },
+      {
+        src: "/images/games/palworld/screenshot-03.jpg",
+        alt: "Two players ride flying Pals above a green valley in Palworld",
+      },
+      {
+        src: "/images/games/palworld/screenshot-04.jpg",
+        alt: "A blue-haired character looks toward the player with a glowing blue Pal beside them in Palworld",
+      },
+      {
+        src: "/images/games/palworld/screenshot-05.jpg",
+        alt: "A player rides a flying mount with glowing pink crystal wings over a forest in Palworld",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Palworld by Pocketpair. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/1623730/Palworld/",
+    accent: "#59C3D9",
+    description:
+      "An open-world survival and creature-collecting game where you catch Pals, build automated bases, and fight, farm, or travel alongside them.",
+    overview: [
+      "Palworld drops players onto the Palpagos Islands with a tool and a handful of capturing spheres. The loop is familiar in pieces and unusual in combination: catch creatures, put them to work at a base, craft better gear, and fight bosses with a team of Pals and firearms.",
+      "It is part survival game, part creature collector, and part automation sandbox. Pals can mine, log, plant, water, cook, and staff production lines, while the player explores, builds, and fights. The 1.0 release in July 2026 expanded the game with the floating Sunreach island, a World Tree storyline, and a larger Pal roster.",
+    ],
+    funFact:
+      "Palworld's 1.0 update added 72 new Pals, bringing the total to 287, along with new Awakening and Mutation systems for strengthening them. It exited early access more than two years after its January 2024 launch.",
+    tags: [
+      "creature collector",
+      "survival",
+      "base building",
+      "crafting",
+      "open world",
+      "co-op",
+      "automation",
+    ],
+    featured: true,
+    popularity: 96,
+    relatedGames: ["valheim", "rimworld", "factorio"],
+  },
 ];

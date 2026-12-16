@@ -2665,4 +2665,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "helldivers-2",
     note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or multiplayer sessions and may conflict with anti-cheat, so this hub does not cover them. Use difficulty settings, ship modules, and squad play to adjust the experience.",
   },
+  {
+    gameSlug: "palworld",
+    note: "No official cheat codes or built-in console. Custom difficulty settings and world options are the supported ways to adjust the experience. Mods, trainers, and save editors can affect saves or multiplayer sessions, so this hub does not cover them.",
+  },
 ];

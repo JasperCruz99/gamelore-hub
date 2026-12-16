@@ -4513,4 +4513,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "co-op", "stratagems", "loadout", "objectives", "difficulty"],
     featured: true,
   },
+  {
+    slug: "palworld-first-base",
+    title: "Palworld: Building a First Base That Works",
+    gameSlug: "palworld",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Catch early Pals, automate the chores, and build a base that supports exploration instead of trapping you at home.",
+    intro:
+      "Palworld gives new players a huge checklist of things to build and a base full of creatures who can do most of the work. The first base is easiest when it stays small, focuses on food and materials, and leaves room to grow.",
+    updatedAt: "2026-12-16",
+    author: EDITOR,
+    sections: [
+      {
+        id: "pick-a-flat-base-site",
+        heading: "Pick a small, flat site near basic resources",
+        paragraphs: [
+          "Place your first Palbox on flat ground with space for workstations, storage, and a few plantations. Being close to trees, stone, ore, and a fast-travel statue matters more than a scenic view. Cliffs and narrow paths confuse base Pals and make expansion awkward.",
+          "Start with the essentials: a Palbox, chests, a workbench, a campfire, a feed box, and a berry plantation. You do not need every crafting station on day one. Add buildings as the resources and Pals to staff them arrive.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Build for pathing, not decoration",
+          body: "Leave clear walkways between storage, production stations, and the feed box. Pals waste time when they cannot reach a workstation.",
+        },
+      },
+      {
+        id: "match-pals-to-jobs",
+        heading: "Match Pals to jobs they are good at",
+        paragraphs: [
+          "Every Pal has work suitabilities such as planting, watering, handiwork, mining, and transporting. Assigning a Pal to a job it is good at is far more productive than filling the base with whatever was caught first. The monitoring stand lets you set priorities and inspect what each Pal is doing.",
+          "Keep the base comfortable. Pals need beds and food, and they can become unhappy or ill if conditions are poor. A ranch is worth building early for wool, eggs, and other passive materials, and catching ten of the same Pal gives a useful experience bonus.",
+        ],
+        bullets: [
+          "Use the monitoring stand to correct idle or mismatched Pals.",
+          "Keep food in the feed box and enough beds for everyone.",
+          "Build a ranch early for passive materials.",
+          "Catch ten of the same species for the bonus experience.",
+        ],
+      },
+      {
+        id: "build-a-production-chain",
+        heading: "Build a production chain, not a museum",
+        paragraphs: [
+          "Place raw material storage next to the logging site, crusher, and furnace, then keep crafting stations near the chests that feed them. A short route from resource to storage to workshop saves more time than a large decorative base with everything spread out.",
+          "Once you have electricity and production lines, check that each station has a worker who can reach it and a place to put the output. If a station is idle, the problem is usually a missing Pal skill, a full chest, or a blocked path rather than a lack of resources.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Defenses are part of the base",
+          body: "Raids and hostile Pals can attack your base. Keep a few strong Pals available, build defensive structures, and do not leave the Palbox undefended.",
+        },
+      },
+      {
+        id: "leave-room-to-explore",
+        heading: "Leave the base to explore and level",
+        paragraphs: [
+          "Your base runs while you are away, so use that time to explore, activate fast-travel statues, fight Alpha Pals, and clear tower bosses. Exploration unlocks new Pal species, resources, and technology. Staying at home to watch the production line is rarely the best use of your time.",
+          "Level a small core team rather than spreading experience across every Pal. A balanced party covers damage, tanking, utility, and elemental matchups. After the 1.0 update, Awakening and Mutation add more ways to strengthen the Pals you already like.",
+        ],
+        bullets: [
+          "Activate fast-travel statues as you explore.",
+          "Fight Alpha Pals for experience and useful drops.",
+          "Keep one or two utility Pals for travel and gathering.",
+          "Upgrade gear and the Palbox when progression slows down.",
+        ],
+      },
+    ],
+    tags: ["beginner", "base building", "automation", "palbox", "pals", "survival"],
+    featured: true,
+  },
 ];
