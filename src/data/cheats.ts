@@ -2661,4 +2661,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "batman-arkham-knight",
     note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or achievements, so this hub does not cover them. Use difficulty settings, AR challenges, and upgrades to adjust the experience.",
   },
+  {
+    gameSlug: "helldivers-2",
+    note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or multiplayer sessions and may conflict with anti-cheat, so this hub does not cover them. Use difficulty settings, ship modules, and squad play to adjust the experience.",
+  },
 ];

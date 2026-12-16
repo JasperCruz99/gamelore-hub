@@ -3696,4 +3696,68 @@ export const games: Game[] = [
       "god-of-war",
     ],
   },
+  {
+    slug: "helldivers-2",
+    title: "Helldivers 2",
+    tagline:
+      "A galactic war, a squad of expendable heroes, and a lot of very large bugs.",
+    genres: ["Third-person shooter", "Co-op", "Action"],
+    developer: "Arrowhead Game Studios",
+    publisher: "PlayStation Publishing LLC",
+    releaseDate: "2024-02-08",
+    releaseYear: 2024,
+    platforms: ["PC", "PS5", "Xbox Series X|S"],
+    modes: ["Online co-op", "Solo play (online)"],
+    coverImage: "/images/games/helldivers-2/cover.jpg",
+    coverAlt: "Official cover art for Helldivers 2",
+    heroImage: "/images/games/helldivers-2/hero.jpg",
+    heroAlt:
+      "Helldivers stand in a golden-lit cave before a swarm of bugs in Helldivers 2",
+    screenshots: [
+      {
+        src: "/images/games/helldivers-2/screenshot-01.jpg",
+        alt: "Helldivers push through a purple-lit jungle toward a glowing objective in Helldivers 2",
+      },
+      {
+        src: "/images/games/helldivers-2/screenshot-02.jpg",
+        alt: "A Helldiver aims a rifle while squadmates advance through a smoky battlefield in Helldivers 2",
+      },
+      {
+        src: "/images/games/helldivers-2/screenshot-03.jpg",
+        alt: "A Helldiver in blue light stands ready as insect-like enemies close in in Helldivers 2",
+      },
+      {
+        src: "/images/games/helldivers-2/screenshot-04.jpg",
+        alt: "A Helldiver fires into a jungle clearing while squadmates engage bugs in Helldivers 2",
+      },
+      {
+        src: "/images/games/helldivers-2/screenshot-05.jpg",
+        alt: "Helldivers fight through a dusty jungle as bug silhouettes loom ahead in Helldivers 2",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Helldivers 2 by Arrowhead Game Studios / PlayStation Publishing LLC. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+    accent: "#F2C230",
+    description:
+      "A squad-based third-person shooter where four Helldivers drop onto hostile planets to complete objectives, spread Managed Democracy, and survive overwhelming swarms.",
+    overview: [
+      "Helldivers 2 sends squads of up to four players to planets across a persistent Galactic War. Each mission is a short, chaotic operation: land from orbit, clear outposts, complete objectives, grab samples if you can, and reach the extraction shuttle before the reinforcements run out.",
+      "Stratagems are the heart of the game. Orbital strikes, Eagle runs, support weapons, shields, and vehicles are called in with beacons and timers, and friendly fire is always on. The result is a co-op shooter where positioning, communication, and knowing when to retreat matter more than raw accuracy.",
+    ],
+    funFact:
+      "Friendly fire is always active. An orbital barrage or Eagle strike does not care who threw the beacon, so the most dangerous thing on the battlefield is often a teammate with good intentions.",
+    tags: [
+      "co-op",
+      "third-person shooter",
+      "bugs",
+      "automatons",
+      "stratagems",
+      "galactic war",
+      "live service",
+    ],
+    featured: true,
+    popularity: 95,
+    relatedGames: ["deep-rock-galactic", "left-4-dead-2", "xcom-2"],
+  },
 ];

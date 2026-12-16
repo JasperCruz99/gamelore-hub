@@ -786,6 +786,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "combat", "stealth", "batmobile", "upgrades", "tutorial"],
   },
+  {
+    slug: "helldivers-2-first-drop-video",
+    title: "Helldivers 2: First drops, stratagems, and co-op basics",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "helldivers-2",
+    thumbnailImage: "/images/games/helldivers-2/screenshot-02.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering loadouts, stratagem timing, objectives, samples, difficulty, and friendly fire.",
+    url: youtubeSearchUrl("Helldivers 2 beginner guide stratagems loadouts co-op tips"),
+    placeholder: true,
+    tags: ["beginner", "co-op", "stratagems", "loadout", "objectives", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

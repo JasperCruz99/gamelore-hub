@@ -4437,4 +4437,80 @@ export const guides: Guide[] = [
     tags: ["beginner", "combat", "stealth", "batmobile", "gotham", "upgrades"],
     featured: true,
   },
+  {
+    slug: "helldivers-2-first-drop",
+    title: "Helldivers 2: How to Survive Your First Drops",
+    gameSlug: "helldivers-2",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Pick a role, call stratagems before you need them, and remember that the swarm does not care about your kill count.",
+    intro:
+      "Helldivers 2 explains its basics quickly and then drops you onto a planet full of things that want you dead. The first hours are much smoother if you treat each mission as a short co-op operation instead of a solo shooting gallery.",
+    updatedAt: "2026-12-16",
+    author: EDITOR,
+    sections: [
+      {
+        id: "cover-your-weaknesses",
+        heading: "Start with a loadout that covers weaknesses",
+        paragraphs: [
+          "Your primary weapon handles the enemies in front of you, but the rest of the loadout fills the gaps. A support weapon, a grenade, and an armor passive should answer different problems: armored targets, crowds, or survivability. Early on, pick tools that feel comfortable rather than chasing a meta list.",
+          "Ask what your squad is missing. If two players already brought anti-armor support weapons, another crowd-clearing stratagem or a shield may help more than a third rocket launcher. You can change loadouts between missions, so experiment while the stakes are low.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Test in low-stakes missions",
+          body: "Try a new support weapon or stratagem on a lower difficulty before bringing it to a hard operation. Learning the reload and handling under pressure is part of the loadout.",
+        },
+      },
+      {
+        id: "call-stratagems-early",
+        heading: "Call stratagems before you need them",
+        paragraphs: [
+          "Stratagems have call-in times and cooldowns. A resupply or reinforcement called after the squad is already surrounded is often too late. Throw the beacon as soon as you know you will need it, and remember that the beacon itself can be thrown a short distance.",
+          "Place beacons carefully. Orbital barrages, Eagle strikes, and mines do not distinguish between enemies and Helldivers. If a teammate is standing in the target area, wait or warn them; a single misplaced strike can wipe a squad faster than any bug breach.",
+        ],
+        bullets: [
+          "Call resupply before the squad runs dry, not after.",
+          "Throw reinforcements toward cover, away from the fight.",
+          "Check the minimap and voice chat before using area strikes.",
+          "Save heavy ordnance for large targets, breaches, or emergency escapes.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Friendly fire is always on",
+          body: "Your stratagems, mines, and even your weapon can kill teammates. The kill feed is not a scoreboard; it is a warning.",
+        },
+      },
+      {
+        id: "objectives-over-kills",
+        heading: "Complete objectives, not just kills",
+        paragraphs: [
+          "Killing bugs or bots is how you survive, but the mission is won by finishing objectives and reaching extraction. The map shows primary and optional objectives, enemy outposts, and points of interest. Follow the compass markers and decide as a squad which detours are worth the time.",
+          "Samples and secondary objectives are how you unlock ship modules and new stratagems, so they matter over a campaign. During a single mission, though, a fight you do not need can burn reinforcements and ammo. Breaking contact and moving to the next objective is a valid tactic.",
+        ],
+        callout: {
+          type: "note",
+          title: "Samples are optional, extraction is not",
+          body: "If the squad is low on reinforcements or the timer is tight, leave the samples behind. A failed mission costs more than a missed sample run.",
+        },
+      },
+      {
+        id: "choose-difficulty-together",
+        heading: "Choose difficulty and samples as a team",
+        paragraphs: [
+          "Higher difficulties add tougher enemies, more patrols, and better sample rewards, including the rare samples used for the last ship upgrades. Jumping straight to the top tier before you have equipment and experience is a fast way to bounce off the game.",
+          "Pick a difficulty the whole squad can handle, then raise it when missions start feeling comfortable. If you are playing with random players, follow their lead and communicate with pings. A squad that extracts together will unlock everything faster than a squad that chases every fight.",
+        ],
+        bullets: [
+          "Learn enemy types on lower difficulties before scaling up.",
+          "Treat rare samples as a bonus, not the reason to wipe.",
+          "Use voice or quick chat to agree on objectives.",
+          "Leave a mission when the squad is clearly outmatched; there is always another drop.",
+        ],
+      },
+    ],
+    tags: ["beginner", "co-op", "stratagems", "loadout", "objectives", "difficulty"],
+    featured: true,
+  },
 ];

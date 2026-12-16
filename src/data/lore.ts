@@ -1101,5 +1101,30 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Batman: Arkham Knight's setting, themes, and city design. Contains mild thematic spoilers but avoids major identity and ending reveals.",
   },
+  {
+    slug: "helldivers-2-managed-democracy-at-war",
+    title: "Helldivers 2 Sells Managed Democracy With a Straight Face",
+    gameSlug: "helldivers-2",
+    type: "Worldbuilding",
+    spoiler: "mild",
+    excerpt:
+      "Super Earth's propaganda is not background noise. It is the lens through which players understand the Galactic War, and the joke depends on taking it seriously.",
+    paragraphs: [
+      "Helldivers 2 opens with a familiar military-sci-fi promise: Super Earth is defending freedom, spreading Managed Democracy, and asking its citizens to make sacrifices. The tone is deliberately straight-faced. Ship announcements, mission briefings, and the Helldivers' own enthusiasm present a war of expansion as a defensive necessity.",
+      "The satire works because the game never winks too hard. Helldivers are treated as expendable by the very institutions that celebrate them, and each mission ends with a propaganda broadcast regardless of how many reinforcements were spent. The player is both the audience of the propaganda and the person carrying it out.",
+      "The enemies fit the same pattern. Terminids and Automatons are framed as existential threats, while the game leaves enough room for players to question who created the conditions for the war. That ambiguity turns the Galactic War into more than a backdrop for shooting; it becomes a machine that produces its own justification.",
+      "The ongoing war makes the satire participatory. Players receive updates, fight over planets, and share stories of victories and disasters. The fiction does not need a traditional villain because the system itself is the subject: a cheerful, bureaucratic war machine that keeps finding new enemies and new volunteers.",
+    ],
+    tags: [
+      "managed democracy",
+      "satire",
+      "super earth",
+      "galactic war",
+      "propaganda",
+      "worldbuilding",
+    ],
+    sourceNote:
+      "An editorial reading of Helldivers 2's setting, mission briefings, and propaganda tone. It contains mild thematic spoilers but no plot or ending details.",
+  },
 ];
 
