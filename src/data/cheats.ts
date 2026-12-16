@@ -2673,4 +2673,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "lethal-company",
     note: "No official cheat codes or built-in console. Mods and trainers exist but can affect saves or multiplayer sessions, so this hub does not cover them. Use moon risk ratings, weather forecasts, and crew coordination to adjust the challenge.",
   },
+  {
+    gameSlug: "it-takes-two",
+    note: "No official cheat codes or built-in console. Chapter select and accessibility settings are the supported ways to adjust the experience. Mods and trainers can affect saves or co-op sessions, so this hub does not cover them.",
+  },
 ];

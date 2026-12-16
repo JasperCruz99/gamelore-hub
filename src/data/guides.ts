@@ -4655,4 +4655,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "co-op", "scanner", "quota", "horror", "survival"],
     featured: true,
   },
+  {
+    slug: "it-takes-two-first-chapter",
+    title: "It Takes Two: Playing Well Together From the First Chapter",
+    gameSlug: "it-takes-two",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Talk through the screen, learn your partner's abilities, and treat every argument as a puzzle with two solutions.",
+    intro:
+      "It Takes Two is built around two players, not one player and a passenger. The game is at its best when both people understand what the other can do, so the first chapter is the right time to build that habit.",
+    updatedAt: "2026-12-16",
+    author: EDITOR,
+    sections: [
+      {
+        id: "co-op-is-the-game",
+        heading: "Co-op is the whole game",
+        paragraphs: [
+          "It Takes Two requires two players. You can play online with a Friend's Pass or share a screen locally, but there is no solo mode and no AI partner to carry the other half. Both players need to be present for every puzzle and every boss.",
+          "That makes communication the core skill. Say what you see, ask what your partner can reach, and count down jumps when timing matters. A few seconds of planning usually beats repeated attempts at a leap of faith.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Use the Friend's Pass",
+          body: "Only one player needs to own the game. The second player can join online through the Friend's Pass for the full campaign.",
+        },
+      },
+      {
+        id: "learn-both-roles",
+        heading: "Learn both roles, not just yours",
+        paragraphs: [
+          "The game constantly changes the abilities each player has. One chapter might give you a tool for pulling and the other a tool for cutting; the next might swap in something completely different. Pay attention when the game explains your partner's ability, not only your own.",
+          "If a puzzle seems impossible, the answer is usually that one player has not used their tool yet. Describe what your character can do out loud, then compare it with what your partner can do. The solution is often a combination rather than a single clever move.",
+        ],
+        bullets: [
+          "Read the on-screen prompts for both characters.",
+          "Ask your partner what their current ability does.",
+          "Try combining abilities before looking up a solution.",
+          "Swap controller or player roles on a replay to learn the other side.",
+        ],
+      },
+      {
+        id: "explore-the-minigames",
+        heading: "Explore for minigames and small moments",
+        paragraphs: [
+          "Every chapter hides optional interactions, competitive minigames, and conversations between the main characters. These scenes add humor and context that the main path does not always show. If you see a weird object or an interact prompt, investigate it together.",
+          "Do not rush from objective marker to objective marker. Some of the best moments in It Takes Two are tiny physical jokes or a minigame that turns a serious story beat into a friendly argument. The campaign is not so long that a detour will hurt your progress.",
+        ],
+        callout: {
+          type: "note",
+          title: "Minigames are optional",
+          body: "You can skip most side activities, but they are short and often worth playing. They also give both players a chance to practice the controls.",
+        },
+      },
+      {
+        id: "stay-patient-in-boss-fights",
+        heading: "Stay patient during boss fights and platforming",
+        paragraphs: [
+          "Boss fights are built around phases, and each phase usually asks both players to do a specific job. Watch the boss, learn the pattern, and resist the urge to improvise until you know what the arena is asking for. Checkpoints are generous, so a failed attempt is not a big setback.",
+          "When one player is stuck, swap perspectives. Ask them to describe what they can see from their side of the screen, and do the same for them. It Takes Two is designed so that neither player has the full picture alone, and that is true in puzzles as well as in the story.",
+        ],
+        bullets: [
+          "Learn the boss pattern before trying fancy attacks.",
+          "Call out enemy positions and incoming hazards.",
+          "Take a break if a section turns into repeated frustration.",
+          "Celebrate the small wins; the game is better when both players are having fun.",
+        ],
+      },
+    ],
+    tags: ["beginner", "co-op", "puzzles", "platforming", "communication", "story"],
+    featured: true,
+  },
 ];

@@ -1162,5 +1162,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Lethal Company's premise, quota structure, and tone. It contains mild thematic spoilers and no ending details.",
   },
+  {
+    slug: "it-takes-two-storybook-therapy",
+    title: "It Takes Two Turns a Divorce Into a Storybook Therapy Session",
+    gameSlug: "it-takes-two",
+    type: "Story",
+    spoiler: "mild",
+    excerpt:
+      "Dr. Hakim's Book of Love is a ridiculous framing device for a surprisingly sincere story about two people learning to see each other again.",
+    paragraphs: [
+      "Cody and May are planning to divorce when their daughter Rose retreats to her room with two handmade dolls. The dolls become the parents, and Dr. Hakim, a self-appointed love expert who lives in a book, declares that he will fix their relationship. The premise is absurd on purpose.",
+      "Each world the couple travels through literalizes a part of their life together. A garden, a tree, a clock, and a child's room become obstacle courses built from shared memories and unresolved arguments. The game turns emotional problems into physical puzzles that neither person can solve alone.",
+      "The tone sits between slapstick and sincerity. Dr. Hakim is a comic blowhard, and the game frequently makes fun of its own therapy framing, but the conversations between Cody and May are played straight. They are tired, defensive, and still capable of noticing each other.",
+      "The story is careful not to present reconciliation as a magic spell. The journey is less about proving that a marriage must be saved than about two people understanding what they owe each other and their daughter. The ending leaves room for that understanding to take more than one form.",
+    ],
+    tags: ["story", "divorce", "co-op", "book of love", "dr hakim", "worldbuilding"],
+    sourceNote:
+      "An editorial reading of It Takes Two's premise, characters, and storybook framing. It contains mild thematic spoilers and avoids describing the final scenes.",
+  },
 ];
 

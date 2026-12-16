@@ -3888,4 +3888,75 @@ export const games: Game[] = [
     popularity: 93,
     relatedGames: ["deep-rock-galactic", "project-zomboid", "left-4-dead-2"],
   },
+  {
+    slug: "it-takes-two",
+    title: "It Takes Two",
+    tagline:
+      "Two parents, one storybook spell, and a co-op adventure that will not let either of you sit this one out.",
+    genres: ["Co-op adventure", "Platformer", "Action-adventure"],
+    developer: "Hazelight Studios",
+    publisher: "Electronic Arts",
+    releaseDate: "2021-03-26",
+    releaseYear: 2021,
+    platforms: [
+      "PC",
+      "PS5",
+      "PS4",
+      "Xbox Series X|S",
+      "Xbox One",
+      "Nintendo Switch",
+    ],
+    modes: ["Online co-op", "Local co-op"],
+    coverImage: "/images/games/it-takes-two/cover.jpg",
+    coverAlt: "Official cover art for It Takes Two",
+    heroImage: "/images/games/it-takes-two/hero.jpg",
+    heroAlt:
+      "Cody and May swing through a colorful garden in It Takes Two",
+    screenshots: [
+      {
+        src: "/images/games/it-takes-two/screenshot-01.jpg",
+        alt: "Two tiny doll characters stand on a giant keyboard in front of a computer screen in It Takes Two",
+      },
+      {
+        src: "/images/games/it-takes-two/screenshot-02.jpg",
+        alt: "The Book of Love floats above Cody and May in a swirling purple room in It Takes Two",
+      },
+      {
+        src: "/images/games/it-takes-two/screenshot-03.jpg",
+        alt: "Cody and May fight in a fantasy arena with explosions and targets behind them in It Takes Two",
+      },
+      {
+        src: "/images/games/it-takes-two/screenshot-04.jpg",
+        alt: "Cody fires a projectile while May leaps in a colorful fantasy arena in It Takes Two",
+      },
+      {
+        src: "/images/games/it-takes-two/screenshot-05.jpg",
+        alt: "Cody and May ride frogs through a garden in It Takes Two",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for It Takes Two by Hazelight Studios / Electronic Arts. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+    accent: "#E05A6B",
+    description:
+      "A two-player-only adventure that turns a dissolving marriage into a wild co-op journey through oversized everyday worlds.",
+    overview: [
+      "It Takes Two follows Cody and May, a couple heading for divorce whose daughter's handmade dolls become their prisons. A talking book named Dr. Hakim declares himself their therapist and sends them through a series of strange, oversized worlds built from everyday objects.",
+      "The game is designed for exactly two players. Each chapter gives Cody and May different abilities, and most puzzles, platforming sections, and boss fights require both of them to coordinate. It mixes a playful storybook tone with a surprisingly earnest look at partnership.",
+    ],
+    funFact:
+      "It Takes Two has no single-player mode. Every copy includes a Friend's Pass, which lets a second player join an online session for free, so one purchase is enough for two people to play together.",
+    tags: [
+      "co-op",
+      "two player",
+      "platformer",
+      "puzzle",
+      "story",
+      "hazelight",
+      "split screen",
+    ],
+    featured: true,
+    popularity: 94,
+    relatedGames: ["portal-2", "baldurs-gate-3", "subnautica"],
+  },
 ];

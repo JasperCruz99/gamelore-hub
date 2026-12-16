@@ -825,6 +825,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "co-op", "scanner", "quota", "horror", "tutorial"],
   },
+  {
+    slug: "it-takes-two-first-chapter-video",
+    title: "It Takes Two: Co-op basics, changing abilities, and hidden minigames",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "it-takes-two",
+    thumbnailImage: "/images/games/it-takes-two/screenshot-03.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering two-player setup, Friend's Pass, changing abilities, puzzle communication, minigames, and boss patterns.",
+    url: youtubeSearchUrl("It Takes Two beginner co-op guide abilities puzzles minigames Friend's Pass"),
+    placeholder: true,
+    tags: ["beginner", "co-op", "puzzles", "platforming", "story", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [
