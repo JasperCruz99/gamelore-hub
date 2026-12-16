@@ -1198,5 +1198,23 @@ export const loreEntries: LoreEntry[] = [
     sourceNote:
       "An editorial reading of Dishonored 2's setting, politics, and visual design. It contains mild thematic spoilers for the opening and city context but avoids late-game revelations.",
   },
+  {
+    slug: "titanfall-2-pilot-titan-bond",
+    title: "Titanfall 2's Campaign Is a Buddy Story Between a Pilot and a Machine",
+    gameSlug: "titanfall-2",
+    type: "Story",
+    spoiler: "mild",
+    excerpt:
+      "The bond between Jack Cooper and BT-7274 gives the game's fast, mechanical combat an emotional center.",
+    paragraphs: [
+      "Jack Cooper is a rifleman who wants to be a pilot. When a mission goes wrong, he inherits BT-7274, a Titan trained to work with a different pilot. The campaign's story is built on that mismatch: a soldier who has not finished his training and a machine trying to follow its protocols with an unfamiliar partner.",
+      "BT is literal, polite, and occasionally very funny. Its core directive is to protect the pilot, and much of the campaign is about Jack learning to trust a machine that was never his and BT learning to work with a human who does not fit the manual. The relationship grows through combat, not cutscenes alone.",
+      "The level design turns that partnership into mechanics. Some missions put Jack on foot while BT provides support; others put the player inside a Titan. One sequence lets Jack move between two time periods, which changes the battlefield around him. The variety keeps the campaign from feeling like a long tutorial.",
+      "The multiplayer presents a larger war between factions and mercenary groups, but the campaign's emotional core remains small: a pilot and a Titan trying to finish a mission together. The ending leaves their story open, and the bond between them is why the campaign is remembered beyond its movement and gunplay.",
+    ],
+    tags: ["bt-7274", "jack cooper", "pilot", "titan", "story", "campaign"],
+    sourceNote:
+      "An editorial reading of Titanfall 2's campaign, characters, and mission structure. It contains mild thematic spoilers but avoids describing the ending in detail.",
+  },
 ];
 

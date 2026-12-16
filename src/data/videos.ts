@@ -851,6 +851,19 @@ export const videos: Video[] = [
     placeholder: true,
     tags: ["beginner", "stealth", "powers", "chaos", "karnaca", "tutorial"],
   },
+  {
+    slug: "titanfall-2-beginner-video",
+    title: "Titanfall 2: Movement, Titans, and multiplayer basics",
+    creator: PLACEHOLDER_CREATOR,
+    gameSlug: "titanfall-2",
+    thumbnailImage: "/images/games/titanfall-2/screenshot-03.jpg",
+    type: "Tutorial",
+    description:
+      "A demo entry for beginner videos covering wall-running, sliding, grappling, Titan roles, rodeo attacks, and multiplayer modes.",
+    url: youtubeSearchUrl("Titanfall 2 beginner guide movement wall running Titans multiplayer tips"),
+    placeholder: true,
+    tags: ["beginner", "movement", "titans", "campaign", "multiplayer", "tutorial"],
+  },
 ];
 
 export const featuredChannels: FeaturedChannel[] = [

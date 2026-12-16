@@ -4023,4 +4023,68 @@ export const games: Game[] = [
     popularity: 90,
     relatedGames: ["bioshock-remastered", "disco-elysium", "portal-2"],
   },
+  {
+    slug: "titanfall-2",
+    title: "Titanfall 2",
+    tagline:
+      "A pilot, a titan, and a campaign that earns its place among the best shooter stories.",
+    genres: ["First-person shooter", "Action", "Mecha"],
+    developer: "Respawn Entertainment",
+    publisher: "Electronic Arts",
+    releaseDate: "2016-10-28",
+    releaseYear: 2016,
+    platforms: ["PC", "PS4", "Xbox One"],
+    modes: ["Single-player", "Online multiplayer"],
+    coverImage: "/images/games/titanfall-2/cover.jpg",
+    coverAlt: "Official cover art for Titanfall 2",
+    heroImage: "/images/games/titanfall-2/hero.jpg",
+    heroAlt:
+      "A Titan and a pilot fight across a jungle battlefield in Titanfall 2",
+    screenshots: [
+      {
+        src: "/images/games/titanfall-2/screenshot-01.jpg",
+        alt: "Pilots run and wall-run through a bright city street in Titanfall 2",
+      },
+      {
+        src: "/images/games/titanfall-2/screenshot-02.jpg",
+        alt: "A yellow Titan stands beside a pilot near a waterfall in Titanfall 2",
+      },
+      {
+        src: "/images/games/titanfall-2/screenshot-03.jpg",
+        alt: "A pilot grapples through the air above a rocky river valley in Titanfall 2",
+      },
+      {
+        src: "/images/games/titanfall-2/screenshot-04.jpg",
+        alt: "Two Titans stand in a sunlit field at sunset in Titanfall 2",
+      },
+      {
+        src: "/images/games/titanfall-2/screenshot-05.jpg",
+        alt: "A pilot fires a rifle during a firefight in a red industrial facility in Titanfall 2",
+      },
+    ],
+    imageCredit:
+      "Official Steam store artwork and screenshots for Titanfall 2 by Respawn Entertainment / Electronic Arts. Used for identification and commentary.",
+    imageSourceUrl: "https://store.steampowered.com/app/1237970/Titanfall_2/",
+    accent: "#E06D2D",
+    description:
+      "A fast, fluid first-person shooter built around wall-running, grappling, and the bond between a pilot and a Titan.",
+    overview: [
+      "Titanfall 2 is a first-person shooter about speed and scale. Pilots sprint along walls, slide under fire, and use grappling hooks to reach rooftops, while Titans are large, weaponized exosuits that change the rhythm of a fight when they arrive.",
+      "The single-player campaign follows rifleman Jack Cooper after he is thrust into the role of a pilot and paired with the Titan BT-7274. It is a compact, inventive tour of the movement and combat systems, while the multiplayer turns those systems into team-based matches with pilots, Titans, and AI soldiers.",
+    ],
+    funFact:
+      "The campaign includes a mission where Jack jumps between two time periods in the same facility, changing the terrain, enemies, and hazards around him from one moment to the next.",
+    tags: [
+      "fps",
+      "mecha",
+      "movement",
+      "campaign",
+      "respawn",
+      "wall running",
+      "multiplayer",
+    ],
+    featured: true,
+    popularity: 92,
+    relatedGames: ["helldivers-2", "half-life-2", "cyberpunk-2077"],
+  },
 ];

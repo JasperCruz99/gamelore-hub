@@ -4797,4 +4797,75 @@ export const guides: Guide[] = [
     tags: ["beginner", "stealth", "powers", "chaos", "karnaca", "exploration"],
     featured: true,
   },
+  {
+    slug: "titanfall-2-campaign-and-multiplayer",
+    title: "Titanfall 2: Getting the Most From Campaign and Multiplayer",
+    gameSlug: "titanfall-2",
+    category: "Beginner's Guide",
+    level: "Beginner",
+    excerpt:
+      "Move before you aim, learn the Titan matchups, and let the campaign teach you the movement at your own pace.",
+    intro:
+      "Titanfall 2 is fast, and it assumes you will be too. The good news is that the campaign is an excellent training ground, and the multiplayer rewards a few simple habits far more than raw reflexes.",
+    updatedAt: "2026-12-16",
+    author: EDITOR,
+    sections: [
+      {
+        id: "movement-is-defense",
+        heading: "Treat movement as defense",
+        paragraphs: [
+          "Speed is the most valuable resource in Titanfall 2. Wall-running, sliding, and grappling keep you out of sightlines and make you a harder target. If you stand still in a corridor, you are giving the enemy exactly the fight they want.",
+          "Practice chaining moves: sprint into a wall-run, jump off, slide, then fire from the slide. Hip fire is often more useful than aiming down sights while moving. You do not need to master every route to improve; even a little vertical movement changes fights in your favor.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Slide to reload safely",
+          body: "Sliding keeps your profile low and your momentum high. It is a good moment to reload or throw a grenade instead of standing in the open.",
+        },
+      },
+      {
+        id: "learn-the-titan-rhythm",
+        heading: "Learn the pilot and Titan rhythm",
+        paragraphs: [
+          "Titans are powerful, but they are not invincible. Arriving in a Titan does not mean you should march straight at the enemy. Each chassis has a role: some frontline, some flank, and some support from range. Pick one Titan, learn its weapons and defensive ability, and get comfortable before switching.",
+          "As a pilot, you can hurt Titans by rodeoing them, using anti-Titan weapons, and working with your own team's Titans. Do not ignore enemy Titans just because they are big. A few coordinated pilots can bring one down quickly.",
+        ],
+        bullets: [
+          "Use cover and corners while your Titan's defensive ability is on cooldown.",
+          "Save your Titan meter for a moment when you can call it safely.",
+          "Rodeo enemy Titans when they are distracted by teammates.",
+          "Use anti-Titan weapons instead of plinking at armor with a rifle.",
+        ],
+      },
+      {
+        id: "play-the-campaign",
+        heading: "Play the campaign as a movement course",
+        paragraphs: [
+          "The single-player campaign is short, varied, and built to teach you something new in almost every mission. It introduces wall-running, Titan combat, and several creative mechanics before asking you to combine them. Play it on a difficulty that keeps the pace moving.",
+          "Look for collectible pilot helmets and hidden areas along the way, but do not let a completion checklist slow the momentum. The campaign is at its best when you experiment with the tools it hands you and trust the checkpoints.",
+        ],
+        callout: {
+          type: "note",
+          title: "Difficulty changes the pace",
+          body: "The campaign's lower difficulties let you focus on movement and experimentation. You can replay missions on a harder setting after you know the layouts.",
+        },
+      },
+      {
+        id: "find-a-multiplayer-home",
+        heading: "Pick a mode and a loadout you can learn",
+        paragraphs: [
+          "Multiplayer has several modes with different rhythms. Attrition is a good starting point because kills, AI soldiers, and Titans all contribute. Frontier Defense is a cooperative wave mode if you prefer fighting alongside a team against AI. Pick one mode and stay with it long enough to learn the maps.",
+          "Do not change weapons, abilities, and Titan every match. Choose a loadout that covers close and mid-range fights, pick a tactical ability you remember to use, and stick with it until the controls feel automatic. Movement and map knowledge will improve your results faster than chasing the perfect gun.",
+        ],
+        bullets: [
+          "Learn one Titan's strengths before unlocking another.",
+          "Use the minimap to find teammates and enemy Titans.",
+          "Do not rush into open lanes without a route to cover.",
+          "Try Frontier Defense for a lower-pressure co-op mode.",
+        ],
+      },
+    ],
+    tags: ["beginner", "movement", "titans", "campaign", "multiplayer", "loadouts"],
+    featured: true,
+  },
 ];

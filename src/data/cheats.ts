@@ -2681,4 +2681,8 @@ export const cheatNotes: CheatNote[] = [
     gameSlug: "dishonored-2",
     note: "No official cheat codes or built-in console. Custom difficulty options and accessibility settings are supported. Mods, trainers, and save editors can affect achievements or saves, so this hub does not cover them.",
   },
+  {
+    gameSlug: "titanfall-2",
+    note: "No official cheat codes or built-in console. Campaign difficulty and multiplayer loadouts are the supported ways to adjust the experience. Mods and trainers can affect saves or online play, so this hub does not cover them.",
+  },
 ];
